@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-11-28T06:30-03:00",
+ "geradoEm": "2026-11-29T20:15-03:00",
  "fonte": "Google Sheets \"Apto\"",
  "total": {
   "total": 2529842.08,
@@ -1127,7 +1127,7 @@
    "tarefa": "Instalar piso laminado",
    "comodo": "Apartamento",
    "obs": "Logo após as tabeiras da Estrelense",
-   "status": "Aguardando",
+   "status": "Concluído",
    "tipo": "Tarefa",
    "fim": null
   },
