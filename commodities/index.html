@@ -424,9 +424,17 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
     var abs = Math.round(Math.abs(value) * 10 + 1e-9) / 10;
     return sign + abs.toFixed(1).replace(".", ",") + "%";
   }
+  function formatKgBRL(value) {
+    var decimals = value < 0.10 ? 3 : 2;
+    var factor = Math.pow(10, decimals);
+    var rounded = Math.round(Math.abs(value) * factor + 1e-9) / factor;
+    var bits = rounded.toFixed(decimals).split(".");
+    var body = bits[1] !== undefined ? bits[0] + "," + bits[1] : bits[0];
+    return (value < 0 ? "−" : "") + body;
+  }
 
   function monthlyChart(a) {
-    var values = a.monthly;
+    var values = a.monthlyKgBRL;
     if (!values || values.length < 2) return null;
     var first = values[0];
     var last = values[values.length - 1];
@@ -468,16 +476,16 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
     }
     var lastIsExt = iMin === n - 1 || iMax === n - 1;
     var marks = [];
-    if (!lastIsExt || iMax !== n - 1) marks.push({ i: iMax, text: "máx " + formatChartValue(vmax, a.price), kind: "max" });
-    if (!lastIsExt || iMin !== n - 1) marks.push({ i: iMin, text: "mín " + formatChartValue(vmin, a.price), kind: "min" });
-    marks.push({ i: n - 1, text: formatChartValue(last, a.price), kind: "current" });
+    if (!lastIsExt || iMax !== n - 1) marks.push({ i: iMax, text: "máx " + formatKgBRL(vmax), kind: "max" });
+    if (!lastIsExt || iMin !== n - 1) marks.push({ i: iMin, text: "mín " + formatKgBRL(vmin), kind: "min" });
+    marks.push({ i: n - 1, text: formatKgBRL(last), kind: "current" });
 
     var box = el("div", "chart");
     var head = el("div", "chart-head");
-    head.appendChild(el("span", "lbl", "Preço mensal · últimos 5 anos"));
+    head.appendChild(el("span", "lbl", "Preço em 5 anos (R$/kg)"));
     head.appendChild(el("span", "pct " + tone, formatPct(chg) + " em 5 anos"));
     box.appendChild(head);
-    var pic = svg("svg", { viewBox: "0 0 " + width + " " + height, role: "img", "aria-label": "Gráfico mensal de 5 anos" });
+    var pic = svg("svg", { viewBox: "0 0 " + width + " " + height, role: "img", "aria-label": "Preço em 5 anos (R$/kg)" });
     pic.appendChild(svg("line", { x1: padL, y1: padT + ph, x2: width - padR, y2: padT + ph, class: "chart-axis", "stroke-width": 1 }));
     pic.appendChild(svg("polygon", { points: area, class: "chart-area " + tone }));
     pic.appendChild(svg("polyline", { points: line, class: "chart-line " + tone }));
