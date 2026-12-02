@@ -1,10 +1,10 @@
 {
- "geradoEm": "2026-11-29T20:15-03:00",
+ "geradoEm": "2026-12-02T12:44-03:00",
  "fonte": "Google Sheets \"Apto\"",
  "total": {
-  "total": 2529842.08,
+  "total": 2529902.48,
   "pago": 1836625.42,
-  "restante": 693216.66
+  "restante": 693277.06
  },
  "categorias": [
   {
@@ -45,9 +45,9 @@
   },
   {
    "nome": "Imóvel",
-   "total": 1665412.97,
+   "total": 1665473.37,
    "pago": 1186772.47,
-   "restante": 478640.5
+   "restante": 478700.9
   }
  ],
  "comodos": [
@@ -149,9 +149,9 @@
   },
   {
    "nome": "Imóvel",
-   "total": 1665412.97,
+   "total": 1665473.37,
    "pago": 1186772.47,
-   "restante": 478640.5
+   "restante": 478700.9
   }
  ],
  "gastos": [
@@ -1206,13 +1206,13 @@
   "resumo": {
    "Valor de contrato (nominal)": "1510000",
    "Já pago": "1186772.47",
-   "Falta (corrigido)": "478640.5",
+   "Falta (corrigido)": "478700.9",
    "Falta (sem correção)": "390750",
    "Juros/correção pagos": "67522.47",
    "Parcelas pagas": "51 de 80",
    "Parcelas restantes": "29",
-   "Quitado (sobre projetado INCC)": "0.7125995121798528",
-   "Total projetado (INCC)": "1665412.97"
+   "Quitado (sobre projetado INCC)": "0.7125736690704336",
+   "Total projetado (INCC)": "1665473.37"
   },
   "parcelas": [
    {
@@ -1679,8 +1679,8 @@
     "venc": "2026-12-10",
     "tipo": "Mensal",
     "previsto": 9000.0,
-    "pago": 0.0,
-    "correcao": 0.0,
+    "pago": 11224.4,
+    "correcao": 2224.4,
     "status": "A pagar"
    },
    {
@@ -5884,7 +5884,7 @@
    "data": "2026-12-10",
    "fornecedor": "Construtora Diamond",
    "desc": "Parcela 51/80 · Mensal",
-   "valor": 9000.0,
+   "valor": 11224.4,
    "status": "previsto",
    "cat": "Imóvel"
   },
