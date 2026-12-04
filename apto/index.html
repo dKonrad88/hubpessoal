@@ -104,6 +104,8 @@ body.withsub .wrap{padding-bottom:190px}
 .cp-foco{margin-top:1px;overflow-wrap:anywhere;word-break:break-word}
 .cp-del:active,.cp-ck:active,.cp-py:active{opacity:.6}
 .cp-new{padding-left:40px}
+.en-txt{flex:1;min-width:0;padding:8px 6px}.en-forn{font:600 16px -apple-system,Inter,sans-serif;color:#f5f5f7}.en-cat{font-size:13px;opacity:.6;margin-top:1px}.cp-row.done .en-forn{color:#8e8e93;text-decoration:line-through}
+html.light .en-forn{color:#1c1c1e}
 .cp-add{font-weight:500}
 .cp-add::placeholder{color:#8e8e93;font-weight:500}
 .auth-in{display:block;width:100%;font:16px -apple-system,Inter,sans-serif;padding:12px;border-radius:14px;border:1px solid rgba(255,255,255,.12);margin-bottom:8px;background:#2c2c2e;color:#f5f5f7}
@@ -353,7 +355,7 @@ function grInit(){
     if(!GR.user){GR.ready=1;return}
     return sb.from('listas').select('id').eq('tipo','apto').limit(1).maybeSingle().then(function(q){
       if(q.error||!q.data){GR.note='Sem acesso à lista do apto nesta conta.';GR.ready=1;return}
-      GR.lista=q.data.id;return Promise.all([grLoad(),prLoad(),cpLoad(),cpLojasLoad()]).then(function(){grWatch();prWatch();cpWatch();cpLojasWatch()});
+      GR.lista=q.data.id;return Promise.all([grLoad(),prLoad(),cpLoad(),cpLojasLoad(),enLoad()]).then(function(){grWatch();prWatch();cpWatch();cpLojasWatch();enWatch()});
     });
   }).catch(function(e){GR.note='Erro: '+(e&&e.message||e)}).then(function(){GR.loading=0;GR.ready=1;grRedraw()});
 }
@@ -600,13 +602,36 @@ function cpRow(i,pyList){var nome=cpNome(i);
 function cpNovoVal(amb){return Object.prototype.hasOwnProperty.call(CP.novo,amb)?CP.novo[amb]:''}
 function cpAddRow(amb){var js=e(cpJs(amb));
   return '<div class="cp-row cp-new"><input class="cp-nome cp-add" data-amb="'+e(amb)+'" value="'+e(cpNovoVal(amb))+'" placeholder="Novo item" aria-label="Novo item em '+e(amb)+'" autocomplete="off" enterkeyhint="done" onfocus="CP.novo[\''+js+'\']=this.value" oninput="CP.novo[\''+js+'\']=this.value" onblur="cpAdd(\''+js+'\',this.value)" onkeydown="cpAddKey(event,\''+js+'\')"></div>'}
+/* ---------- FALTA VIR (dentro de Compras): itens já comprados que ainda estão com o fornecedor. Estado em apto_entregas.chegou / chegou_em.
+   Migration: create table public.apto_entregas (id uuid pk, ordem int, categoria text, fornecedor text, chegou boolean default false, chegou_em date, observacao text, created_at timestamptz); RLS igual à apto_paraguai_lojas. ---------- */
+var EN={itens:[],rt:null,busy:{}};
+function enLoad(){if(!GR.sb||!GR.lista)return Promise.resolve();
+  return GR.sb.from('apto_entregas').select('id,ordem,categoria,fornecedor,chegou,chegou_em,observacao,created_at').order('ordem').order('created_at').then(function(q){
+    if(q.error){GR.note='Erro em Falta vir: '+q.error.message;return}
+    EN.itens=q.data||[]})}
+function enWatch(){if(EN.rt||!GR.sb||!GR.sb.channel)return;
+  EN.rt=GR.sb.channel('apto-entregas').on('postgres_changes',{event:'*',schema:'public',table:'apto_entregas'},function(){
+    enLoad().then(function(){if(TAB==='compras'&&CP.view==='ent'&&!document.getElementById('sh').classList.contains('open'))render()})}).subscribe()}
+function enHoje(){var d=new Date(),m=d.getMonth()+1,x=d.getDate();return d.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(x<10?'0':'')+x}
+function enData(v){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(v||'');return m?m[3]+'/'+m[2]:''}
+function enToggle(id){var it=null,k;for(k=0;k<EN.itens.length;k++)if(EN.itens[k].id===id)it=EN.itens[k];if(!it||EN.busy[id])return;
+  var next=!it.chegou,prevEm=it.chegou_em,em=next?enHoje():null;it.chegou=next;it.chegou_em=em;EN.busy[id]=1;render();
+  GR.sb.from('apto_entregas').update({chegou:next,chegou_em:em}).eq('id',id).then(function(q){delete EN.busy[id];if(q.error){it.chegou=!next;it.chegou_em=prevEm;GR.note='Falha: '+q.error.message;render()}}).catch(function(err){delete EN.busy[id];it.chegou=!next;it.chegou_em=prevEm;cpErr(err);render()})}
+function enRow(i){var sub=i.chegou&&i.chegou_em?'Chegou em '+enData(i.chegou_em):'';
+  return '<div class="cp-row'+(i.chegou?' done':'')+'"><button type="button" class="cp-ck'+(i.chegou?' on':'')+'" aria-pressed="'+(i.chegou?'true':'false')+'" aria-label="'+(i.chegou?'Desmarcar chegou':'Marcar como chegou')+' — '+e(i.categoria)+' · '+e(i.fornecedor)+'" onclick="enToggle(\''+i.id+'\')">'+CPCK+'</button>'
+   +'<div class="en-txt"><div class="en-forn">'+e(i.categoria)+' · '+e(i.fornecedor)+'</div>'+(sub?'<div class="en-cat">'+e(sub)+'</div>':(i.observacao?'<div class="en-cat">'+e(i.observacao)+'</div>':''))+'</div></div>'}
+function vEntregas(){var all=EN.itens.slice(),n=all.length,ch=all.filter(function(i){return i.chegou}).length;
+  var pend=all.filter(function(i){return !i.chegou}),done=all.filter(function(i){return i.chegou});
+  return '<div class="card full"><div class="row"><h3 style="margin:0">Falta vir</h3><span class="sub">'+ch+' de '+n+' chegaram</span></div>'
+   +(n?pend.concat(done).map(enRow).join(''):'<div class="empty">Nenhum item na lista.</div>')+'</div>'}
 function vCompras(){
   var h=head('Compras');
   if(!GR.ready){if(!GR.loading)setTimeout(grInit,0);return h+'<div class="full empty">Carregando…</div>'}
   var note=GR.note?'<div class="full sub" style="text-align:center;opacity:.7">'+e(GR.note)+'</div>':'';
   if(!GR.user)return h+cpLogin()+note;if(!GR.lista)return h+note;
-  var py=CP.view==='py',nPy=CP.itens.filter(function(i){return !!i.paraguai}).length,pool=py?CP.itens.filter(function(i){return !!i.paraguai}):CP.itens;
-  h+='<div class="full seg glass"><div class="'+(py?'':'on')+'" onclick="CP.view=\'main\';render()">Lista principal · '+CP.itens.length+'</div><div class="'+(py?'on':'')+'" onclick="CP.view=\'py\';render()">Paraguai · '+nPy+'</div></div>';
+  var ent=CP.view==='ent',py=CP.view==='py',nPy=CP.itens.filter(function(i){return !!i.paraguai}).length,pool=py?CP.itens.filter(function(i){return !!i.paraguai}):CP.itens,nEn=EN.itens.filter(function(i){return !i.chegou}).length;
+  h+='<div class="full seg glass"><div class="'+(py||ent?'':'on')+'" onclick="CP.view=\'main\';render()">Principal · '+CP.itens.length+'</div><div class="'+(py?'on':'')+'" onclick="CP.view=\'py\';render()">Paraguai · '+nPy+'</div><div class="'+(ent?'on':'')+'" onclick="CP.view=\'ent\';render()">Falta vir · '+nEn+'</div></div>';
+  if(ent)return h+(GR.note?'<div class="full sub" style="text-align:center;opacity:.7">'+e(GR.note)+'</div>':'')+vEntregas();
   if(py)h+=cpLojasHTML();
   var ambs=[];
   if(py)pool.forEach(function(i){if(ambs.indexOf(i.ambiente)<0)ambs.push(i.ambiente)});
@@ -730,7 +755,7 @@ function ptrRefresh(){
   if(PTR.busy)return;
   PTR.busy=1;PTR.on=0;
   ptrShow(72,1);
-  loadData().then(function(d){D=d;if((TAB==='grav'||TAB==='compras')&&GR.lista&&!GR.rec)return Promise.all([grLoad(),prLoad(),cpLoad(),cpLojasLoad()]).then(function(){render();ptrNote()});render();ptrNote()}).catch(function(){}).then(function(){PTR.busy=0;ptrHide()});
+  loadData().then(function(d){D=d;if((TAB==='grav'||TAB==='compras')&&GR.lista&&!GR.rec)return Promise.all([grLoad(),prLoad(),cpLoad(),cpLojasLoad(),enLoad()]).then(function(){render();ptrNote()});render();ptrNote()}).catch(function(){}).then(function(){PTR.busy=0;ptrHide()});
 }
 document.addEventListener('touchstart',function(ev){
   if(PTR.busy||ev.touches.length!==1||!ptrTop()||ptrIgnore(ev.target)){PTR.on=0;return}
