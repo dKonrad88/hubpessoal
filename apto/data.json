@@ -1,28 +1,28 @@
 {
- "geradoEm": "2026-12-02T12:44-03:00",
+ "geradoEm": "2026-12-04T11:04-03:00",
  "fonte": "Google Sheets \"Apto\"",
  "total": {
-  "total": 2529902.48,
-  "pago": 1836625.42,
+  "total": 2587997.26,
+  "pago": 1894720.2000000002,
   "restante": 693277.06
  },
  "categorias": [
   {
    "nome": "Mobília",
-   "total": 459582.6400000001,
-   "pago": 334182.6400000001,
+   "total": 491582.6400000001,
+   "pago": 366182.6400000001,
    "restante": 125400.0
   },
   {
    "nome": "Obra",
-   "total": 220628.74,
-   "pago": 153319.25000000003,
+   "total": 240626.19999999998,
+   "pago": 173316.71000000002,
    "restante": 67309.48999999996
   },
   {
    "nome": "Eletrodomésticos",
-   "total": 112309.73,
-   "pago": 112309.73,
+   "total": 118407.04999999999,
+   "pago": 118407.04999999999,
    "restante": 0.0
   },
   {
@@ -53,26 +53,26 @@
  "comodos": [
   {
    "nome": "Apartamento",
-   "total": 581460.3300000001,
-   "pago": 423542.32,
-   "restante": 157918.01000000007
+   "total": 583984.29,
+   "pago": 426066.28,
+   "restante": 157918.01
   },
   {
    "nome": "Sala de Estar",
-   "total": 71326.70999999999,
-   "pago": 56793.420000000006,
-   "restante": 14533.289999999986
+   "total": 96706.67,
+   "pago": 82173.38,
+   "restante": 14533.289999999994
   },
   {
    "nome": "Sala de Jantar",
-   "total": 26938.11,
-   "pago": 20203.58,
+   "total": 33237.21,
+   "pago": 26502.68,
    "restante": 6734.529999999999
   },
   {
    "nome": "Cozinha",
-   "total": 52969.31,
-   "pago": 49803.119999999995,
+   "total": 61955.46,
+   "pago": 58789.27,
    "restante": 3166.1900000000023
   },
   {
@@ -107,9 +107,9 @@
   },
   {
    "nome": "Suíte Master",
-   "total": 7340.45,
-   "pago": 6374.46,
-   "restante": 965.9899999999998
+   "total": 11696.95,
+   "pago": 10730.96,
+   "restante": 965.9900000000016
   },
   {
    "nome": "Banho Master",
@@ -119,14 +119,14 @@
   },
   {
    "nome": "Closet Master",
-   "total": 8150.13,
-   "pago": 8150.13,
+   "total": 13011.93,
+   "pago": 13011.93,
    "restante": 0.0
   },
   {
    "nome": "Sala Gamer",
-   "total": 39486.68,
-   "pago": 33546.56,
+   "total": 45173.99,
+   "pago": 39233.869999999995,
    "restante": 5940.120000000003
   },
   {
@@ -1077,6 +1077,150 @@
    "entrega": null,
    "obs": "Cartão 12x sem juros. 5 pedidos Amazon: R$ 2.078,90 + R$ 349,90 + R$ 599,90 + R$ 1.067,38 + R$ 153,56",
    "comodo": "Apartamento",
+   "cat": "Mobília"
+  },
+  {
+   "data": "2026-11-29",
+   "fornecedor": "Tramontina",
+   "desc": "Pratos de porcelana e talheres",
+   "qtd": "1 und",
+   "total": 6097.32,
+   "pago": 6097.32,
+   "entrega": null,
+   "obs": "Cartão 6x de R$ 1.016,22",
+   "comodo": "Cozinha",
+   "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-12-02",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 50cm cabo laranja",
+   "qtd": "1 und",
+   "total": 2691.0,
+   "pago": 2691.0,
+   "entrega": null,
+   "obs": "Pedido Megaluz total R$ 17.473,50 (orçamento R$ 19.415 - 10%). Pago R$ 8.000 em dinheiro 02/12/26 + R$ 9.473,50 no Cartão 6x sem juros",
+   "comodo": "Sala de Estar",
+   "cat": "Obra"
+  },
+  {
+   "data": "2026-12-02",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 35cm cabo laranja",
+   "qtd": "3 und",
+   "total": 4584.6,
+   "pago": 4584.6,
+   "entrega": null,
+   "obs": "Pedido Megaluz total R$ 17.473,50 (orçamento R$ 19.415 - 10%). Pago R$ 8.000 em dinheiro 02/12/26 + R$ 9.473,50 no Cartão 6x sem juros",
+   "comodo": "Sala de Estar",
+   "cat": "Obra"
+  },
+  {
+   "data": "2026-12-02",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 25cm cabo laranja",
+   "qtd": "3 und",
+   "total": 3898.8,
+   "pago": 3898.8,
+   "entrega": null,
+   "obs": "Pedido Megaluz total R$ 17.473,50 (orçamento R$ 19.415 - 10%). Pago R$ 8.000 em dinheiro 02/12/26 + R$ 9.473,50 no Cartão 6x sem juros",
+   "comodo": "Sala de Estar",
+   "cat": "Obra"
+  },
+  {
+   "data": "2026-12-02",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Dot 1420.12",
+   "qtd": "1 und",
+   "total": 6299.1,
+   "pago": 6299.1,
+   "entrega": null,
+   "obs": "Pedido Megaluz total R$ 17.473,50 (orçamento R$ 19.415 - 10%). Pago R$ 8.000 em dinheiro 02/12/26 + R$ 9.473,50 no Cartão 6x sem juros",
+   "comodo": "Sala de Jantar",
+   "cat": "Obra"
+  },
+  {
+   "data": "2026-12-02",
+   "fornecedor": "Elevato",
+   "desc": "Acabamentos banheiros - 2º pedido",
+   "qtd": "1 und",
+   "total": 2523.96,
+   "pago": 2523.96,
+   "entrega": null,
+   "obs": "Cartão 6x de R$ 420,66. Itens para os dois banheiros",
+   "comodo": "Apartamento",
+   "cat": "Obra"
+  },
+  {
+   "data": "2026-12-04",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Cortina rolo Uniflex Balcony branca/cinza",
+   "qtd": "1 und",
+   "total": 2888.83,
+   "pago": 2888.83,
+   "entrega": null,
+   "obs": "Pedido D'Lu total R$ 32.000 (cotação R$ 36.477). Pago R$ 16.000 em dinheiro 04/12/26 + Cartão 1x R$ 8.000 cobrado em 30 dias + Cartão 1x R$ 8.000 cobrado em 60 dias",
+   "comodo": "Cozinha",
+   "cat": "Mobília"
+  },
+  {
+   "data": "2026-12-04",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Cortina Shangri-la Uniflex Mila Sand motorizada",
+   "qtd": "1 und",
+   "total": 4861.8,
+   "pago": 4861.8,
+   "entrega": null,
+   "obs": "Pedido D'Lu total R$ 32.000 (cotação R$ 36.477). Pago R$ 16.000 em dinheiro 04/12/26 + Cartão 1x R$ 8.000 cobrado em 30 dias + Cartão 1x R$ 8.000 cobrado em 60 dias",
+   "comodo": "Closet Master",
+   "cat": "Mobília"
+  },
+  {
+   "data": "2026-12-04",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Persiana madeira Uniflex 50mm American Walnut (2 und)",
+   "qtd": "2 und",
+   "total": 5687.31,
+   "pago": 5687.31,
+   "entrega": null,
+   "obs": "Pedido D'Lu total R$ 32.000 (cotação R$ 36.477). Pago R$ 16.000 em dinheiro 04/12/26 + Cartão 1x R$ 8.000 cobrado em 30 dias + Cartão 1x R$ 8.000 cobrado em 60 dias",
+   "comodo": "Sala Gamer",
+   "cat": "Mobília"
+  },
+  {
+   "data": "2026-12-04",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Cortinas tecido D'Lu linho misto wave motorizadas (2 und)",
+   "qtd": "2 und",
+   "total": 8913.02,
+   "pago": 8913.02,
+   "entrega": null,
+   "obs": "Pedido D'Lu total R$ 32.000 (cotação R$ 36.477). Pago R$ 16.000 em dinheiro 04/12/26 + Cartão 1x R$ 8.000 cobrado em 30 dias + Cartão 1x R$ 8.000 cobrado em 60 dias",
+   "comodo": "Sala de Estar",
+   "cat": "Mobília"
+  },
+  {
+   "data": "2026-12-04",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Cortina Shangri-la Uniflex Mila Sand motorizada (Leitura)",
+   "qtd": "1 und",
+   "total": 5292.54,
+   "pago": 5292.54,
+   "entrega": null,
+   "obs": "Pedido D'Lu total R$ 32.000 (cotação R$ 36.477). Pago R$ 16.000 em dinheiro 04/12/26 + Cartão 1x R$ 8.000 cobrado em 30 dias + Cartão 1x R$ 8.000 cobrado em 60 dias",
+   "comodo": "Sala de Estar",
+   "cat": "Mobília"
+  },
+  {
+   "data": "2026-12-04",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Cortina tecido D'Lu linho misto wave motorizada",
+   "qtd": "1 und",
+   "total": 4356.5,
+   "pago": 4356.5,
+   "entrega": null,
+   "obs": "Pedido D'Lu total R$ 32.000 (cotação R$ 36.477). Pago R$ 16.000 em dinheiro 04/12/26 + Cartão 1x R$ 8.000 cobrado em 30 dias + Cartão 1x R$ 8.000 cobrado em 60 dias",
+   "comodo": "Suíte Master",
    "cat": "Mobília"
   }
  ],
@@ -5369,6 +5513,384 @@
    "cartao": 1
   },
   {
+   "data": "2027-01-15",
+   "fornecedor": "Tramontina",
+   "desc": "Pratos de porcelana e talheres · cartão 1/6",
+   "valor": 1016.22,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Tramontina",
+   "desc": "Pratos de porcelana e talheres · cartão 2/6",
+   "valor": 1016.22,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Tramontina",
+   "desc": "Pratos de porcelana e talheres · cartão 3/6",
+   "valor": 1016.22,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Tramontina",
+   "desc": "Pratos de porcelana e talheres · cartão 4/6",
+   "valor": 1016.22,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Tramontina",
+   "desc": "Pratos de porcelana e talheres · cartão 5/6",
+   "valor": 1016.22,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Tramontina",
+   "desc": "Pratos de porcelana e talheres · cartão 6/6",
+   "valor": 1016.22,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 50cm cabo laranja · cartão 1/6",
+   "valor": 448.5,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 50cm cabo laranja · cartão 2/6",
+   "valor": 448.5,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 50cm cabo laranja · cartão 3/6",
+   "valor": 448.5,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 50cm cabo laranja · cartão 4/6",
+   "valor": 448.5,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 50cm cabo laranja · cartão 5/6",
+   "valor": 448.5,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 50cm cabo laranja · cartão 6/6",
+   "valor": 448.5,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 35cm cabo laranja · cartão 1/6",
+   "valor": 764.1,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 35cm cabo laranja · cartão 2/6",
+   "valor": 764.1,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 35cm cabo laranja · cartão 3/6",
+   "valor": 764.1,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 35cm cabo laranja · cartão 4/6",
+   "valor": 764.1,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 35cm cabo laranja · cartão 5/6",
+   "valor": 764.1,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 35cm cabo laranja · cartão 6/6",
+   "valor": 764.1,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 25cm cabo laranja · cartão 1/6",
+   "valor": 649.8,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 25cm cabo laranja · cartão 2/6",
+   "valor": 649.8,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 25cm cabo laranja · cartão 3/6",
+   "valor": 649.8,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 25cm cabo laranja · cartão 4/6",
+   "valor": 649.8,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 25cm cabo laranja · cartão 5/6",
+   "valor": 649.8,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Gaya 25cm cabo laranja · cartão 6/6",
+   "valor": 649.8,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Dot 1420.12 · cartão 1/6",
+   "valor": 1049.85,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Dot 1420.12 · cartão 2/6",
+   "valor": 1049.85,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Dot 1420.12 · cartão 3/6",
+   "valor": 1049.85,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Dot 1420.12 · cartão 4/6",
+   "valor": 1049.85,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Dot 1420.12 · cartão 5/6",
+   "valor": 1049.85,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pendente Dot 1420.12 · cartão 6/6",
+   "valor": 1049.85,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Elevato",
+   "desc": "Acabamentos banheiros - 2º pedido · cartão 1/6",
+   "valor": 420.66,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Elevato",
+   "desc": "Acabamentos banheiros - 2º pedido · cartão 2/6",
+   "valor": 420.66,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Elevato",
+   "desc": "Acabamentos banheiros - 2º pedido · cartão 3/6",
+   "valor": 420.66,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Elevato",
+   "desc": "Acabamentos banheiros - 2º pedido · cartão 4/6",
+   "valor": 420.66,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Elevato",
+   "desc": "Acabamentos banheiros - 2º pedido · cartão 5/6",
+   "valor": 420.66,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Elevato",
+   "desc": "Acabamentos banheiros - 2º pedido · cartão 6/6",
+   "valor": 420.66,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Cortina rolo Uniflex Balcony branca/cinza · cartão 1x",
+   "valor": 2888.83,
+   "status": "previsto",
+   "cat": "Mobília",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Cortina Shangri-la Uniflex Mila Sand motorizada · cartão 1x",
+   "valor": 4861.8,
+   "status": "previsto",
+   "cat": "Mobília",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Persiana madeira Uniflex 50mm American Walnut (2 und) · cartão 1x",
+   "valor": 5687.31,
+   "status": "previsto",
+   "cat": "Mobília",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Cortinas tecido D'Lu linho misto wave motorizadas (2 und) · cartão 1x",
+   "valor": 8913.02,
+   "status": "previsto",
+   "cat": "Mobília",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Cortina Shangri-la Uniflex Mila Sand motorizada (Leitura) · cartão 1x",
+   "valor": 5292.54,
+   "status": "previsto",
+   "cat": "Mobília",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Cortina tecido D'Lu linho misto wave motorizada · cartão 1x",
+   "valor": 4356.5,
+   "status": "previsto",
+   "cat": "Mobília",
+   "cartao": 1
+  },
+  {
    "data": "2026-08-31",
    "fornecedor": "Estofare",
    "desc": "Entrada (50%) · pedido de mobília",
@@ -5884,7 +6406,7 @@
    "data": "2026-12-10",
    "fornecedor": "Construtora Diamond",
    "desc": "Parcela 51/80 · Mensal",
-   "valor": 11224.4,
+   "valor": 9000.0,
    "status": "previsto",
    "cat": "Imóvel"
   },
