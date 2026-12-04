@@ -189,7 +189,7 @@ function vResumo(){
    +'<div class="sub" style="margin-top:8px">Contrato nominal '+b(imovNom(ir))+'</div></div>';
   h+='<div class="card"><h3>Por categoria</h3>'+D.categorias.slice().sort(function(a,b){return b.total-a.total}).map(function(c){var col=COR[c.nome]||'#8E8E93';return '<div class="tap" style="margin:11px 0" onclick="sheetCat(\''+e(c.nome)+'\')"><div class="row" style="font-size:14px"><span><b style="color:'+col+'">●</b> '+e(c.nome)+'</span><span class="num" style="font-weight:600">'+b(c.total)+' <span style="opacity:.3">›</span></span></div><div style="margin-top:6px">'+bar(c.total?c.pago/c.total*100:0,col)+'</div></div>'}).join('')+'</div>';
   var p=proximos().slice(0,3);
-  h+='<div class="card"><h3>Próximos passos</h3>'+(p.length?p.map(crow).join(''):'<div class="empty">Nada agendado</div>')+'<div class="tap" style="font-size:13px;color:#0A84FF;font-weight:600;padding-top:10px" onclick="go(\'crono\')">Ver cronograma completo ›</div></div>';
+  h+='<div class="card"><h3>Próximos passos</h3>'+(p.length?p.map(crow).join(''):'<div class="empty">Nada agendado</div>')+'</div>';
   h+='<div class="full sub" style="text-align:center">Somente leitura · dados da planilha Apto · atualizado em '+e((D.geradoEm||'').replace('T',' ').slice(0,16))+'</div>';
   return h;
 }
@@ -695,8 +695,8 @@ function cpDelItem(id){var it=cpIt(id);if(!it||!confirm('Remover o item “'+it.
 function cpRenAmb(a){var n=prompt('Novo nome para o ambiente “'+a+'”:',a);if(!n||!(n=n.trim())||n===a)return;
   GR.sb.from('apto_compras_itens').update({ambiente:n}).eq('lista_id',GR.lista).eq('ambiente',a).then(function(x){if(CPA===a)CPA=n;return cpDone(x,'Ambiente renomeado.')}).catch(cpErr)}
 /* ---------- APP ---------- */
-var TABS=[['resumo','Resumo'],['gastos','Gastos'],['crono','Cronograma'],['compras','Compras'],['grav','Gravador']];
-function go(t){if(GR.rec&&t!=='grav'&&!confirm('Parar e salvar a gravação?'))return;if(GR.rec&&t!=='grav')grStop();TAB=t;closeSheet();render();window.scrollTo(0,0)}
+var TABS=[['resumo','Resumo'],['gastos','Gastos'],['compras','Compras'],['grav','Gravador']];
+function go(t){if(t==='crono')t='resumo';if(GR.rec&&t!=='grav'&&!confirm('Parar e salvar a gravação?'))return;if(GR.rec&&t!=='grav')grStop();TAB=t;closeSheet();render();window.scrollTo(0,0)}
 function cpFocusEl(a,cpF,want){
   var n=null,i,nodes;
   if(want){nodes=a.querySelectorAll('.cp-add');for(i=0;i<nodes.length;i++)if(nodes[i].getAttribute('data-amb')===want){n=nodes[i];break}}
@@ -712,7 +712,8 @@ function render(keepFocus){
   }
   var a=document.getElementById('app'),want=CP.focusNew;if(want)CP.focusNew=null;
   CP.painting=1;
-  a.innerHTML=TAB==='resumo'?vResumo():TAB==='gastos'?vGastos():TAB==='compras'?vCompras():TAB==='grav'?vGrav():vCrono();
+  if(TAB==='crono')TAB='resumo';
+  a.innerHTML=TAB==='resumo'?vResumo():TAB==='gastos'?vGastos():TAB==='compras'?vCompras():TAB==='grav'?vGrav():vResumo();
   CP.painting=0;
   var gb=document.getElementById('gsubbar'),gsb=grSubBar();gb.innerHTML=gsb;gb.style.display=gsb?'flex':'none';document.body.classList.toggle('withsub',!!gsb);document.getElementById('tabs').innerHTML=TABS.map(function(t){return '<div class="'+(TAB===t[0]?'on':'')+'" onclick="go(\''+t[0]+'\')">'+ICON[t[0]]+t[1]+'</div>'}).join('');
   if(want||cpF)cpFocusEl(a,cpF,want);
@@ -775,7 +776,7 @@ document.addEventListener('touchend',function(){
   if(PTR.dy>=58)ptrRefresh();else ptrHide();
 });
 document.addEventListener('touchcancel',function(){PTR.on=0;if(!PTR.busy)ptrHide()});
-(function(){var u=new URLSearchParams(location.search);if(u.get('tab'))TAB=u.get('tab');if(TAB==='mes'){TAB='gastos';GSV='mes'}if(u.get('gsv'))GSV=u.get('gsv');if(u.get('grv'))GRV=u.get('grv');if(u.get('mes'))MES=u.get('mes');if(u.get('hoje'))hoje=function(){return u.get('hoje')};
+(function(){var u=new URLSearchParams(location.search);if(u.get('tab'))TAB=u.get('tab');if(TAB==='mes'){TAB='gastos';GSV='mes'}if(TAB==='crono')TAB='resumo';if(u.get('gsv'))GSV=u.get('gsv');if(u.get('grv'))GRV=u.get('grv');if(u.get('mes'))MES=u.get('mes');if(u.get('hoje'))hoje=function(){return u.get('hoje')};
   loadData().then(function(d){D=d;render();if(u.get('sheet')){var s=u.get('sheet');s.indexOf('cat:')===0?sheetCat(s.slice(4)):sheetForn(s)}})
   .catch(function(){document.getElementById('app').innerHTML='<div class="full empty">Não consegui carregar os dados.</div>'})})();
 </script></body></html>
