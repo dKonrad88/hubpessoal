@@ -1,9 +1,9 @@
 {
- "geradoEm": "2026-12-04T11:08-03:00",
+ "geradoEm": "2026-12-04T13:03-03:00",
  "fonte": "Google Sheets \"Apto\"",
  "total": {
-  "total": 2587997.26,
-  "pago": 1894720.2000000002,
+  "total": 2588690.54,
+  "pago": 1895413.48,
   "restante": 693277.06
  },
  "categorias": [
@@ -21,8 +21,8 @@
   },
   {
    "nome": "Eletrodomésticos",
-   "total": 118407.04999999999,
-   "pago": 118407.04999999999,
+   "total": 119100.32999999999,
+   "pago": 119100.32999999999,
    "restante": 0.0
   },
   {
@@ -53,8 +53,8 @@
  "comodos": [
   {
    "nome": "Apartamento",
-   "total": 583984.29,
-   "pago": 426066.28,
+   "total": 584677.5700000001,
+   "pago": 426759.56000000006,
    "restante": 157918.01
   },
   {
@@ -1222,6 +1222,18 @@
    "obs": "Pedido D'Lu total R$ 32.000 (cotação R$ 36.477). Pago R$ 16.000 em dinheiro 04/12/26 + Cartão 1x R$ 8.000 cobrado em 30 dias + Cartão 1x R$ 8.000 cobrado em 60 dias",
    "comodo": "Suíte Master",
    "cat": "Mobília"
+  },
+  {
+   "data": "2026-11-30",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers)",
+   "qtd": "5 pedidos",
+   "total": 693.28,
+   "pago": 693.28,
+   "entrega": null,
+   "obs": "Cartão 12x sem juros (Visa final 2910). 5 pedidos Amazon: R$ 98,00 + R$ 62,91 + R$ 49,90 + R$ 17,99 + R$ 464,48 (parte casa do pedido 701-0072635-9200264 de R$ 1.337,77; itens pessoais fora, promoção rateada)",
+   "comodo": "Apartamento",
+   "cat": "Eletrodomésticos"
   }
  ],
  "cronograma": [
@@ -5618,6 +5630,114 @@
    "valor": 420.66,
    "status": "previsto",
    "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 1/12",
+   "valor": 57.77,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 2/12",
+   "valor": 57.77,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 3/12",
+   "valor": 57.77,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 4/12",
+   "valor": 57.77,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 5/12",
+   "valor": 57.77,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 6/12",
+   "valor": 57.77,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-07-15",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 7/12",
+   "valor": 57.77,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-08-15",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 8/12",
+   "valor": 57.77,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-09-15",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 9/12",
+   "valor": 57.77,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-10-15",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 10/12",
+   "valor": 57.77,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-11-15",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 11/12",
+   "valor": 57.77,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-12-15",
+   "fornecedor": "Amazon",
+   "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 12/12",
+   "valor": 57.81,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
    "cartao": 1
   },
   {
