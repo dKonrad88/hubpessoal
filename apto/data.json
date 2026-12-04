@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-04T11:04-03:00",
+ "geradoEm": "2026-12-04T11:08-03:00",
  "fonte": "Google Sheets \"Apto\"",
  "total": {
   "total": 2587997.26,
@@ -5568,222 +5568,6 @@
   },
   {
    "data": "2027-01-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 50cm cabo laranja · cartão 1/6",
-   "valor": 448.5,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-02-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 50cm cabo laranja · cartão 2/6",
-   "valor": 448.5,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-03-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 50cm cabo laranja · cartão 3/6",
-   "valor": 448.5,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-04-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 50cm cabo laranja · cartão 4/6",
-   "valor": 448.5,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-05-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 50cm cabo laranja · cartão 5/6",
-   "valor": 448.5,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-06-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 50cm cabo laranja · cartão 6/6",
-   "valor": 448.5,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 35cm cabo laranja · cartão 1/6",
-   "valor": 764.1,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-02-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 35cm cabo laranja · cartão 2/6",
-   "valor": 764.1,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-03-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 35cm cabo laranja · cartão 3/6",
-   "valor": 764.1,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-04-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 35cm cabo laranja · cartão 4/6",
-   "valor": 764.1,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-05-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 35cm cabo laranja · cartão 5/6",
-   "valor": 764.1,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-06-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 35cm cabo laranja · cartão 6/6",
-   "valor": 764.1,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 25cm cabo laranja · cartão 1/6",
-   "valor": 649.8,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-02-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 25cm cabo laranja · cartão 2/6",
-   "valor": 649.8,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-03-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 25cm cabo laranja · cartão 3/6",
-   "valor": 649.8,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-04-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 25cm cabo laranja · cartão 4/6",
-   "valor": 649.8,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-05-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 25cm cabo laranja · cartão 5/6",
-   "valor": 649.8,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-06-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Gaya 25cm cabo laranja · cartão 6/6",
-   "valor": 649.8,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Dot 1420.12 · cartão 1/6",
-   "valor": 1049.85,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-02-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Dot 1420.12 · cartão 2/6",
-   "valor": 1049.85,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-03-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Dot 1420.12 · cartão 3/6",
-   "valor": 1049.85,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-04-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Dot 1420.12 · cartão 4/6",
-   "valor": 1049.85,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-05-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Dot 1420.12 · cartão 5/6",
-   "valor": 1049.85,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-06-15",
-   "fornecedor": "Megaluz",
-   "desc": "Pendente Dot 1420.12 · cartão 6/6",
-   "valor": 1049.85,
-   "status": "previsto",
-   "cat": "Obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
    "fornecedor": "Elevato",
    "desc": "Acabamentos banheiros - 2º pedido · cartão 1/6",
    "valor": 420.66,
@@ -5837,60 +5621,6 @@
    "cartao": 1
   },
   {
-   "data": "2027-01-15",
-   "fornecedor": "D'Lu Decorações",
-   "desc": "Cortina rolo Uniflex Balcony branca/cinza · cartão 1x",
-   "valor": 2888.83,
-   "status": "previsto",
-   "cat": "Mobília",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
-   "fornecedor": "D'Lu Decorações",
-   "desc": "Cortina Shangri-la Uniflex Mila Sand motorizada · cartão 1x",
-   "valor": 4861.8,
-   "status": "previsto",
-   "cat": "Mobília",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
-   "fornecedor": "D'Lu Decorações",
-   "desc": "Persiana madeira Uniflex 50mm American Walnut (2 und) · cartão 1x",
-   "valor": 5687.31,
-   "status": "previsto",
-   "cat": "Mobília",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
-   "fornecedor": "D'Lu Decorações",
-   "desc": "Cortinas tecido D'Lu linho misto wave motorizadas (2 und) · cartão 1x",
-   "valor": 8913.02,
-   "status": "previsto",
-   "cat": "Mobília",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
-   "fornecedor": "D'Lu Decorações",
-   "desc": "Cortina Shangri-la Uniflex Mila Sand motorizada (Leitura) · cartão 1x",
-   "valor": 5292.54,
-   "status": "previsto",
-   "cat": "Mobília",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
-   "fornecedor": "D'Lu Decorações",
-   "desc": "Cortina tecido D'Lu linho misto wave motorizada · cartão 1x",
-   "valor": 4356.5,
-   "status": "previsto",
-   "cat": "Mobília",
-   "cartao": 1
-  },
-  {
    "data": "2026-08-31",
    "fornecedor": "Estofare",
    "desc": "Entrada (50%) · pedido de mobília",
@@ -5905,6 +5635,94 @@
    "valor": 25400.01,
    "status": "pago",
    "cat": "Mobília"
+  },
+  {
+   "data": "2026-12-02",
+   "fornecedor": "Megaluz",
+   "desc": "Pedido Megaluz · dinheiro",
+   "valor": 8000.0,
+   "status": "pago",
+   "cat": "Obra"
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pedido Megaluz · cartão 1/6",
+   "valor": 1578.92,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pedido Megaluz · cartão 2/6",
+   "valor": 1578.92,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pedido Megaluz · cartão 3/6",
+   "valor": 1578.92,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pedido Megaluz · cartão 4/6",
+   "valor": 1578.92,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pedido Megaluz · cartão 5/6",
+   "valor": 1578.92,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Megaluz",
+   "desc": "Pedido Megaluz · cartão 6/6",
+   "valor": 1578.9,
+   "status": "previsto",
+   "cat": "Obra",
+   "cartao": 1
+  },
+  {
+   "data": "2026-12-04",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Pedido D'Lu · dinheiro",
+   "valor": 16000.0,
+   "status": "pago",
+   "cat": "Mobília"
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Pedido D'Lu · cartão 1/2",
+   "valor": 8000.0,
+   "status": "previsto",
+   "cat": "Mobília",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "D'Lu Decorações",
+   "desc": "Pedido D'Lu · cartão 2/2",
+   "valor": 8000.0,
+   "status": "previsto",
+   "cat": "Mobília",
+   "cartao": 1
   },
   {
    "data": "2026-11-13",
@@ -6406,7 +6224,7 @@
    "data": "2026-12-10",
    "fornecedor": "Construtora Diamond",
    "desc": "Parcela 51/80 · Mensal",
-   "valor": 9000.0,
+   "valor": 11224.4,
    "status": "previsto",
    "cat": "Imóvel"
   },
