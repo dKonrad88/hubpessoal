@@ -1,9 +1,9 @@
 {
- "geradoEm": "2026-12-04T13:03-03:00",
+ "geradoEm": "2026-12-14T09:36-03:00",
  "fonte": "Google Sheets \"Apto\"",
  "total": {
-  "total": 2588690.54,
-  "pago": 1895413.48,
+  "total": 2590179.07,
+  "pago": 1896902.0100000002,
   "restante": 693277.06
  },
  "categorias": [
@@ -21,8 +21,8 @@
   },
   {
    "nome": "Eletrodomésticos",
-   "total": 119100.32999999999,
-   "pago": 119100.32999999999,
+   "total": 120588.85999999999,
+   "pago": 120588.85999999999,
    "restante": 0.0
   },
   {
@@ -53,8 +53,8 @@
  "comodos": [
   {
    "nome": "Apartamento",
-   "total": 584677.5700000001,
-   "pago": 426759.56000000006,
+   "total": 585352.0900000001,
+   "pago": 427434.0800000001,
    "restante": 157918.01
   },
   {
@@ -113,8 +113,8 @@
   },
   {
    "nome": "Banho Master",
-   "total": 3757.01,
-   "pago": 2332.7200000000003,
+   "total": 3869.19,
+   "pago": 2444.9,
    "restante": 1424.29
   },
   {
@@ -125,8 +125,8 @@
   },
   {
    "nome": "Sala Gamer",
-   "total": 45173.99,
-   "pago": 39233.869999999995,
+   "total": 45875.81999999999,
+   "pago": 39935.69999999999,
    "restante": 5940.120000000003
   },
   {
@@ -1234,6 +1234,54 @@
    "obs": "Cartão 12x sem juros (Visa final 2910). 5 pedidos Amazon: R$ 98,00 + R$ 62,91 + R$ 49,90 + R$ 17,99 + R$ 464,48 (parte casa do pedido 701-0072635-9200264 de R$ 1.337,77; itens pessoais fora, promoção rateada)",
    "comodo": "Apartamento",
    "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-11-27",
+   "fornecedor": "AliExpress",
+   "desc": "Chave de fenda Xiaomi Mijia",
+   "qtd": "1 und",
+   "total": 177.13,
+   "pago": 177.13,
+   "entrega": null,
+   "obs": "Cartão 1x. Pedido 8216085693271576",
+   "comodo": "Sala Gamer",
+   "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-11-27",
+   "fornecedor": "AliExpress",
+   "desc": "Caixa de som Xiaomi 30W",
+   "qtd": "1 und",
+   "total": 524.7,
+   "pago": 524.7,
+   "entrega": null,
+   "obs": "Cartão 1x. Pedido 8216085693211576",
+   "comodo": "Sala Gamer",
+   "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-11-27",
+   "fornecedor": "AliExpress",
+   "desc": "Aparador de pelos de nariz Xiaomi",
+   "qtd": "1 und",
+   "total": 112.18,
+   "pago": 112.18,
+   "entrega": null,
+   "obs": "Cartão 1x. Pedido 8216085693231576",
+   "comodo": "Banho Master",
+   "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-11-27",
+   "fornecedor": "AliExpress",
+   "desc": "Aspirador portátil ABIR",
+   "qtd": "1 und",
+   "total": 674.52,
+   "pago": 674.52,
+   "entrega": null,
+   "obs": "Cartão 1x",
+   "comodo": "Apartamento",
+   "cat": "Eletrodomésticos"
   }
  ],
  "cronograma": [
@@ -1243,7 +1291,7 @@
    "tarefa": "Instalar pedras na parede",
    "comodo": "Escada",
    "obs": "Estar no apto das 07h00 às 08h00. Início terça 03/11, término sexta 13/11",
-   "status": "Em andamento",
+   "status": "Concluído",
    "tipo": "Reunião",
    "fim": "2026-11-13"
   },
@@ -1333,7 +1381,7 @@
    "tarefa": "Instalação dos 4 ar-condicionados (Suíte master, Closet, Sala Gamer e Quarto visita) - Cherrut",
    "comodo": "Suíte Master, Closet Master, Quarto Visita, Sala Gamer",
    "obs": "Semana de 07/12. Início: 07/12/2026. Prazo: 11/12/2026. 04 und: Suíte Master, Closet, Sala Gamer e Quarto Visita. Hub #18453.",
-   "status": "Pendente",
+   "status": "Concluído",
    "tipo": "Tarefa",
    "fim": "2026-12-11"
   },
@@ -5736,6 +5784,42 @@
    "fornecedor": "Amazon",
    "desc": "Utilidades da casa (cesto de roupa, potes, balde, escovas, rodo, mop, borrifadores, pá, dispensers) · cartão 12/12",
    "valor": 57.81,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "AliExpress",
+   "desc": "Chave de fenda Xiaomi Mijia · cartão 1x",
+   "valor": 177.13,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "AliExpress",
+   "desc": "Caixa de som Xiaomi 30W · cartão 1x",
+   "valor": 524.7,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "AliExpress",
+   "desc": "Aparador de pelos de nariz Xiaomi · cartão 1x",
+   "valor": 112.18,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "AliExpress",
+   "desc": "Aspirador portátil ABIR · cartão 1x",
+   "valor": 674.52,
    "status": "previsto",
    "cat": "Eletrodomésticos",
    "cartao": 1
