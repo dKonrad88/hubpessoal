@@ -455,9 +455,9 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
 @media (min-width: 1200px) {
   .detail { max-width: 1560px; padding: 24px 32px 32px; }
   .dcard { padding: 22px 28px 26px; }
-  .dcols { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 0 32px; align-items: start; }
+  .dcols { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 0 28px; align-items: start; }
   .dcols > .dcol > .dsec:first-child { margin-top: 18px; }
-  .dcols > .dcol:last-child { border-left: 1px solid var(--line); padding-left: 32px; }
+  .dcols > .dcol:last-child { border-left: 1px solid var(--line); padding-left: 28px; }
   .dcard .horizons { gap: 8px; }
   .pill { padding: 8px 6px; }
   .dsafra { flex-direction: column; gap: 4px; }
@@ -581,7 +581,7 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
     var tone = chg >= 0.5 ? "up" : chg <= -0.5 ? "down" : "flat";
     var wide = isWide();
     var split = isSplit();
-    var W = split ? 500 : wide ? 860 : 420, H = split ? 330 : wide ? 330 : 270;
+    var W = split ? 640 : wide ? 860 : 420, H = split ? 330 : wide ? 330 : 270;
     var pL = 8, pR = wide ? 64 : 58, pT = 30, pB = 34;
     var pw = W - pL - pR, ph = H - pT - pB;
     var vmin = Math.min.apply(null, values), vmax = Math.max.apply(null, values);
