@@ -41,6 +41,8 @@ def col(r,*names):
     v=r.get(norm(n))
     if v not in (None,''): return v
   return ''
+SENS=re.compile(r'pix|cpf|cnpj|titular|ag[eê]ncia|\bag\.|conta|banco|caixa econ|\d{3}\.?\d{3}\.?\d{3}-?\d{2}|\d{5,}',re.I)
+def safe(t): return ' | '.join(p.strip() for p in str(t).split('|') if p.strip() and not SENS.search(p))
 FECHADO={'Contratado','Em andamento','Finalizado'}
 G,P,C,R=load(sys.argv)
 gastos=[]
@@ -51,7 +53,7 @@ for r in table(G,'FORNECEDOR'):
   gastos.append(dict(data=dt(col(r,'DATA')),fornecedor=col(r,'FORNECEDOR'),desc=col(r,'DESCRIÇÃO'),cat=col(r,'CATEGORIA') or 'Outros/Imprevistos',
     status=st,tipo=tipo,orcado=orc,fechado=fe,pago=pg,restante=round((fe-pg) if tipo=='fechado' else 0,2),
     parcelas=col(r,'Nº PARCELAS'),proxVenc=dt(col(r,'PRÓX. VENCIMENTO','PROX VENCIMENTO')),evento=dt(col(r,'DATA EVENTO/ENTREGA')),
-    contato=col(r,'CONTATO'),obs=col(r,'OBSERVAÇÃO')))
+    contato=safe(col(r,'CONTATO')),obs=safe(col(r,'OBSERVAÇÃO'))))
 mov=[]
 for r in table(P,'PARCELA'):
   s=norm(col(r,'STATUS')); d=dt(col(r,'DATA'))
@@ -59,7 +61,7 @@ for r in table(P,'PARCELA'):
   if st=='previsto' and d and d<datetime.date.today().isoformat(): st='atrasada'
   f=col(r,'FORNECEDOR'); cat=next((g['cat'] for g in gastos if g['fornecedor']==f),'')
   mov.append(dict(data=d,fornecedor=f,desc=col(r,'DESCRIÇÃO'),parcela=col(r,'PARCELA'),valor=num(col(r,'VALOR')),status=st,forma=col(r,'FORMA'),cat=cat))
-cron=[dict(data=dt(col(r,'DATA')),resp=col(r,'RESPONSÁVEL'),tarefa=col(r,'TAREFA'),cat=col(r,'CATEGORIA'),obs=col(r,'OBSERVAÇÃO'),status=col(r,'STATUS'),tipo=col(r,'TIPO'))
+cron=[dict(data=dt(col(r,'DATA')),resp=col(r,'RESPONSÁVEL'),tarefa=col(r,'TAREFA'),cat=col(r,'CATEGORIA'),obs=safe(col(r,'OBSERVAÇÃO')),status=col(r,'STATUS'),tipo=col(r,'TIPO'))
       for r in table(C,'TAREFA') if col(r,'TAREFA')]
 # Resumo: ORÇAMENTO por categoria + células META / DATA DO CASAMENTO (formato "ROTULO,valor" em qualquer linha)
 orcCat={};meta=0;data=None
