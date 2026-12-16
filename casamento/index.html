@@ -167,6 +167,9 @@ html,body{overscroll-behavior-y:contain}
 .cvic{width:18px;height:18px;color:#9a8a70;display:block;flex:none}
 .cvside .cvic{width:20px;height:20px}
 .cd .cvic{margin:4px auto 0}
+.cvhd{display:flex;align-items:baseline;gap:8px}.cvhd .sub{font-size:13px}
+.cv2 div{padding:10px 8px}.cv2 .cvlab{display:flex;align-items:center;justify-content:center;gap:6px}.cv2 .cvlab .cvic{margin:0;width:16px;height:16px}
+.cv2 b{margin-top:2px}.cv2 em{display:block;font-style:normal;font-size:11px;color:#9a8a70;margin-top:2px}
 .chlog{display:flex;flex-direction:column;gap:10px;position:relative;z-index:1}
 .chrow{display:flex;align-items:flex-end;gap:8px;width:100%}
 .chrow.user{flex-direction:row-reverse}
@@ -265,7 +268,7 @@ html,body{overscroll-behavior-y:contain}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 /* Publicação: manter igual a casamento/version.json */
-var APP_VERSION='20261216-1117';
+var APP_VERSION='20261216-1216';
 var D=null,TAB='resumo',MES=null,CRF='todos',F={q:'',cat:'',fornecedor:'',tipo:''};
 var AC='#B08D57',AC2='#D9C29A',MU='#9a8a70',TRK='rgba(176,141,87,.15)',PAL=['#B08D57','#C9A96A','#8E7550','#D8BF8E','#A3865E','#E3D1AE'];
 var MN=['JAN','FEV','MAR','ABR','MAI','JUN','JUL','AGO','SET','OUT','NOV','DEZ'],MNL=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
@@ -437,14 +440,14 @@ function cvMatch(c){
 }
 function cvStats(list){
   var by={};CV_NIVEL.forEach(function(n){by[n[0]]={conv:0,pess:0}});
-  var ui={aenviar:0,enviado:0,confirmado:0,recusado:0},via={fisico:0,online:0},padrinhos=0,pessoas=0;
+  var ui={aenviar:0,enviado:0,confirmado:0,recusado:0},via={fisico:0,online:0},viaEnv={fisico:0,online:0},semVia=0,padrinhos=0,pessoas=0;
   (list||[]).forEach(function(c){
     var qq=cvQtd(c);pessoas+=qq;if(c.padrinho)padrinhos++;
     if(by[c.nivel]){by[c.nivel].conv++;by[c.nivel].pess+=qq}
     ui[cvUi(c)]++;
-    if(c.via==='fisico'||c.via==='online')via[c.via]++;
+    if(c.via==='fisico'||c.via==='online'){via[c.via]++;if(cvUi(c)!=='aenviar')viaEnv[c.via]++}else semVia++;
   });
-  return {n:(list||[]).length,pessoas:pessoas,padrinhos:padrinhos,by:by,ui:ui,via:via,
+  return {n:(list||[]).length,pessoas:pessoas,padrinhos:padrinhos,by:by,ui:ui,via:via,viaEnv:viaEnv,semVia:semVia,
     certeza:by.obrigatorio.pess,
     todos:by.obrigatorio.pess+by.queremos.pess+by.secouber.pess+by.pensar.pess};
 }
@@ -462,6 +465,19 @@ function cvViaIcon(v){
   return '';
 }
 function cvPadIcon(){return cvSvg('<path d="M4 16.4 6.6 8.4 10.4 13 12 6.2l1.6 6.8 3.8-4.6L20 16.4"/><path d="M5 16.4h14V19H5z"/>','Padrinho')}
+function cvWaIcon(){return cvSvg('<path d="M4.4 19.6 5.5 15.6A8 8 0 1 1 8.5 18.6z"/><path d="M9.3 8.6c.3-.4.8-.4 1 0l.7 1.5c.1.3 0 .6-.2.8l-.5.5c.6 1.2 1.5 2.1 2.7 2.7l.5-.5c.2-.2.5-.3.8-.2l1.5.7c.4.2.4.7 0 1-.6.6-1.5.9-2.4.6-2.1-.7-3.8-2.4-4.5-4.5-.3-.9 0-1.8.4-2.6z"/>','WhatsApp')}
+function cvConvCard(S){
+  var env=S.n-S.ui.aenviar,falta=S.ui.aenviar,pct=S.n?Math.round(env*100/S.n):0;
+  function box(v,ic,lab){var t=S.via[v],en=S.viaEnv[v],fa=t-en;
+    return '<div><span class="cvlab">'+ic+lab+'</span><b>'+t+'</b><em>'+en+(en===1?' enviado':' enviados')+' · '+fa+(fa===1?' falta':' faltam')+'</em></div>'}
+  return '<div class="card cvcard"><h3>Convites</h3>'
+    +'<div class="cvhd"><span class="big">'+env+'</span><span class="sub">de '+S.n+' enviados</span></div>'
+    +'<div class="bar" style="margin-top:8px" role="img" aria-label="'+env+' de '+S.n+' convites enviados"><i style="width:'+pct+'%;background:'+AC+'"></i></div>'
+    +'<div class="sub" style="margin-top:8px">'+falta+(falta===1?' falta enviar':' faltam enviar')+' · '+S.pessoas+(S.pessoas===1?' pessoa':' pessoas')+' · '+S.padrinhos+(S.padrinhos===1?' padrinho':' padrinhos')+'</div>'
+    +'<div class="cd cv2">'+box('fisico',cvViaIcon('fisico'),'Impresso')+box('online',cvWaIcon(),'WhatsApp')+'</div>'
+    +(S.semVia?'<div class="sub" style="margin-top:8px">'+S.semVia+(S.semVia===1?' convite sem forma definida':' convites sem forma definida')+'</div>':'')
+    +'</div>';
+}
 function cvSlot(html){return '<span class="cvslot"'+(html?'':' style="visibility:hidden" aria-hidden="true"')+'>'+(html||'')+'</span>'}
 function cvSub(c){return c.conjuge?e(c.conjuge):''}
 function sbClient(){
@@ -621,8 +637,7 @@ function vConv(){
   return head('Convidados')
     +(CV.note?'<div class="full banner">'+e(CV.note)+'</div>':'')
     +'<div class="card"><h3>Pessoas</h3><div class="row" style="align-items:flex-end"><div><div class="big">'+S.certeza+'</div><div class="sub">com certeza · '+S.by.obrigatorio.conv+' convites</div></div><div style="text-align:right"><div class="sub">Se todos vierem</div><div class="h" style="font-size:28px;font-weight:600;color:'+AC+'">'+S.todos+'</div></div></div>'+rows+'</div>'
-    +'<div class="card"><h3>Convite</h3><div class="big">'+S.n+'</div><div class="sub">convites · '+S.padrinhos+(S.padrinhos===1?' padrinho':' padrinhos')+'</div>'
-    +'<div class="cd"><div><b>'+S.via.fisico+'</b><span>'+cvViaIcon('fisico')+'</span></div><div><b>'+S.via.online+'</b><span>'+cvViaIcon('online')+'</span></div><div><b>'+S.ui.aenviar+'</b><span>A enviar</span></div></div></div>'
+    +cvConvCard(S)
     +'<div class="full" style="display:flex;gap:8px;align-items:center"><div class="search" style="flex:1"><input id="cvq" placeholder="Buscar nome ou cônjuge" value="'+e(CV.q)+'" oninput="cvFind(this.value)"></div><button class="addb" onclick="cvNew()" aria-label="Adicionar convite">+</button></div>'
     +'<div class="full" style="display:flex;gap:8px;flex-wrap:wrap">'+chips+'</div>'
     +'<div class="full" style="display:flex;gap:8px;flex-wrap:wrap">'+viaSel+stSel+'</div>'
