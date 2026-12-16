@@ -53,9 +53,8 @@ AJ_PAGO={'Estofare':[('2026-08-31',2/3,'Entrada (50%)'),('2026-10-30',1/3,'2ª p
 PREV=[]
 # CARTAO_FIXO (16/12/2026): linhas cujo PAGO mistura Pix e cartão sem o formato "Cartão Nx de R$ V".
 #  fornecedor -> (data em que o cartão foi passado, nº de parcelas, valor no cartão); o resto do PAGO fica
-#  na DATA da compra (à vista). CR Mármores: Pix R$ 2.500 em 30/10 + R$ 6.500 em 5x de R$ 1.300,
-#  passado no início da obra (Cronograma: 17/11/26) -> 1ª cobrança 15/12/26 pela regra do cartão.
-CARTAO_FIXO={'CR Mármores':('2026-11-17',5,6500.00)}
+#  na DATA da compra (à vista). Vazio: a CR Mármores pagou o restante em dinheiro (Diego, 16/12/2026).
+CARTAO_FIXO={}
 mov=[]
 # Cartão (regra do Diego, 27/11/2026): a fatura fecha no dia 23 e é paga no dia 15.
 #  - compra até o dia 23 -> 1ª (ou única) cobrança no dia 15 do mês seguinte;

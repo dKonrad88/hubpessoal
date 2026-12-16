@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-16T11:15-03:00",
+ "geradoEm": "2026-12-16T11:16-03:00",
  "fonte": "Google Sheets \"Apto\"",
  "total": {
   "total": 2594884.07,
@@ -355,7 +355,7 @@
    "total": 9000.0,
    "pago": 9000.0,
    "entrega": null,
-   "obs": "Pago R$2.500 via PIX. Restante R$6.500 em Cartão 5x sem juros (R$ 1.300), passado no início da obra.",
+   "obs": "Pago R$2.500 via PIX. Restante R$6.500 pago em dinheiro (quitado).",
    "comodo": "Escada",
    "cat": "Mão de obra"
   },
@@ -2276,55 +2276,10 @@
    "cat": "Climatização"
   },
   {
-   "data": "2026-12-15",
-   "fornecedor": "CR Mármores",
-   "desc": "Instalação pedras de mármore - Escada · cartão 1/5",
-   "valor": 1300.0,
-   "status": "pago",
-   "cat": "Mão de obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
-   "fornecedor": "CR Mármores",
-   "desc": "Instalação pedras de mármore - Escada · cartão 2/5",
-   "valor": 1300.0,
-   "status": "previsto",
-   "cat": "Mão de obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-02-15",
-   "fornecedor": "CR Mármores",
-   "desc": "Instalação pedras de mármore - Escada · cartão 3/5",
-   "valor": 1300.0,
-   "status": "previsto",
-   "cat": "Mão de obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-03-15",
-   "fornecedor": "CR Mármores",
-   "desc": "Instalação pedras de mármore - Escada · cartão 4/5",
-   "valor": 1300.0,
-   "status": "previsto",
-   "cat": "Mão de obra",
-   "cartao": 1
-  },
-  {
-   "data": "2027-04-15",
-   "fornecedor": "CR Mármores",
-   "desc": "Instalação pedras de mármore - Escada · cartão 5/5",
-   "valor": 1300.0,
-   "status": "previsto",
-   "cat": "Mão de obra",
-   "cartao": 1
-  },
-  {
    "data": "2026-10-30",
    "fornecedor": "CR Mármores",
-   "desc": "Instalação pedras de mármore - Escada · à vista",
-   "valor": 2500.0,
+   "desc": "Instalação pedras de mármore - Escada",
+   "valor": 9000.0,
    "status": "pago",
    "cat": "Mão de obra"
   },
