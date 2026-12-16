@@ -68,6 +68,11 @@ h3{font-size:11px;text-transform:uppercase;letter-spacing:.25em;color:#9a8a70;fo
 #gv-toast.err{color:#a35a3a}
 @media(max-width:400px){.hd .orn{letter-spacing:.32em}}
 .big{font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:600;letter-spacing:-.01em}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.mt-big{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:600;margin:6px 0 2px;line-height:1.1}.mt-ok{color:#2E7D4F}.mt-over{color:#C0392B}
+.mt-bar{height:10px;margin:14px 0 12px;background:transparent}.mt-bar i+i{margin-left:2px}.mt-fg{background:#DDE6D3}
+.mt-lg{display:flex;align-items:center;gap:8px;font-size:14px;padding:4px 0}.mt-lg .mt-l{flex:1}.mt-sq{width:11px;height:11px;border-radius:3px;display:inline-block}
+.mt-ft{margin-top:10px;padding-top:10px;border-top:1px solid rgba(176,141,87,.15);font-size:13px}
+.dark .mt-ok{color:#9fc79a}.dark .mt-over{color:#e58a7f}.dark .mt-fg{background:#7f9471}
 .bar{height:6px;border-radius:9px;background:rgba(176,141,87,.15);overflow:hidden;display:flex}.bar i{display:block;height:100%}
 .sub{font-size:12px;color:#9a8a70}.b{font-size:14px;font-weight:600}.li{padding:11px 0;border-top:1px solid rgba(176,141,87,.15)}
 .pill{font-size:11px;font-weight:600;padding:4px 10px;border-radius:20px;white-space:nowrap}.dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:7px}
@@ -271,7 +276,7 @@ html,body{overscroll-behavior-y:contain}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 /* Publicação: manter igual a casamento/version.json */
-var APP_VERSION='20261216-1222';
+var APP_VERSION='20261216-1230';
 var D=null,TAB='resumo',MES=null,CRF='todos',F={q:'',cat:'',fornecedor:'',tipo:''};
 var AC='#B08D57',AC2='#D9C29A',MU='#9a8a70',TRK='rgba(176,141,87,.15)',PAL=['#B08D57','#C9A96A','#8E7550','#D8BF8E','#A3865E','#E3D1AE'];
 var MN=['JAN','FEV','MAR','ABR','MAI','JUN','JUL','AGO','SET','OUT','NOV','DEZ'],MNL=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
@@ -295,20 +300,22 @@ function bar(p,c,h){return '<div class="bar"'+(h?' style="height:'+h+'px"':'')+'
 function mrow(m){return '<div class="row li tap" onclick="openSheet('+q(m.fornecedor||m.desc)+')"><div style="display:flex;gap:10px;align-items:center">'+dstack(m.data)+'<div><div class="b">'+e(m.fornecedor||'—')+'</div><div class="sub">'+e(m.desc)+' · '+e(m.parcela)+'</div></div></div><div style="text-align:right"><div class="b">'+b(m.valor)+'</div>'+st(m.status)+'</div></div>'}
 function dias(){return D.dataCasamento?Math.round((dl(D.dataCasamento)-dl(hoje()))/864e5):null}
 /* ---------- RESUMO ---------- */
-function vResumo(){var T=D.totais,dd=dias(),cats=D.categorias.filter(function(c){return c.projecao>0}).slice(0,6),mx=Math.max.apply(null,cats.map(function(c){return c.projecao}).concat([1]));
-  var pp=T.fechado?T.pago/T.fechado*100:0,pr=T.meta?T.projecao/T.meta*100:0,pf=T.meta?T.fechado/T.meta*100:0;
-  var pend=D.cronograma.filter(function(c){return c.status!=='Concluído'}).slice(0,3);
-  var prox=D.movimentos.filter(function(m){return m.status!=='pago'&&m.data}).sort(function(a,c){return a.data<c.data?-1:1}).slice(0,3);
+function mk(v){return 'R$ '+(Math.abs(v||0)/1000).toLocaleString('pt-BR',{minimumFractionDigits:0,maximumFractionDigits:1})+' mil'}
+function vMeta(T){var me=T.meta||0,fe=T.fechado||0,pj=T.projecao||0,fc=Math.max(0,pj-fe),sl=me-pj,base=Math.max(me,pj,1),over=sl<0;
+  function w(v){return (Math.max(0,v)/base*100).toFixed(1)+'%'}
+  function lg(c,l,v){return '<div class="mt-lg"><span class="mt-sq" style="background:'+c+'"></span><span class="mt-l">'+l+'</span><b>'+mk(v)+'</b></div>'}
+  return '<div class="card"><h3>Meta</h3><div class="sub" style="font-size:13px">Meta do casamento: '+mk(me)+'</div>'
+   +'<div class="mt-big '+(over?'mt-over':'mt-ok')+'">'+(over?'Passou '+mk(sl)+' da meta':'Sobram '+mk(sl))+'</div>'
+   +'<div class="sub" style="font-size:13px">Se tudo custar o que está orçado</div>'
+   +'<div class="bar mt-bar"><i style="width:'+w(fe)+';background:#A8865B"></i><i style="width:'+w(fc)+';background:#E3D3B8"></i>'+(over?'':'<i class="mt-fg" style="width:'+w(sl)+'"></i>')+'</div>'
+   +lg('#A8865B','Já contratado',fe)+lg('#E3D3B8','Falta contratar',fc)+(over?'':lg('#DDE6D3','Folga na meta',sl))
+   +'<div class="sub mt-ft">Do contratado, '+mk(T.pago)+' já foram pagos</div></div>'}
+function vResumo(){var T=D.totais,dd=dias();
   var dt=D.dataCasamento?dl(D.dataCasamento):null;
   var cd=dd==null?'<div class="sub">Data a definir</div>':dd<=0?'<div class="h" style="font-size:26px">💐 Casados!</div>':'<div class="cd"><div><b>'+Math.floor(dd/30)+'</b><span>meses</span></div><div><b>'+(dd%30)+'</b><span>dias</span></div><div><b>'+dd+'</b><span>dias no total</span></div></div>';
   return head('Casamento')
   +'<div class="card"><h3>Le grand jour'+(dt?' · '+dt.getDate()+' de '+MNL[dt.getMonth()].toLowerCase()+' de '+dt.getFullYear():'')+'</h3>'+cd+'</div>'
-  +'<div class="card"><h3>Contratado</h3><div class="big">'+b(T.fechado)+'</div><div class="bar" style="margin:14px 0 10px;height:8px"><i style="width:'+pp.toFixed(1)+'%;background:'+AC+'"></i></div><div class="row" style="font-size:13px"><span><span class="dot" style="background:'+AC+'"></span><b>Pago</b> '+b(T.pago)+'</span><span><span class="dot" style="background:'+AC2+'"></span><b>Restante</b> '+b(T.aPagar)+'</span></div></div>'
-  +'<div class="card"><h3>Meta</h3><div class="row"><div><div class="sub">Meta</div><div class="h" style="font-size:24px;font-weight:600">'+b(T.meta)+'</div></div><div style="text-align:right"><div class="sub">Saldo projetado</div><div class="h" style="font-size:24px;font-weight:600;color:'+(T.saldo<0?'#C0392B':AC)+'">'+b(T.saldo)+'</div></div></div>'
-   +'<div class="bar" style="margin:12px 0 8px;height:8px"><i style="width:'+Math.min(100,pf).toFixed(1)+'%;background:'+AC+'"></i><i style="width:'+Math.max(0,Math.min(100,pr)-pf).toFixed(1)+'%;background:'+AC2+'"></i></div><div class="row sub"><span>Fechado '+b(T.fechado)+'</span><span>Projeção '+b(T.projecao)+' · '+Math.round(pr)+'%</span></div></div>'
-  +'<div class="card"><h3>Por categoria · projeção</h3>'+cats.map(function(c,i){return '<div class="tap" style="padding:8px 0" onclick="openSheet('+q('cat:'+c.nome)+')"><div class="row"><span style="font-size:15px"><span class="dot" style="background:'+PAL[i%6]+'"></span>'+e(c.nome)+'</span><span class="b">'+b(c.projecao)+' ›</span></div><div class="bar" style="margin-top:7px"><i style="width:'+(c.projecao/mx*100).toFixed(1)+'%;background:'+PAL[i%6]+'"></i></div></div>'}).join('')+'</div>'
-  +'<div class="card"><h3>Próximos passos</h3>'+(pend.length?pend.map(function(c){return '<div class="row li"><div style="display:flex;gap:10px;align-items:center">'+dstack(c.data)+'<div><div class="b">'+e(c.tarefa)+'</div><div class="sub">'+e(c.resp)+'</div></div></div>'+st(c.status)+'</div>'}).join(''):'<div class="sub empty">Nada pendente</div>')+'<div class="sub tap" style="margin-top:10px;color:'+AC+';font-weight:600" onclick="go(\'crono\')">Ver cronograma completo ›</div></div>'
-  +'<div class="card"><h3>Próximos pagamentos</h3>'+(prox.length?prox.map(mrow).join(''):'<div class="sub empty">Nada a pagar</div>')+'</div>'
+  +vMeta(T)
   +'<div class="full sub" style="text-align:center">Fonte: '+e(D.fonte)+' · atualizado '+e((D.geradoEm||'').slice(0,16).replace('T',' '))+'</div>'}
 /* ---------- MÊS ---------- */
 function ym(s){return (s||'').slice(0,7)}
