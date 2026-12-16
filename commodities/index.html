@@ -227,6 +227,7 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
 .periods button { flex: 1 0 auto; min-height: 40px; padding: 0 12px; border: 0; border-radius: 9px; background: transparent; color: var(--text); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; white-space: nowrap; }
 .periods button[aria-pressed="true"] { background: var(--text); color: var(--bg); }
 .periods button:disabled { color: var(--muted); opacity: .45; cursor: not-allowed; }
+@media (max-width: 899px) { .periods { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; } .periods button { padding: 0 4px; } }
 .chart-grid { stroke: var(--line); stroke-dasharray: 3 4; stroke-width: 1; }
 .chart-ylab { font-size: 13px; font-weight: 650; fill: var(--muted); }
 .chart-label.small { font-size: 14px; }
