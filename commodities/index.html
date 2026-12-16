@@ -372,7 +372,7 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
 <script>
 (function () {
   var GROUP_ORDER = ["Grãos", "Softs", "Energia", "Óleos", "Lácteos"];
-  var FILTERS = ["Todos"].concat(GROUP_ORDER);
+  var FILTERS = GROUP_ORDER.slice();
   var GROUP_META = {
     Energia: { heading: "Energia", id: "energia" },
     "Grãos": { heading: "Grãos", id: "graos" },
@@ -382,7 +382,7 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
   };
   var TREND_LABEL = { A: "Alta ▲", N: "Neutro", Q: "Queda ▼" };
   var HORIZONS = ["1 mês", "2 meses", "3 meses", "6 meses"];
-  var current = "Todos";
+  var current = GROUP_ORDER[0];
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -646,7 +646,7 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
     });
     document.querySelectorAll("[data-group]").forEach(function (node) {
       if (node.closest && node.closest(".filters")) return;
-      node.hidden = group !== "Todos" && node.getAttribute("data-group") !== group;
+      node.hidden = node.getAttribute("data-group") !== group;
     });
   }
 
@@ -664,11 +664,11 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
       var b = el("button");
       b.type = "button";
       var dotClass = "fdot";
-      if (name !== "Todos" && GROUP_META[name]) dotClass += " " + GROUP_META[name].id;
+      if (GROUP_META[name]) dotClass += " " + GROUP_META[name].id;
       b.appendChild(el("span", dotClass));
       b.appendChild(document.createTextNode(name));
       b.setAttribute("data-group", name);
-      b.setAttribute("aria-pressed", name === "Todos" ? "true" : "false");
+      b.setAttribute("aria-pressed", name === current ? "true" : "false");
       b.addEventListener("click", function () { applyFilter(name); });
       bar.appendChild(b);
     });
@@ -718,6 +718,13 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
     table.appendChild(list);
     app.appendChild(table);
 
+    var temGrupo = (data.assets || []).some(function (a) { return a.group === current; });
+    if (!temGrupo) {
+      for (var i = 0; i < GROUP_ORDER.length; i++) {
+        if ((data.assets || []).some(function (a) { return a.group === GROUP_ORDER[i]; })) { current = GROUP_ORDER[i]; break; }
+      }
+    }
+    applyFilter(current);
   }
 
   function fail(msg) {
