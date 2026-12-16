@@ -1,9 +1,9 @@
 {
- "geradoEm": "2026-12-16T14:12+00:00",
+ "geradoEm": "2026-12-16T11:15-03:00",
  "fonte": "Google Sheets \"Apto\"",
  "total": {
-  "total": 2599753.07,
-  "pago": 1926700.41,
+  "total": 2594884.07,
+  "pago": 1921831.41,
   "restante": 673052.66
  },
  "categorias": [
@@ -21,8 +21,8 @@
   },
   {
    "nome": "Eletrodomésticos",
-   "total": 130162.86,
-   "pago": 130162.86,
+   "total": 125293.86,
+   "pago": 125293.86,
    "restante": 0.0
   },
   {
@@ -125,8 +125,8 @@
   },
   {
    "nome": "Sala Gamer",
-   "total": 51153.82,
-   "pago": 45213.7,
+   "total": 46284.82,
+   "pago": 40344.7,
    "restante": 5940.12
   },
   {
@@ -1341,42 +1341,6 @@
    "entrega": null,
    "obs": "Cartão 12x sem juros (Visa final 2910). Pedido 702-1612874-4223441 (5 Alexas, total R$ 4.705,00)",
    "comodo": "Lavabo",
-   "cat": "Eletrodomésticos"
-  },
-  {
-   "data": "2026-11-20",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim",
-   "qtd": "1 und",
-   "total": 3999.0,
-   "pago": 3999.0,
-   "entrega": null,
-   "obs": "Cartão 12x sem juros",
-   "comodo": "Sala Gamer",
-   "cat": "Eletrodomésticos"
-  },
-  {
-   "data": "2026-11-20",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5)",
-   "qtd": "1 und",
-   "total": 450.0,
-   "pago": 450.0,
-   "entrega": null,
-   "obs": "Cartão 12x sem juros",
-   "comodo": "Sala Gamer",
-   "cat": "Eletrodomésticos"
-  },
-  {
-   "data": "2026-11-20",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5)",
-   "qtd": "1 und",
-   "total": 420.0,
-   "pago": 420.0,
-   "entrega": null,
-   "obs": "Cartão 12x sem juros",
-   "comodo": "Sala Gamer",
    "cat": "Eletrodomésticos"
   }
  ],
@@ -6501,330 +6465,6 @@
    "fornecedor": "Amazon",
    "desc": "Alexa Echo Dot · cartão 12/12",
    "valor": 24.12,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2026-12-15",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim · cartão 1/12",
-   "valor": 333.25,
-   "status": "pago",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim · cartão 2/12",
-   "valor": 333.25,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-02-15",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim · cartão 3/12",
-   "valor": 333.25,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-03-15",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim · cartão 4/12",
-   "valor": 333.25,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-04-15",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim · cartão 5/12",
-   "valor": 333.25,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-05-15",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim · cartão 6/12",
-   "valor": 333.25,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-06-15",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim · cartão 7/12",
-   "valor": 333.25,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-07-15",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim · cartão 8/12",
-   "valor": 333.25,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-08-15",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim · cartão 9/12",
-   "valor": 333.25,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-09-15",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim · cartão 10/12",
-   "valor": 333.25,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-10-15",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim · cartão 11/12",
-   "valor": 333.25,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-11-15",
-   "fornecedor": "Amazon",
-   "desc": "PlayStation 5 Slim · cartão 12/12",
-   "valor": 333.25,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2026-12-15",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5) · cartão 1/12",
-   "valor": 37.5,
-   "status": "pago",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5) · cartão 2/12",
-   "valor": 37.5,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-02-15",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5) · cartão 3/12",
-   "valor": 37.5,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-03-15",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5) · cartão 4/12",
-   "valor": 37.5,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-04-15",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5) · cartão 5/12",
-   "valor": 37.5,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-05-15",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5) · cartão 6/12",
-   "valor": 37.5,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-06-15",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5) · cartão 7/12",
-   "valor": 37.5,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-07-15",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5) · cartão 8/12",
-   "valor": 37.5,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-08-15",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5) · cartão 9/12",
-   "valor": 37.5,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-09-15",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5) · cartão 10/12",
-   "valor": 37.5,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-10-15",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5) · cartão 11/12",
-   "valor": 37.5,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-11-15",
-   "fornecedor": "Amazon",
-   "desc": "Jogo GTA VI (PS5) · cartão 12/12",
-   "valor": 37.5,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2026-12-15",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5) · cartão 1/12",
-   "valor": 35.0,
-   "status": "pago",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-01-15",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5) · cartão 2/12",
-   "valor": 35.0,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-02-15",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5) · cartão 3/12",
-   "valor": 35.0,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-03-15",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5) · cartão 4/12",
-   "valor": 35.0,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-04-15",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5) · cartão 5/12",
-   "valor": 35.0,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-05-15",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5) · cartão 6/12",
-   "valor": 35.0,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-06-15",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5) · cartão 7/12",
-   "valor": 35.0,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-07-15",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5) · cartão 8/12",
-   "valor": 35.0,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-08-15",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5) · cartão 9/12",
-   "valor": 35.0,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-09-15",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5) · cartão 10/12",
-   "valor": 35.0,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-10-15",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5) · cartão 11/12",
-   "valor": 35.0,
-   "status": "previsto",
-   "cat": "Eletrodomésticos",
-   "cartao": 1
-  },
-  {
-   "data": "2027-11-15",
-   "fornecedor": "Amazon",
-   "desc": "Controle DualSense (PS5) · cartão 12/12",
-   "valor": 35.0,
    "status": "previsto",
    "cat": "Eletrodomésticos",
    "cartao": 1
