@@ -361,6 +361,87 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
 .t-sub { color: var(--muted); font-size: 1rem; margin-top: 2px; }
 .t-price { margin-top: 8px; font-size: 1.25rem; font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .state { padding: 28px 8px; font-size: 1.2rem; font-weight: 650; }
+/* ===== Layout por grupo: menu lateral (computador) e um ativo por tela (celular) ===== */
+#app.shell { max-width: none; padding: 0; }
+.side { display: none; }
+.mtop { background: var(--card); border-bottom: 1px solid var(--line); padding: 12px 16px 10px; position: sticky; top: 0; z-index: 5; }
+.mtop-row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.mtop h1 { margin: 0; font-size: 1.55rem; }
+.upd { color: var(--muted); font-size: 15px; font-weight: 650; }
+.mchips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 10px -16px 0; padding: 0 16px 2px; }
+.mchips::-webkit-scrollbar { display: none; }
+.mchip { flex: none; display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 22px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; font-size: 16px; font-weight: 750; cursor: pointer; }
+.mchip[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.mdots { display: flex; justify-content: center; gap: 6px; padding: 12px 0 0; }
+.mdots span { width: 7px; height: 7px; border-radius: 4px; background: var(--line); transition: width .15s; }
+.mdots span.on { width: 24px; background: var(--accent, var(--brand)); }
+.detail { padding: 12px 16px 110px; max-width: 760px; margin: 0 auto; }
+.dcard { background: var(--card); border: 1px solid var(--line); border-top: 6px solid var(--accent, var(--brand)); border-radius: 20px; padding: 18px; box-shadow: var(--shadow); min-width: 0; }
+.dhead { display: flex; flex-direction: column; gap: 12px; }
+.dkicker { color: var(--muted); font-size: 15px; font-weight: 650; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.dkicker .gdot { width: 10px; height: 10px; border-radius: 5px; background: var(--accent); }
+.dname { margin: 2px 0 0; font-size: 1.75rem; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; }
+.dprice .kg { font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.dprice .row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-top: 4px; }
+.dprice .usd { color: var(--muted); font-size: 16px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.dprice .chg { margin: 0; font-size: 1.15rem; }
+.dprice .since { margin: 0; font-size: 15px; }
+.dsec { margin-top: 20px; }
+.dsec-t { color: var(--muted); font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 8px; }
+.dsec p { margin: 0; color: var(--text-soft); }
+.dcard .horizons { margin-top: 0; }
+.dcard .bullets { margin-top: 0; gap: 12px; }
+.dsafra { display: flex; flex-direction: column; gap: 4px; background: var(--chip); border-radius: 12px; padding: 12px 14px; font-size: 16px; line-height: 1.45; }
+.prev { margin-top: 18px; }
+.prev summary { cursor: pointer; font-weight: 750; color: var(--accent-ink); min-height: 44px; display: flex; align-items: center; }
+.prev h3 { font-size: 15px; margin: 12px 0 6px; color: var(--muted); }
+.prev ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 8px; color: var(--text-soft); }
+.mbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; display: flex; gap: 10px; padding: 10px 16px calc(12px + env(safe-area-inset-bottom)); background: var(--card); border-top: 1px solid var(--line); }
+.mbar button { flex: 1; min-width: 0; min-height: 52px; border-radius: 14px; font: inherit; font-size: 16px; font-weight: 750; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 12px; }
+.mbar .bprev { background: var(--card); color: var(--text); border: 1px solid var(--line); }
+.mbar .bnext { background: var(--text); color: var(--bg); border: 1px solid var(--text); }
+.nino-card .gauge { margin-top: 18px; }
+button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+@media (min-width: 900px) {
+  body { font-size: 16px; }
+  #app.shell { display: grid; grid-template-columns: 320px minmax(0, 1fr); min-height: 100vh; }
+  .mtop, .mbar, .mdots { display: none; }
+  .side { display: flex; flex-direction: column; position: sticky; top: 0; height: 100vh; background: var(--card); border-right: 1px solid var(--line); }
+  .side-head { padding: 22px 20px 16px; border-bottom: 1px solid var(--line); }
+  .side-head h1 { margin: 0; font-size: 1.5rem; }
+  .side-head .upd { margin-top: 4px; font-size: 13px; }
+  .side-nav { flex: 1; overflow-y: auto; padding: 10px 10px 24px; display: flex; flex-direction: column; gap: 4px; }
+  .sg-head { all: unset; box-sizing: border-box; width: 100%; display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 10px; cursor: pointer; font-size: 15px; font-weight: 800; color: var(--text); }
+  .sg-head:hover { background: var(--chip); }
+  .sg-head:focus-visible { outline: 3px solid var(--brand); outline-offset: -3px; }
+  .sg-dot { width: 10px; height: 10px; border-radius: 5px; background: var(--accent); flex: none; }
+  .sg-name { flex: 1; }
+  .sg-count { color: var(--muted); font-size: 13px; font-weight: 650; }
+  .sg-chev { width: 8px; height: 8px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform .15s; margin: 0 4px 0 2px; }
+  .sgroup.open .sg-chev { transform: rotate(45deg); }
+  .sg-list { display: flex; flex-direction: column; gap: 2px; padding: 0 0 8px 14px; margin-left: 4px; border-left: 2px solid var(--line); }
+  .sitem { all: unset; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 8px 10px; border-radius: 9px; cursor: pointer; }
+  .sitem:hover { background: var(--chip); }
+  .sitem:focus-visible { outline: 3px solid var(--brand); outline-offset: -3px; }
+  .sitem[aria-current="true"] { background: var(--chip); box-shadow: inset 3px 0 0 var(--accent); }
+  .si-name { font-size: 15px; font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sitem[aria-current="true"] .si-name { font-weight: 800; }
+  .si-chg { font-size: 13px; font-weight: 800; text-align: right; white-space: nowrap; }
+  .si-chg.up { color: var(--up); } .si-chg.down { color: var(--down); } .si-chg.flat { color: var(--flat); }
+  .si-kg { grid-column: 1 / -1; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .detail { padding: 32px 40px 48px; max-width: 900px; margin: 0; }
+  .dcard { padding: 26px 30px; }
+  .dhead { flex-direction: row; justify-content: space-between; align-items: flex-start; }
+  .dprice { text-align: right; }
+  .dprice .row { justify-content: flex-end; }
+  .dname { font-size: 2rem; }
+  .dcard .horizons { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .pill .v { font-size: 1.05rem; } .pill .h, .pill .ch { font-size: 14px; }
+  .chart-head .lbl, .chart-head .pct { font-size: 14px; }
+  .chart svg { max-height: 300px; }
+  .dsafra { flex-direction: row; gap: 28px; font-size: 14px; }
+  .dsec p, .dcard .bullets { font-size: 15.5px; line-height: 1.55; }
+}
 [hidden] { display: none !important; }
 </style>
 </head>
@@ -372,7 +453,6 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
 <script>
 (function () {
   var GROUP_ORDER = ["Grãos", "Softs", "Energia", "Óleos", "Lácteos"];
-  var FILTERS = GROUP_ORDER.slice();
   var GROUP_META = {
     Energia: { heading: "Energia", id: "energia" },
     "Grãos": { heading: "Grãos", id: "graos" },
@@ -382,7 +462,6 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
   };
   var TREND_LABEL = { A: "Alta ▲", N: "Neutro", Q: "Queda ▼" };
   var HORIZONS = ["1 mês", "2 meses", "3 meses", "6 meses"];
-  var current = GROUP_ORDER[0];
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -464,6 +543,7 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
       if (!yearTicks.length || yearTicks[yearTicks.length - 1].year !== year) yearTicks.push({ i: i, year: year });
     }
     if (yearTicks.length > 4 && monthAt(a.monthlyStart, 0).month >= 10) yearTicks.shift();
+    yearTicks = yearTicks.filter(function (t, k) { return k > 0 || yearTicks.length < 2 || xAt(yearTicks[1].i) - xAt(t.i) >= 64; });
     function labelPos(i, kind) {
       var x = coords[i].x, y = coords[i].y;
       if (kind === "current") return { x: x + 8, y: y < 22 ? y + 20 : y - 6, anchor: "start" };
@@ -524,41 +604,6 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
       grid.appendChild(pill);
     }
     return grid;
-  }
-
-  function card(a) {
-    var meta = GROUP_META[a.group] || { id: "energia", heading: a.group };
-    var node = el("article", "card g-" + meta.id);
-    node.setAttribute("data-ticker", a.ticker);
-    node.appendChild(el("div", "name", a.name));
-    if (a.safraMundo || a.safraBrasil) {
-      var safra = el("div", "safra");
-      if (a.safraMundo) safra.appendChild(el("div", null, a.safraMundo.indexOf(":") >= 0 ? a.safraMundo : "Safra mundial: " + a.safraMundo));
-      if (a.safraBrasil) safra.appendChild(el("div", null, "Safra Brasil: " + a.safraBrasil));
-      node.appendChild(safra);
-    }
-    var sub = el("div", "sub");
-    sub.appendChild(el("span", "ticker", a.ticker));
-    sub.appendChild(document.createTextNode(" · " + a.sub));
-    node.appendChild(sub);
-    node.appendChild(el("div", "price", a.price));
-    if (a.priceKg) node.appendChild(el("div", "price-kg", a.priceKg));
-    node.appendChild(el("div", "chg " + (a.chgDir || "flat"), a.chg));
-    node.appendChild(el("div", "since", a._chgShort || ""));
-    if (a.orig) node.appendChild(el("div", "orig", a.orig));
-    var ul = el("ul", "bullets");
-    (a.bullets || []).forEach(function (item) { ul.appendChild(el("li", null, item)); });
-    node.appendChild(ul);
-    var chart = monthlyChart(a);
-    if (chart) node.appendChild(chart);
-    var det = el("details", "why");
-    var sum = el("summary", null, "Por que essa tendência?");
-    det.appendChild(sum);
-    det.appendChild(el("p", null, a.why));
-    node.appendChild(det);
-    node.appendChild(el("div", "trend-kicker", "Tendência prevista para os próximos"));
-    node.appendChild(horizons(a.trends || [], a.changed || []));
-    return node;
   }
 
   function fmtC(v) {
@@ -626,105 +671,277 @@ h2 { font-size: 1.55rem; line-height: 1.2; margin: 26px 0 12px; font-weight: 800
     return box;
   }
 
-  function tableItem(a, chgShort) {
-    var meta = GROUP_META[a.group] || { id: "energia" };
-    var li = el("li", "titem g-" + meta.id);
-    li.setAttribute("data-group", a.group);
-    li.appendChild(el("div", "t-name", a.name));
-    li.appendChild(el("div", "t-sub", a.ticker));
-    li.appendChild(el("div", "t-price", a.price));
-    li.appendChild(el("div", "chg " + (a.chgDir || "flat"), a.chg));
-    li.appendChild(el("div", "since", chgShort));
-    li.appendChild(horizons(a.trends || [], a.changed || []));
-    return li;
+  var UI_KEY = "commodities-ui-v1";
+  var NINO = "__elnino__";
+  var DATA = null;
+  var ui = (function () {
+    try { var u = JSON.parse(localStorage.getItem(UI_KEY) || "{}"); return { sel: u.sel || null, open: u.open || null }; }
+    catch (e) { return { sel: null, open: null }; }
+  })();
+  function saveUI() { try { localStorage.setItem(UI_KEY, JSON.stringify(ui)); } catch (e) {} }
+  function gid(g) { return (GROUP_META[g] || { id: "energia" }).id; }
+  function groups() {
+    return GROUP_ORDER.map(function (g) {
+      return { g: g, items: (DATA.assets || []).filter(function (a) { return a.group === g; }) };
+    }).filter(function (x) { return x.items.length; });
+  }
+  function findAsset(name) {
+    var all = DATA.assets || [];
+    for (var i = 0; i < all.length; i++) if (all[i].name === name) return all[i];
+    return null;
+  }
+  function selGroup() {
+    if (ui.sel === NINO) return NINO;
+    var a = findAsset(ui.sel);
+    return a ? a.group : null;
+  }
+  function kgText(a) { return a.priceKg || a.price; }
+
+  function assetDetail(a) {
+    var node = el("article", "dcard g-" + gid(a.group));
+    var head = el("div", "dhead");
+    var left = el("div");
+    var kick = el("div", "dkicker");
+    kick.appendChild(el("span", "gdot"));
+    kick.appendChild(document.createTextNode(a.group + (a.sub ? " · contrato " + a.sub : "") + (a.ticker ? " · " + a.ticker : "")));
+    left.appendChild(kick);
+    left.appendChild(el("h2", "dname", a.name));
+    head.appendChild(left);
+    var pr = el("div", "dprice");
+    pr.appendChild(el("div", "kg", kgText(a)));
+    var row = el("div", "row");
+    if (a.priceKg) row.appendChild(el("span", "usd", a.price));
+    row.appendChild(el("span", "chg " + (a.chgDir || "flat"), a.chg));
+    row.appendChild(el("span", "since", DATA.chgShort || ""));
+    pr.appendChild(row);
+    if (a.orig) pr.appendChild(el("div", "orig", a.orig));
+    head.appendChild(pr);
+    node.appendChild(head);
+
+    var s1 = el("section", "dsec");
+    s1.appendChild(el("h3", "dsec-t", "Tendência prevista"));
+    s1.appendChild(horizons(a.trends || [], a.changed || []));
+    node.appendChild(s1);
+
+    var chart = monthlyChart(a);
+    if (chart) { var s2 = el("section", "dsec"); s2.appendChild(chart); node.appendChild(s2); }
+
+    if (a.why) {
+      var s3 = el("section", "dsec");
+      s3.appendChild(el("h3", "dsec-t", "Por que essa tendência"));
+      s3.appendChild(el("p", null, a.why));
+      node.appendChild(s3);
+    }
+    if ((a.bullets || []).length) {
+      var s4 = el("section", "dsec");
+      s4.appendChild(el("h3", "dsec-t", "Notícias" + (DATA.newsDate ? " · " + DATA.newsDate : "")));
+      var ul = el("ul", "bullets");
+      a.bullets.forEach(function (t) { ul.appendChild(el("li", null, t)); });
+      s4.appendChild(ul);
+      node.appendChild(s4);
+    }
+    if (a.safraMundo || a.safraBrasil) {
+      var sf = el("div", "dsec dsafra");
+      if (a.safraMundo) sf.appendChild(el("div", null, a.safraMundo.indexOf(":") >= 0 ? a.safraMundo : "Safra mundial: " + a.safraMundo));
+      if (a.safraBrasil) sf.appendChild(el("div", null, "Safra Brasil: " + a.safraBrasil));
+      node.appendChild(sf);
+    }
+    var pn = a.prevNews || [];
+    if (pn.length && pn.some(function (x) { return x && x.length; })) {
+      var det = el("details", "prev");
+      det.appendChild(el("summary", null, "Notícias anteriores"));
+      pn.forEach(function (list, i) {
+        if (!list || !list.length) return;
+        det.appendChild(el("h3", null, (DATA.prevNewsDates || [])[i] || ""));
+        var ul2 = el("ul");
+        list.forEach(function (t) { ul2.appendChild(el("li", null, t)); });
+        det.appendChild(ul2);
+      });
+      node.appendChild(det);
+    }
+    return node;
   }
 
-  function applyFilter(group) {
-    current = group;
-    document.querySelectorAll(".filters button").forEach(function (b) {
-      b.setAttribute("aria-pressed", b.getAttribute("data-group") === group ? "true" : "false");
-    });
-    document.querySelectorAll("[data-group]").forEach(function (node) {
-      if (node.closest && node.closest(".filters")) return;
-      node.hidden = node.getAttribute("data-group") !== group;
-    });
+  function ninoDetail() {
+    var node = el("article", "dcard nino-card");
+    node.style.setProperty("--accent", "var(--warn-border)");
+    var kick = el("div", "dkicker");
+    kick.appendChild(el("span", "gdot"));
+    kick.appendChild(document.createTextNode("Clima"));
+    node.appendChild(kick);
+    node.appendChild(el("h2", "dname", "El Niño"));
+    var call = el("div", "dsec");
+    call.appendChild(el("div", "lead", DATA.elNinoLead || ""));
+    var topics = el("ul", "topics");
+    (DATA.elNino || []).forEach(function (t) { topics.appendChild(el("li", null, t)); });
+    call.appendChild(topics);
+    node.appendChild(call);
+    var g = gauge(DATA.elNinoGauge);
+    if (g) node.appendChild(g);
+    return node;
+  }
+
+  function select(key) {
+    ui.sel = key;
+    var g = selGroup();
+    if (g && g !== NINO) ui.open[g] = true;
+    saveUI();
+    paint(true);
+  }
+  function step(dir) {
+    var g = selGroup();
+    if (!g || g === NINO) return;
+    var items = groups().filter(function (x) { return x.g === g; })[0].items;
+    var i = items.map(function (a) { return a.name; }).indexOf(ui.sel);
+    select(items[(i + dir + items.length) % items.length].name);
   }
 
   function render(data) {
+    DATA = data;
+    var gs = groups();
+    if (!ui.open) { ui.open = {}; ui.open[gs[0].g] = true; }
+    if (ui.sel !== NINO && !findAsset(ui.sel)) ui.sel = gs[0].items[0].name;
+    var sg = selGroup();
+    if (sg && sg !== NINO) ui.open[sg] = true;
+
     var app = document.getElementById("app");
     app.replaceChildren();
-    app.appendChild(el("h1", null, "Commodities"));
-    var top = el("div", "update-card");
-    top.appendChild(el("div", "update-k", "Última atualização"));
-    top.appendChild(el("div", "update-v", data.updatedAt));
-    var bar = el("div", "filters");
-    bar.setAttribute("role", "group");
-    bar.setAttribute("aria-label", "Filtrar por grupo");
-    FILTERS.forEach(function (name) {
-      var b = el("button");
-      b.type = "button";
-      var dotClass = "fdot";
-      if (GROUP_META[name]) dotClass += " " + GROUP_META[name].id;
-      b.appendChild(el("span", dotClass));
-      b.appendChild(document.createTextNode(name));
-      b.setAttribute("data-group", name);
-      b.setAttribute("aria-pressed", name === current ? "true" : "false");
-      b.addEventListener("click", function () { applyFilter(name); });
-      bar.appendChild(b);
-    });
-    top.appendChild(bar);
-    app.appendChild(top);
+    app.className = "shell";
 
-    GROUP_ORDER.forEach(function (g) {
-      var meta = GROUP_META[g];
-      var assets = (data.assets || []).filter(function (a) { return a.group === g; });
-      if (!assets.length) return;
-      var sec = el("section", "group g-" + meta.id);
-      sec.id = meta.id;
-      sec.setAttribute("data-group", g);
-      sec.appendChild(el("h2", null, meta.heading));
-      var cards = el("div", "cards");
-      assets.forEach(function (a) {
-        a._chgShort = data.chgShort;
-        cards.appendChild(card(a));
+    var side = el("aside", "side");
+    var sh = el("div", "side-head");
+    sh.appendChild(el("h1", null, "Commodities"));
+    sh.appendChild(el("div", "upd", "Atualizado em " + data.updatedAt));
+    side.appendChild(sh);
+    var nav = el("nav", "side-nav");
+    nav.setAttribute("aria-label", "Ativos por grupo");
+    gs.forEach(function (x) {
+      var grp = el("div", "sgroup g-" + gid(x.g));
+      grp.setAttribute("data-g", x.g);
+      var hb = el("button", "sg-head");
+      hb.type = "button";
+      var listId = "sg-" + gid(x.g);
+      hb.setAttribute("aria-controls", listId);
+      hb.appendChild(el("span", "sg-dot"));
+      hb.appendChild(el("span", "sg-name", (GROUP_META[x.g] || {}).heading || x.g));
+      hb.appendChild(el("span", "sg-count", String(x.items.length)));
+      hb.appendChild(el("span", "sg-chev"));
+      hb.addEventListener("click", function () { ui.open[x.g] = !ui.open[x.g]; saveUI(); paint(false); });
+      grp.appendChild(hb);
+      var list = el("div", "sg-list");
+      list.id = listId;
+      x.items.forEach(function (a) {
+        var b = el("button", "sitem");
+        b.type = "button";
+        b.setAttribute("data-key", a.name);
+        b.appendChild(el("span", "si-name", a.name));
+        b.appendChild(el("span", "si-chg " + (a.chgDir || "flat"), a.chg));
+        b.appendChild(el("span", "si-kg", kgText(a)));
+        b.addEventListener("click", function () { select(a.name); });
+        list.appendChild(b);
       });
-      sec.appendChild(cards);
-      app.appendChild(sec);
+      grp.appendChild(list);
+      nav.appendChild(grp);
     });
+    var ng = el("div", "sgroup");
+    ng.style.setProperty("--accent", "var(--warn-border)");
+    var nb = el("button", "sg-head");
+    nb.type = "button";
+    nb.setAttribute("data-key", NINO);
+    nb.appendChild(el("span", "sg-dot"));
+    nb.appendChild(el("span", "sg-name", "El Niño"));
+    nb.addEventListener("click", function () { select(NINO); });
+    ng.appendChild(nb);
+    nav.appendChild(ng);
+    side.appendChild(nav);
+    app.appendChild(side);
 
-    var nino = el("section");
-    nino.id = "elnino";
-    nino.appendChild(el("h2", null, "El Niño"));
-    var call = el("div", "callout");
-    call.appendChild(el("div", "lead", data.elNinoLead));
-    var topics = el("ul", "topics");
-    (data.elNino || []).forEach(function (item) { topics.appendChild(el("li", null, item)); });
-    call.appendChild(topics);
-    nino.appendChild(call);
-    var g = gauge(data.elNinoGauge);
-    if (g) nino.appendChild(g);
-    app.appendChild(nino);
-
-    var table = el("section");
-    table.id = "tendencias";
-    table.appendChild(el("h2", null, "Tendências em tabela"));
-    table.appendChild(el("p", "caption", "O que tende a acontecer em 1, 2, 3 e 6 meses. Alta ▲, Neutro e Queda ▼. ↻ mudou desde a leitura anterior."));
-    var list = el("ul", "tlist");
-    GROUP_ORDER.forEach(function (g) {
-      (data.assets || []).forEach(function (a) {
-        if (a.group === g) list.appendChild(tableItem(a, data.chgShort));
-      });
+    var col = el("div", "col");
+    var top = el("header", "mtop");
+    var tr = el("div", "mtop-row");
+    tr.appendChild(el("h1", null, "Commodities"));
+    tr.appendChild(el("span", "upd", data.updatedAt.replace(/\/\d{4} às /, " · ").replace(/\s*\(.*\)$/, "")));
+    top.appendChild(tr);
+    var chips = el("nav", "mchips");
+    chips.setAttribute("aria-label", "Grupos");
+    gs.concat([{ g: NINO }]).forEach(function (x) {
+      var c = el("button", "mchip" + (x.g === NINO ? "" : " g-" + gid(x.g)));
+      c.type = "button";
+      c.setAttribute("data-g", x.g);
+      c.textContent = x.g === NINO ? "El Niño" : x.g;
+      c.addEventListener("click", function () { select(x.g === NINO ? NINO : x.items[0].name); });
+      chips.appendChild(c);
     });
-    table.appendChild(list);
-    app.appendChild(table);
+    top.appendChild(chips);
+    col.appendChild(top);
+    var dots = el("div", "mdots");
+    dots.setAttribute("aria-hidden", "true");
+    col.appendChild(dots);
+    var main = el("main", "detail");
+    main.id = "detail";
+    col.appendChild(main);
+    app.appendChild(col);
 
-    var temGrupo = (data.assets || []).some(function (a) { return a.group === current; });
-    if (!temGrupo) {
-      for (var i = 0; i < GROUP_ORDER.length; i++) {
-        if ((data.assets || []).some(function (a) { return a.group === GROUP_ORDER[i]; })) { current = GROUP_ORDER[i]; break; }
-      }
+    var bar = el("div", "mbar");
+    var bp = el("button", "bprev"); bp.type = "button";
+    var bn = el("button", "bnext"); bn.type = "button";
+    bp.addEventListener("click", function () { step(-1); });
+    bn.addEventListener("click", function () { step(1); });
+    bar.appendChild(bp); bar.appendChild(bn);
+    app.appendChild(bar);
+
+    var sx = null, sy = null;
+    main.addEventListener("touchstart", function (e) { var t = e.touches[0]; sx = t.clientX; sy = t.clientY; }, { passive: true });
+    main.addEventListener("touchend", function (e) {
+      if (sx == null) return;
+      var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+      sx = null;
+      if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.5) step(dx < 0 ? 1 : -1);
+    }, { passive: true });
+
+    paint(false);
+  }
+
+  function paint(scroll) {
+    var g = selGroup();
+    document.querySelectorAll(".sgroup[data-g]").forEach(function (n) {
+      var open = !!ui.open[n.getAttribute("data-g")];
+      n.classList.toggle("open", open);
+      n.querySelector(".sg-head").setAttribute("aria-expanded", open ? "true" : "false");
+      n.querySelector(".sg-list").hidden = !open;
+    });
+    document.querySelectorAll("[data-key]").forEach(function (n) {
+      if (n.getAttribute("data-key") === ui.sel) n.setAttribute("aria-current", "true");
+      else n.removeAttribute("aria-current");
+    });
+    var pressed = null;
+    document.querySelectorAll(".mchip").forEach(function (c) {
+      var on = c.getAttribute("data-g") === g;
+      c.setAttribute("aria-pressed", on ? "true" : "false");
+      if (on) pressed = c;
+    });
+    if (pressed && scroll && pressed.scrollIntoView) pressed.scrollIntoView({ block: "nearest", inline: "center" });
+
+    var main = document.getElementById("detail");
+    var dots = document.querySelector(".mdots");
+    var bar = document.querySelector(".mbar");
+    dots.replaceChildren();
+    if (g === NINO) {
+      main.replaceChildren(ninoDetail());
+      bar.hidden = true;
+      dots.className = "mdots";
+    } else {
+      var items = groups().filter(function (x) { return x.g === g; })[0].items;
+      var i = items.map(function (a) { return a.name; }).indexOf(ui.sel);
+      main.replaceChildren(assetDetail(items[i]));
+      dots.className = "mdots g-" + gid(g);
+      items.forEach(function (a, j) { dots.appendChild(el("span", j === i ? "on" : null)); });
+      var n = items.length;
+      bar.hidden = n < 2;
+      bar.querySelector(".bprev").textContent = n > 2 ? "← " + items[(i - 1 + n) % n].name : "← Anterior";
+      bar.querySelector(".bnext").textContent = (n > 2 ? items[(i + 1) % n].name : "Próximo") + " →";
     }
-    applyFilter(current);
+    if (scroll) { window.scrollTo(0, 0); }
   }
 
   function fail(msg) {
