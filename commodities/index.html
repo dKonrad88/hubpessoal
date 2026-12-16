@@ -1055,7 +1055,14 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
     return res.json();
   }).then(function (data) {
     if (!data || !data.assets || !data.assets.length) throw new Error("vazio");
-    render(data);
+    return fetch("daily.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; })
+      .then(function (daily) {
+        var ser = (daily && daily.series) || {};
+        data.assets.forEach(function (a) { if (!a.dailyKgBRL && ser[a.ticker]) a.dailyKgBRL = ser[a.ticker]; });
+        render(data);
+      });
   }).catch(function () {
     fail("Não foi possível carregar as notícias. Confira a internet e abra de novo.");
   });

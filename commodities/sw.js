@@ -2,7 +2,7 @@
    Escopo: a pasta do script. No GitHub Pages isso é /hubpessoal/commodities/.
    index.html e data.json entram em network-first (a edição nova aparece sozinha).
    Sem rede, a última cópia em cache abre. */
-var CACHE = 'commodities-v7';
+var CACHE = 'commodities-v8';
 
 self.addEventListener('install', function (e) {
   var scope = self.registration.scope;
@@ -28,7 +28,8 @@ self.addEventListener('activate', function (e) {
 function shellCacheUrl(url) {
   var scope = self.registration.scope;
   if (url.href.indexOf(scope) !== 0) return null;
-  if (/\/data\.json$/.test(url.pathname)) return scope + 'data.json';
+  var dm = url.pathname.match(/\/(data|daily)\.json$/);
+  if (dm) return scope + dm[1] + '.json';
   if (url.href === scope || url.href.indexOf(scope + 'index.html') === 0) return scope + 'index.html';
   return null;
 }
