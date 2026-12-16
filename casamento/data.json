@@ -1,6 +1,6 @@
 {
  "exemplo": false,
- "geradoEm": "2026-11-04T16:03-03:00",
+ "geradoEm": "2026-12-16T11:17-03:00",
  "fonte": "Google Sheets \"Casamento\"",
  "dataCasamento": "2027-10-16",
  "totais": {
@@ -1450,11 +1450,11 @@
    "tipo": "Tarefa"
   },
   {
-   "data": "2027-10-14",
-   "resp": "Diego",
-   "tarefa": "Pagar o restante do DJ Polver",
-   "cat": "Música/DJ/Banda",
-   "obs": "Solicitado por Débora; fornecedor DJ Polver; valor não informado",
+   "data": null,
+   "resp": "Débora e Diego",
+   "tarefa": "Marcar nova reunião do buffet",
+   "cat": "Buffet/Gastronomia",
+   "obs": "",
    "status": "Pendente",
    "tipo": "Tarefa"
   }
