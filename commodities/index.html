@@ -452,6 +452,20 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
   .dsafra { flex-direction: row; gap: 28px; font-size: 14px; }
   .dsec p, .dcard .bullets { font-size: 15.5px; line-height: 1.55; }
 }
+@media (min-width: 1200px) {
+  .detail { max-width: 1560px; padding: 24px 32px 32px; }
+  .dcard { padding: 22px 28px 26px; }
+  .dcols { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 0 32px; align-items: start; }
+  .dcols > .dcol > .dsec:first-child { margin-top: 18px; }
+  .dcols > .dcol:last-child { border-left: 1px solid var(--line); padding-left: 32px; }
+  .dcard .horizons { gap: 8px; }
+  .pill { padding: 8px 6px; }
+  .dsafra { flex-direction: column; gap: 4px; }
+  .periods button { padding: 0 6px; font-size: 13.5px; min-height: 36px; }
+  .dsec p, .dcard .bullets { font-size: 14.5px; line-height: 1.5; }
+  .dcard .bullets { gap: 8px; }
+  .dsec { margin-top: 16px; }
+}
 [hidden] { display: none !important; }
 </style>
 </head>
@@ -532,6 +546,7 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
   ];
   var MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
   function isWide() { return window.matchMedia && window.matchMedia("(min-width: 900px)").matches; }
+  function isSplit() { return window.matchMedia && window.matchMedia("(min-width: 1200px)").matches; }
   function seriesFor(a, months) {
     /* Série diária opcional: a.dailyKgBRL = [["2026-12-16", 1.00], ...] (mais antiga primeiro). */
     var daily = (a.dailyKgBRL || []).filter(function (p) { return p && p.length === 2 && isFinite(p[1]); }).map(function (p) {
@@ -565,7 +580,8 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
     var chg = first === 0 ? 0 : ((last / first) - 1) * 100;
     var tone = chg >= 0.5 ? "up" : chg <= -0.5 ? "down" : "flat";
     var wide = isWide();
-    var W = wide ? 860 : 420, H = wide ? 330 : 270;
+    var split = isSplit();
+    var W = split ? 500 : wide ? 860 : 420, H = split ? 330 : wide ? 330 : 270;
     var pL = 8, pR = wide ? 64 : 58, pT = 30, pB = 34;
     var pw = W - pL - pR, ph = H - pT - pB;
     var vmin = Math.min.apply(null, values), vmax = Math.max.apply(null, values);
@@ -813,20 +829,25 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
     if (a.orig) pr.appendChild(el("div", "orig", a.orig));
     head.appendChild(pr);
     node.appendChild(head);
+    var cols = el("div", "dcols");
+    var colL = el("div", "dcol");
+    var colR = el("div", "dcol");
+    cols.appendChild(colL); cols.appendChild(colR);
+    node.appendChild(cols);
 
     var s1 = el("section", "dsec");
     s1.appendChild(el("h3", "dsec-t", "Tendência prevista"));
     s1.appendChild(horizons(a.trends || [], a.changed || []));
-    node.appendChild(s1);
+    colL.appendChild(s1);
 
     var chart = monthlyChart(a);
-    if (chart) { var s2 = el("section", "dsec"); s2.appendChild(chart); node.appendChild(s2); }
+    if (chart) { var s2 = el("section", "dsec"); s2.appendChild(chart); colL.appendChild(s2); }
 
     if (a.why) {
       var s3 = el("section", "dsec");
       s3.appendChild(el("h3", "dsec-t", "Por que essa tendência"));
       s3.appendChild(el("p", null, a.why));
-      node.appendChild(s3);
+      colR.appendChild(s3);
     }
     if ((a.bullets || []).length) {
       var s4 = el("section", "dsec");
@@ -834,13 +855,13 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
       var ul = el("ul", "bullets");
       a.bullets.forEach(function (t) { ul.appendChild(el("li", null, t)); });
       s4.appendChild(ul);
-      node.appendChild(s4);
+      colR.appendChild(s4);
     }
     if (a.safraMundo || a.safraBrasil) {
       var sf = el("div", "dsec dsafra");
       if (a.safraMundo) sf.appendChild(el("div", null, a.safraMundo.indexOf(":") >= 0 ? a.safraMundo : "Safra mundial: " + a.safraMundo));
       if (a.safraBrasil) sf.appendChild(el("div", null, "Safra Brasil: " + a.safraBrasil));
-      node.appendChild(sf);
+      colR.appendChild(sf);
     }
     var pn = a.prevNews || [];
     if (pn.length && pn.some(function (x) { return x && x.length; })) {
@@ -853,7 +874,7 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
         list.forEach(function (t) { ul2.appendChild(el("li", null, t)); });
         det.appendChild(ul2);
       });
-      node.appendChild(det);
+      colR.appendChild(det);
     }
     return node;
   }
@@ -996,9 +1017,9 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
     }, { passive: true });
 
     if (window.matchMedia && !render._mq) {
-      render._mq = window.matchMedia("(min-width: 900px)");
+      render._mq = [window.matchMedia("(min-width: 900px)"), window.matchMedia("(min-width: 1200px)")];
       var onMq = function () { paint(false); };
-      if (render._mq.addEventListener) render._mq.addEventListener("change", onMq); else if (render._mq.addListener) render._mq.addListener(onMq);
+      render._mq.forEach(function (q) { if (q.addEventListener) q.addEventListener("change", onMq); else if (q.addListener) q.addListener(onMq); });
     }
     paint(false);
   }
