@@ -166,6 +166,9 @@ html,body{overscroll-behavior-y:contain}
 .cvside .pill{min-width:92px;width:92px;text-align:center;box-sizing:border-box}
 .cvic{width:18px;height:18px;color:#9a8a70;display:block;flex:none}
 .cvside .cvic{width:20px;height:20px}
+.pill.cvsent{background:#DDE6D3;color:#4F6B3E;display:inline-flex;align-items:center;justify-content:center;gap:4px}
+.pill.cvsent svg{width:11px;height:11px;stroke-width:2.2;flex:none}
+.dark .pill.cvsent{background:rgba(110,140,90,.28);color:#c9dbb8}
 .cd .cvic{margin:4px auto 0}
 .cvhd{display:flex;align-items:baseline;gap:8px}.cvhd .sub{font-size:13px}
 .cv2 div{padding:10px 8px}.cv2 .cvlab{display:flex;align-items:center;justify-content:center;gap:6px}.cv2 .cvlab .cvic{margin:0;width:16px;height:16px}
@@ -268,7 +271,7 @@ html,body{overscroll-behavior-y:contain}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 /* Publicação: manter igual a casamento/version.json */
-var APP_VERSION='20261216-1216';
+var APP_VERSION='20261216-1222';
 var D=null,TAB='resumo',MES=null,CRF='todos',F={q:'',cat:'',fornecedor:'',tipo:''};
 var AC='#B08D57',AC2='#D9C29A',MU='#9a8a70',TRK='rgba(176,141,87,.15)',PAL=['#B08D57','#C9A96A','#8E7550','#D8BF8E','#A3865E','#E3D1AE'];
 var MN=['JAN','FEV','MAR','ABR','MAI','JUN','JUL','AGO','SET','OUT','NOV','DEZ'],MNL=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
@@ -454,6 +457,7 @@ function cvStats(list){
 function cvLab(arr,k){for(var i=0;i<arr.length;i++)if(arr[i][0]===k)return arr[i][1];return k}
 function cvPill(ui){
   var map={aenviar:['#9a8a70','rgba(154,138,112,.12)'],enviado:[AC,'rgba(176,141,87,.18)'],confirmado:['#2E7D4F','rgba(46,125,79,.14)'],recusado:['#C0392B','rgba(192,57,43,.12)']};
+  if(ui==='enviado')return '<span class="pill cvsent">'+cvCheckSvg()+e(cvLab(CV_UI,ui))+'</span>';
   var m=map[ui]||map.aenviar;
   return '<span class="pill" style="background:'+m[1]+';color:'+m[0]+'">'+e(cvLab(CV_UI,ui))+'</span>';
 }
