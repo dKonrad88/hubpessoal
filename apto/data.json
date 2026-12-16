@@ -1,35 +1,35 @@
 {
- "geradoEm": "2026-12-14T09:36-03:00",
+ "geradoEm": "2026-12-16T14:12+00:00",
  "fonte": "Google Sheets \"Apto\"",
  "total": {
-  "total": 2590179.07,
-  "pago": 1896902.0100000002,
-  "restante": 693277.06
+  "total": 2599753.07,
+  "pago": 1926700.41,
+  "restante": 673052.66
  },
  "categorias": [
   {
    "nome": "Mobília",
-   "total": 491582.6400000001,
-   "pago": 366182.6400000001,
+   "total": 491582.64,
+   "pago": 366182.64,
    "restante": 125400.0
   },
   {
    "nome": "Obra",
-   "total": 240626.19999999998,
-   "pago": 173316.71000000002,
-   "restante": 67309.48999999996
+   "total": 240626.2,
+   "pago": 173316.71,
+   "restante": 67309.49
   },
   {
    "nome": "Eletrodomésticos",
-   "total": 120588.85999999999,
-   "pago": 120588.85999999999,
+   "total": 130162.86,
+   "pago": 130162.86,
    "restante": 0.0
   },
   {
    "nome": "Mão de obra",
    "total": 33790.0,
-   "pago": 11923.33,
-   "restante": 21866.67
+   "pago": 20923.33,
+   "restante": 12866.67
   },
   {
    "nome": "Climatização",
@@ -46,45 +46,45 @@
   {
    "nome": "Imóvel",
    "total": 1665473.37,
-   "pago": 1186772.47,
-   "restante": 478700.9
+   "pago": 1197996.87,
+   "restante": 467476.5
   }
  ],
  "comodos": [
   {
    "nome": "Apartamento",
-   "total": 585352.0900000001,
-   "pago": 427434.0800000001,
+   "total": 585352.09,
+   "pago": 427434.08,
    "restante": 157918.01
   },
   {
    "nome": "Sala de Estar",
    "total": 96706.67,
    "pago": 82173.38,
-   "restante": 14533.289999999994
+   "restante": 14533.29
   },
   {
    "nome": "Sala de Jantar",
    "total": 33237.21,
    "pago": 26502.68,
-   "restante": 6734.529999999999
+   "restante": 6734.53
   },
   {
    "nome": "Cozinha",
-   "total": 61955.46,
-   "pago": 58789.27,
-   "restante": 3166.1900000000023
+   "total": 63754.46,
+   "pago": 60588.27,
+   "restante": 3166.19
   },
   {
    "nome": "Área de Serviço",
-   "total": 4623.339999999999,
-   "pago": 4623.339999999999,
+   "total": 4623.34,
+   "pago": 4623.34,
    "restante": 0.0
   },
   {
    "nome": "Lavabo",
-   "total": 0.0,
-   "pago": 0.0,
+   "total": 289.0,
+   "pago": 289.0,
    "restante": 0.0
   },
   {
@@ -96,20 +96,20 @@
   {
    "nome": "Escada",
    "total": 59852.0,
-   "pago": 37952.94,
-   "restante": 21899.059999999998
+   "pago": 46952.94,
+   "restante": 12899.06
   },
   {
    "nome": "Mezanino",
    "total": 1709.21,
    "pago": 683.66,
-   "restante": 1025.5500000000002
+   "restante": 1025.55
   },
   {
    "nome": "Suíte Master",
-   "total": 11696.95,
-   "pago": 10730.96,
-   "restante": 965.9900000000016
+   "total": 12105.95,
+   "pago": 11139.96,
+   "restante": 965.99
   },
   {
    "nome": "Banho Master",
@@ -119,15 +119,15 @@
   },
   {
    "nome": "Closet Master",
-   "total": 13011.93,
-   "pago": 13011.93,
+   "total": 14810.93,
+   "pago": 14810.93,
    "restante": 0.0
   },
   {
    "nome": "Sala Gamer",
-   "total": 45875.81999999999,
-   "pago": 39935.69999999999,
-   "restante": 5940.120000000003
+   "total": 51153.82,
+   "pago": 45213.7,
+   "restante": 5940.12
   },
   {
    "nome": "Quarto Visita",
@@ -137,9 +137,9 @@
   },
   {
    "nome": "Banho Visita",
-   "total": 2251.8300000000004,
+   "total": 2251.83,
    "pago": 1282.7,
-   "restante": 969.1300000000003
+   "restante": 969.13
   },
   {
    "nome": "Adega",
@@ -150,8 +150,8 @@
   {
    "nome": "Imóvel",
    "total": 1665473.37,
-   "pago": 1186772.47,
-   "restante": 478700.9
+   "pago": 1197996.87,
+   "restante": 467476.5
   }
  ],
  "gastos": [
@@ -173,9 +173,9 @@
    "desc": "Instalador - Pedras parede",
    "qtd": "20 M",
    "total": 5600.0,
-   "pago": 3100.0,
+   "pago": 5600.0,
    "entrega": "2026-11-02",
-   "obs": "Pagamento na sexta da semana que trabalha, em cima do que colocou. Pago R$ 3.100 em 06/11/26; restante R$ 2.500 em 13/11/26.",
+   "obs": "Pagamento na sexta da semana que trabalha, em cima do que colocou. Pago R$ 3.100 em 06/11/26; restante R$ 2.500 em 13/11/26 (quitado).",
    "comodo": "Escada",
    "cat": "Mão de obra"
   },
@@ -353,9 +353,9 @@
    "desc": "Instalação pedras de mármore - Escada",
    "qtd": "-",
    "total": 9000.0,
-   "pago": 2500.0,
+   "pago": 9000.0,
    "entrega": null,
-   "obs": "Pago R$2.500 via PIX. Restante R$6.500 em 5x sem juros no cartão, no dia do início da obra",
+   "obs": "Pago R$2.500 via PIX. Restante R$6.500 em Cartão 5x sem juros (R$ 1.300), passado no início da obra.",
    "comodo": "Escada",
    "cat": "Mão de obra"
   },
@@ -931,7 +931,7 @@
    "total": 36901.98,
    "pago": 36901.98,
    "entrega": null,
-   "obs": "Cartão 6x sem juros, 1ª parcela dez/26",
+   "obs": "Cartão 6x sem juros, passado em 04/12/26 (1ª cobrança 15/01/27)",
    "comodo": "Apartamento",
    "cat": "Obra"
   },
@@ -943,7 +943,7 @@
    "total": 350000.0,
    "pago": 250000.0,
    "entrega": null,
-   "obs": "Cartão 10x de R$ 15.000 a partir de dez/26 (R$ 150.000). Pix R$ 100.000 em 26/11/26. R$ 100.000 na entrega em fev/27 (sem dia definido)",
+   "obs": "Cartão 10x de R$ 15.000 (R$ 150.000), passado em 04/01/27 (1ª cobrança 15/02/27). Pix R$ 100.000 em 26/11/26. R$ 100.000 em Pix no final de fev/27",
    "comodo": "Apartamento",
    "cat": "Mobília"
   },
@@ -1282,6 +1282,102 @@
    "obs": "Cartão 1x",
    "comodo": "Apartamento",
    "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-11-19",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11",
+   "qtd": "1 und",
+   "total": 1799.0,
+   "pago": 1799.0,
+   "entrega": null,
+   "obs": "Cartão 12x sem juros (Visa final 2910). Pedido 702-1612874-4223441 (5 Alexas, total R$ 4.705,00)",
+   "comodo": "Cozinha",
+   "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-11-19",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11",
+   "qtd": "1 und",
+   "total": 1799.0,
+   "pago": 1799.0,
+   "entrega": null,
+   "obs": "Cartão 12x sem juros (Visa final 2910). Pedido 702-1612874-4223441 (5 Alexas, total R$ 4.705,00)",
+   "comodo": "Closet Master",
+   "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-11-19",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot",
+   "qtd": "1 und",
+   "total": 409.0,
+   "pago": 409.0,
+   "entrega": null,
+   "obs": "Cartão 12x sem juros (Visa final 2910). Pedido 702-1612874-4223441 (5 Alexas, total R$ 4.705,00)",
+   "comodo": "Sala Gamer",
+   "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-11-19",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot",
+   "qtd": "1 und",
+   "total": 409.0,
+   "pago": 409.0,
+   "entrega": null,
+   "obs": "Cartão 12x sem juros (Visa final 2910). Pedido 702-1612874-4223441 (5 Alexas, total R$ 4.705,00)",
+   "comodo": "Suíte Master",
+   "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-11-19",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot",
+   "qtd": "1 und",
+   "total": 289.0,
+   "pago": 289.0,
+   "entrega": null,
+   "obs": "Cartão 12x sem juros (Visa final 2910). Pedido 702-1612874-4223441 (5 Alexas, total R$ 4.705,00)",
+   "comodo": "Lavabo",
+   "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-11-20",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim",
+   "qtd": "1 und",
+   "total": 3999.0,
+   "pago": 3999.0,
+   "entrega": null,
+   "obs": "Cartão 12x sem juros",
+   "comodo": "Sala Gamer",
+   "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-11-20",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5)",
+   "qtd": "1 und",
+   "total": 450.0,
+   "pago": 450.0,
+   "entrega": null,
+   "obs": "Cartão 12x sem juros",
+   "comodo": "Sala Gamer",
+   "cat": "Eletrodomésticos"
+  },
+  {
+   "data": "2026-11-20",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5)",
+   "qtd": "1 und",
+   "total": 420.0,
+   "pago": 420.0,
+   "entrega": null,
+   "obs": "Cartão 12x sem juros",
+   "comodo": "Sala Gamer",
+   "cat": "Eletrodomésticos"
   }
  ],
  "cronograma": [
@@ -1408,15 +1504,15 @@
  ],
  "imovel": {
   "resumo": {
-   "Valor de contrato (nominal)": "1510000",
-   "Já pago": "1186772.47",
-   "Falta (corrigido)": "478700.9",
-   "Falta (sem correção)": "390750",
-   "Juros/correção pagos": "67522.47",
-   "Parcelas pagas": "51 de 80",
-   "Parcelas restantes": "29",
-   "Quitado (sobre projetado INCC)": "0.7125736690704336",
-   "Total projetado (INCC)": "1665473.37"
+   "Valor de contrato (nominal)": "R$ 1.510.000,00",
+   "Já pago": "R$ 1.197.996,87",
+   "Falta (corrigido)": "R$ 467.476,50",
+   "Falta (sem correção)": "R$ 381.750,00",
+   "Juros/correção pagos": "R$ 69.746,87",
+   "Parcelas pagas": "52 de 80",
+   "Parcelas restantes": "28",
+   "Quitado (sobre projetado INCC)": "72%",
+   "Total projetado (INCC)": "R$ 1.665.473,37"
   },
   "parcelas": [
    {
@@ -1885,7 +1981,7 @@
     "previsto": 9000.0,
     "pago": 11224.4,
     "correcao": 2224.4,
-    "status": "A pagar"
+    "status": "Pago"
    },
    {
     "n": 52,
@@ -2163,7 +2259,7 @@
    "data": "2026-10-23",
    "fornecedor": "Ronaldo Luís",
    "desc": "Instalador - Pedras parede",
-   "valor": 3100.0,
+   "valor": 5600.0,
    "status": "pago",
    "cat": "Mão de obra"
   },
@@ -2216,9 +2312,54 @@
    "cat": "Climatização"
   },
   {
+   "data": "2026-12-15",
+   "fornecedor": "CR Mármores",
+   "desc": "Instalação pedras de mármore - Escada · cartão 1/5",
+   "valor": 1300.0,
+   "status": "pago",
+   "cat": "Mão de obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "CR Mármores",
+   "desc": "Instalação pedras de mármore - Escada · cartão 2/5",
+   "valor": 1300.0,
+   "status": "previsto",
+   "cat": "Mão de obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "CR Mármores",
+   "desc": "Instalação pedras de mármore - Escada · cartão 3/5",
+   "valor": 1300.0,
+   "status": "previsto",
+   "cat": "Mão de obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "CR Mármores",
+   "desc": "Instalação pedras de mármore - Escada · cartão 4/5",
+   "valor": 1300.0,
+   "status": "previsto",
+   "cat": "Mão de obra",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "CR Mármores",
+   "desc": "Instalação pedras de mármore - Escada · cartão 5/5",
+   "valor": 1300.0,
+   "status": "previsto",
+   "cat": "Mão de obra",
+   "cartao": 1
+  },
+  {
    "data": "2026-10-30",
    "fornecedor": "CR Mármores",
-   "desc": "Instalação pedras de mármore - Escada",
+   "desc": "Instalação pedras de mármore - Escada · à vista",
    "valor": 2500.0,
    "status": "pago",
    "cat": "Mão de obra"
@@ -2268,7 +2409,7 @@
    "fornecedor": "Amazon",
    "desc": "Cooktop 5 Bocas Brastemp Gourmand inox Duplachama - BDK75DR · cartão 1/12",
    "valor": 172.48,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -2376,7 +2517,7 @@
    "fornecedor": "Amazon",
    "desc": "Coifa de Parede 90cm Smart Pro Touch Midea 220v · cartão 1/12",
    "valor": 140.71,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -2484,7 +2625,7 @@
    "fornecedor": "Amazon",
    "desc": "Adega Brastemp Dual Zone 33 Garrafas - BZB33BE · cartão 1/12",
    "valor": 226.58,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -2592,7 +2733,7 @@
    "fornecedor": "Amazon",
    "desc": "Micro-ondas de Embutir Brastemp 40L Inox BMO40AR · cartão 1/12",
    "valor": 452.17,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -2700,7 +2841,7 @@
    "fornecedor": "Samsung Shop",
    "desc": "TV Samsung 65\" OLED 4K S85H (QN65S85HAEXZD) · cartão 1/18",
    "valor": 454.0,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -2862,7 +3003,7 @@
    "fornecedor": "Samsung Shop",
    "desc": "Soundbar Samsung HW-Q990H 11.1.4 · cartão 1/18",
    "valor": 356.18,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -3024,7 +3165,7 @@
    "fornecedor": "Samsung Shop",
    "desc": "TV Samsung 85\" Mini LED 4K M75H (UN85M75HAGXZD) · cartão 1/18",
    "valor": 409.62,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -3186,7 +3327,7 @@
    "fornecedor": "Samsung Shop",
    "desc": "Soundbar Samsung HW-Q930H 9.1.4 · cartão 1/18",
    "valor": 240.4,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -3348,7 +3489,7 @@
    "fornecedor": "Samsung Shop",
    "desc": "TV Samsung 55\" Mini LED 4K M75H (UN55M75HAGXZD) · cartão 1/18",
    "valor": 162.03,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -3510,7 +3651,7 @@
    "fornecedor": "Amazon",
    "desc": "Forno de embutir elétrico Brastemp 67L inox BO260AR · cartão 1/12",
    "valor": 323.25,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -3618,7 +3759,7 @@
    "fornecedor": "Midea",
    "desc": "Lava e Seca 13kg Titanium Space Master Conectada Midea · cartão 1/12",
    "valor": 368.62,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -3726,7 +3867,7 @@
    "fornecedor": "Midea",
    "desc": "Geladeira Frost Free 570L Side by Side Inverter Inox Midea · cartão 1/12",
    "valor": 681.21,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -3834,7 +3975,7 @@
    "fornecedor": "-",
    "desc": "Impressora 3D · cartão 1x",
    "valor": 9522.93,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -3843,7 +3984,7 @@
    "fornecedor": "Midea",
    "desc": "Lava-Louças 10 serviços Inox SmartHome Midea · cartão 1/12",
    "valor": 241.58,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -3951,7 +4092,7 @@
    "fornecedor": "Amazon",
    "desc": "Kit jogo de panelas esmaltadas ferro fundido estilo Creuset (Branco Creme) · cartão 1/12",
    "valor": 99.05,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -4059,7 +4200,7 @@
    "fornecedor": "Amazon",
    "desc": "Dyson Airwrap Multiestilizador de cabelo — Kit Completo 220V, cor prata · cartão 1/12",
    "valor": 333.33,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -4183,7 +4324,7 @@
    "fornecedor": "-",
    "desc": "Speakers · cartão 1/12",
    "valor": 418.67,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -4291,7 +4432,7 @@
    "fornecedor": "-",
    "desc": "Utensílios de cozinha (3 panelas + 8 potes plásticos) · cartão 1/6",
    "valor": 347.5,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -4345,7 +4486,7 @@
    "fornecedor": "Compras Paraguai (Ciudad del Este)",
    "desc": "Sorveteira · cartão 1x",
    "valor": 1711.0,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -4378,7 +4519,7 @@
    "fornecedor": "Compras Paraguai (Ciudad del Este)",
    "desc": "PS5 + controle + jogo · cartão 1/12",
    "valor": 425.42,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -4486,7 +4627,7 @@
    "fornecedor": "Compras Paraguai (Ciudad del Este)",
    "desc": "Roteador · cartão 1/10",
    "valor": 240.6,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -4576,7 +4717,7 @@
    "fornecedor": "Compras Paraguai (Ciudad del Este)",
    "desc": "Dispensers de sabão e aromatizador · cartão 1/3",
    "valor": 150.0,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -4603,7 +4744,7 @@
    "fornecedor": "Compras Paraguai (Ciudad del Este)",
    "desc": "Dispensers de sabão e aromatizador · cartão 1/3",
    "valor": 150.0,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -4630,7 +4771,7 @@
    "fornecedor": "Amazon",
    "desc": "Jogo de facas Ninja 11 peças · cartão 1/10",
    "valor": 282.07,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -4720,7 +4861,7 @@
    "fornecedor": "Amazon",
    "desc": "Luminária de mesa JBL Table Lamp 2 Pro · cartão 1/12",
    "valor": 53.17,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -4828,7 +4969,7 @@
    "fornecedor": "Amazon",
    "desc": "Ferro a vapor Philips Walita DST3010/34 220V · cartão 1/12",
    "valor": 16.66,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -4936,7 +5077,7 @@
    "fornecedor": "Amazon",
    "desc": "Cafeteira espresso Philips Walita LatteGo Série 5500 EP5547/93 220V + copos Bohemia + kit 6 taças caneladas · cartão 1/12",
    "valor": 408.19,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -5044,7 +5185,7 @@
    "fornecedor": "AliExpress",
    "desc": "Etiquetadora Niimbot D110 · cartão 1x",
    "valor": 234.09,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -5053,7 +5194,7 @@
    "fornecedor": "AliExpress",
    "desc": "Lixeira inteligente com sensor 12L · cartão 1x",
    "valor": 60.79,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -5062,7 +5203,7 @@
    "fornecedor": "AliExpress",
    "desc": "Lenços de limpeza para óculos e tela · cartão 1x",
    "valor": 39.71,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -5071,7 +5212,7 @@
    "fornecedor": "AliExpress",
    "desc": "NerdMiner V2 · cartão 1x",
    "valor": 375.46,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -5080,7 +5221,7 @@
    "fornecedor": "AliExpress",
    "desc": "Copos de whisky (conjunto de 6 com suporte e copo giratório) · cartão 1x",
    "valor": 263.45,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -5089,7 +5230,7 @@
    "fornecedor": "Mercado Livre",
    "desc": "Taças de cristal (7 jogos de 6: Titanium Vinho Tinto, Xtra 360ml e Bohemia Degustação) · cartão 1x",
    "valor": 878.73,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Eletrodomésticos",
    "cartao": 1
   },
@@ -5280,7 +5421,7 @@
    "cartao": 1
   },
   {
-   "data": "2027-01-15",
+   "data": "2027-02-15",
    "fornecedor": "Maharo",
    "desc": "Mobília - apartamento completo · cartão 1/10",
    "valor": 15000.0,
@@ -5289,7 +5430,7 @@
    "cartao": 1
   },
   {
-   "data": "2027-02-15",
+   "data": "2027-03-15",
    "fornecedor": "Maharo",
    "desc": "Mobília - apartamento completo · cartão 2/10",
    "valor": 15000.0,
@@ -5298,7 +5439,7 @@
    "cartao": 1
   },
   {
-   "data": "2027-03-15",
+   "data": "2027-04-15",
    "fornecedor": "Maharo",
    "desc": "Mobília - apartamento completo · cartão 3/10",
    "valor": 15000.0,
@@ -5307,7 +5448,7 @@
    "cartao": 1
   },
   {
-   "data": "2027-04-15",
+   "data": "2027-05-15",
    "fornecedor": "Maharo",
    "desc": "Mobília - apartamento completo · cartão 4/10",
    "valor": 15000.0,
@@ -5316,7 +5457,7 @@
    "cartao": 1
   },
   {
-   "data": "2027-05-15",
+   "data": "2027-06-15",
    "fornecedor": "Maharo",
    "desc": "Mobília - apartamento completo · cartão 5/10",
    "valor": 15000.0,
@@ -5325,7 +5466,7 @@
    "cartao": 1
   },
   {
-   "data": "2027-06-15",
+   "data": "2027-07-15",
    "fornecedor": "Maharo",
    "desc": "Mobília - apartamento completo · cartão 6/10",
    "valor": 15000.0,
@@ -5334,7 +5475,7 @@
    "cartao": 1
   },
   {
-   "data": "2027-07-15",
+   "data": "2027-08-15",
    "fornecedor": "Maharo",
    "desc": "Mobília - apartamento completo · cartão 7/10",
    "valor": 15000.0,
@@ -5343,7 +5484,7 @@
    "cartao": 1
   },
   {
-   "data": "2027-08-15",
+   "data": "2027-09-15",
    "fornecedor": "Maharo",
    "desc": "Mobília - apartamento completo · cartão 8/10",
    "valor": 15000.0,
@@ -5352,7 +5493,7 @@
    "cartao": 1
   },
   {
-   "data": "2027-09-15",
+   "data": "2027-10-15",
    "fornecedor": "Maharo",
    "desc": "Mobília - apartamento completo · cartão 9/10",
    "valor": 15000.0,
@@ -5361,7 +5502,7 @@
    "cartao": 1
   },
   {
-   "data": "2027-10-15",
+   "data": "2027-11-15",
    "fornecedor": "Maharo",
    "desc": "Mobília - apartamento completo · cartão 10/10",
    "valor": 15000.0,
@@ -5825,6 +5966,870 @@
    "cartao": 1
   },
   {
+   "data": "2026-12-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 1/12",
+   "valor": 149.92,
+   "status": "pago",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 2/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 3/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 4/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 5/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 6/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 7/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-07-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 8/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-08-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 9/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-09-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 10/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-10-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 11/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-11-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 12/12",
+   "valor": 149.88,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2026-12-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 1/12",
+   "valor": 149.92,
+   "status": "pago",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 2/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 3/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 4/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 5/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 6/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 7/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-07-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 8/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-08-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 9/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-09-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 10/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-10-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 11/12",
+   "valor": 149.92,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-11-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Show 11 · cartão 12/12",
+   "valor": 149.88,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2026-12-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 1/12",
+   "valor": 34.08,
+   "status": "pago",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 2/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 3/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 4/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 5/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 6/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 7/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-07-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 8/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-08-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 9/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-09-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 10/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-10-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 11/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-11-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 12/12",
+   "valor": 34.12,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2026-12-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 1/12",
+   "valor": 34.08,
+   "status": "pago",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 2/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 3/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 4/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 5/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 6/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 7/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-07-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 8/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-08-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 9/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-09-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 10/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-10-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 11/12",
+   "valor": 34.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-11-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Spot · cartão 12/12",
+   "valor": 34.12,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2026-12-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot · cartão 1/12",
+   "valor": 24.08,
+   "status": "pago",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot · cartão 2/12",
+   "valor": 24.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot · cartão 3/12",
+   "valor": 24.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot · cartão 4/12",
+   "valor": 24.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot · cartão 5/12",
+   "valor": 24.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot · cartão 6/12",
+   "valor": 24.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot · cartão 7/12",
+   "valor": 24.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-07-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot · cartão 8/12",
+   "valor": 24.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-08-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot · cartão 9/12",
+   "valor": 24.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-09-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot · cartão 10/12",
+   "valor": 24.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-10-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot · cartão 11/12",
+   "valor": 24.08,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-11-15",
+   "fornecedor": "Amazon",
+   "desc": "Alexa Echo Dot · cartão 12/12",
+   "valor": 24.12,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2026-12-15",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim · cartão 1/12",
+   "valor": 333.25,
+   "status": "pago",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim · cartão 2/12",
+   "valor": 333.25,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim · cartão 3/12",
+   "valor": 333.25,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim · cartão 4/12",
+   "valor": 333.25,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim · cartão 5/12",
+   "valor": 333.25,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim · cartão 6/12",
+   "valor": 333.25,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim · cartão 7/12",
+   "valor": 333.25,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-07-15",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim · cartão 8/12",
+   "valor": 333.25,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-08-15",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim · cartão 9/12",
+   "valor": 333.25,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-09-15",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim · cartão 10/12",
+   "valor": 333.25,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-10-15",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim · cartão 11/12",
+   "valor": 333.25,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-11-15",
+   "fornecedor": "Amazon",
+   "desc": "PlayStation 5 Slim · cartão 12/12",
+   "valor": 333.25,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2026-12-15",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5) · cartão 1/12",
+   "valor": 37.5,
+   "status": "pago",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5) · cartão 2/12",
+   "valor": 37.5,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5) · cartão 3/12",
+   "valor": 37.5,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5) · cartão 4/12",
+   "valor": 37.5,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5) · cartão 5/12",
+   "valor": 37.5,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5) · cartão 6/12",
+   "valor": 37.5,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5) · cartão 7/12",
+   "valor": 37.5,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-07-15",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5) · cartão 8/12",
+   "valor": 37.5,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-08-15",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5) · cartão 9/12",
+   "valor": 37.5,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-09-15",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5) · cartão 10/12",
+   "valor": 37.5,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-10-15",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5) · cartão 11/12",
+   "valor": 37.5,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-11-15",
+   "fornecedor": "Amazon",
+   "desc": "Jogo GTA VI (PS5) · cartão 12/12",
+   "valor": 37.5,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2026-12-15",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5) · cartão 1/12",
+   "valor": 35.0,
+   "status": "pago",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-01-15",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5) · cartão 2/12",
+   "valor": 35.0,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-02-15",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5) · cartão 3/12",
+   "valor": 35.0,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-03-15",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5) · cartão 4/12",
+   "valor": 35.0,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-04-15",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5) · cartão 5/12",
+   "valor": 35.0,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-05-15",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5) · cartão 6/12",
+   "valor": 35.0,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-06-15",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5) · cartão 7/12",
+   "valor": 35.0,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-07-15",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5) · cartão 8/12",
+   "valor": 35.0,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-08-15",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5) · cartão 9/12",
+   "valor": 35.0,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-09-15",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5) · cartão 10/12",
+   "valor": 35.0,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-10-15",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5) · cartão 11/12",
+   "valor": 35.0,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
+   "data": "2027-11-15",
+   "fornecedor": "Amazon",
+   "desc": "Controle DualSense (PS5) · cartão 12/12",
+   "valor": 35.0,
+   "status": "previsto",
+   "cat": "Eletrodomésticos",
+   "cartao": 1
+  },
+  {
    "data": "2026-08-31",
    "fornecedor": "Estofare",
    "desc": "Entrada (50%) · pedido de mobília",
@@ -5927,54 +6932,6 @@
    "status": "previsto",
    "cat": "Mobília",
    "cartao": 1
-  },
-  {
-   "data": "2026-11-13",
-   "fornecedor": "Ronaldo Luís",
-   "desc": "Instalador · restante (obs. planilha 13/11)",
-   "valor": 2500,
-   "status": "previsto",
-   "cat": ""
-  },
-  {
-   "data": "2026-11-16",
-   "fornecedor": "CR Mármores",
-   "desc": "Cartão 1/5 (restante R$ 6.500)",
-   "valor": 1300,
-   "status": "previsto",
-   "cat": ""
-  },
-  {
-   "data": "2026-12-16",
-   "fornecedor": "CR Mármores",
-   "desc": "Cartão 2/5 (restante R$ 6.500)",
-   "valor": 1300,
-   "status": "previsto",
-   "cat": ""
-  },
-  {
-   "data": "2027-01-16",
-   "fornecedor": "CR Mármores",
-   "desc": "Cartão 3/5 (restante R$ 6.500)",
-   "valor": 1300,
-   "status": "previsto",
-   "cat": ""
-  },
-  {
-   "data": "2027-02-16",
-   "fornecedor": "CR Mármores",
-   "desc": "Cartão 4/5 (restante R$ 6.500)",
-   "valor": 1300,
-   "status": "previsto",
-   "cat": ""
-  },
-  {
-   "data": "2027-03-16",
-   "fornecedor": "CR Mármores",
-   "desc": "Cartão 5/5 (restante R$ 6.500)",
-   "valor": 1300,
-   "status": "previsto",
-   "cat": ""
   },
   {
    "data": "2026-12-27",
@@ -6429,7 +7386,7 @@
    "fornecedor": "Construtora Diamond",
    "desc": "Parcela 51/80 · Mensal",
    "valor": 11224.4,
-   "status": "previsto",
+   "status": "pago",
    "cat": "Imóvel"
   },
   {

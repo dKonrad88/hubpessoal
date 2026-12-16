@@ -48,8 +48,14 @@ for r in im:
 #  - padrão: o valor PAGO cai no mês da coluna DATA do lançamento;
 #  - AJUSTES abaixo vêm das observações da planilha / aba Cronograma (editar aqui se mudar).
 AJ_PAGO={'Estofare':[('2026-08-31',2/3,'Entrada (50%)'),('2026-10-30',1/3,'2ª parcela (25%)')]}
-PREV=[('2026-11-13','Ronaldo Luís','Instalador · restante (obs. planilha 13/11)',2500)]+\
-     [(f'{y}-{m:02d}-16','CR Mármores',f'Cartão {i+1}/5 (restante R$ 6.500)',1300) for i,(y,m) in enumerate([(2026,11),(2026,12),(2027,1),(2027,2),(2027,3)])]
+# PREV: previsões manuais que a planilha não mostra. Vazio desde 16/12/2026: Ronaldo (R$ 2.500 de 13/11)
+# e CR Mármores (restante R$ 6.500) estão quitados na planilha; a CR saiu para CARTAO_FIXO abaixo.
+PREV=[]
+# CARTAO_FIXO (16/12/2026): linhas cujo PAGO mistura Pix e cartão sem o formato "Cartão Nx de R$ V".
+#  fornecedor -> (data em que o cartão foi passado, nº de parcelas, valor no cartão); o resto do PAGO fica
+#  na DATA da compra (à vista). CR Mármores: Pix R$ 2.500 em 30/10 + R$ 6.500 em 5x de R$ 1.300,
+#  passado no início da obra (Cronograma: 17/11/26) -> 1ª cobrança 15/12/26 pela regra do cartão.
+CARTAO_FIXO={'CR Mármores':('2026-11-17',5,6500.00)}
 mov=[]
 # Cartão (regra do Diego, 27/11/2026): a fatura fecha no dia 23 e é paga no dia 15.
 #  - compra até o dia 23 -> 1ª (ou única) cobrança no dia 15 do mês seguinte;
@@ -60,13 +66,59 @@ HOJE=datetime.date.today().isoformat()
 def fat(d,i):
   y,m,dd=int(d[:4]),int(d[5:7])-1+i+(1 if int(d[8:10])>23 else 0),15;y+=m//12;m=m%12
   return f'{y}-{m+1:02d}-{dd:02d}'
-def cartao(x,n,total,tag=''):
-  v=round(total/n,2)
+# "passado em dd/mm/aa" na OBS (16/12/2026): a data em que o cartão foi passado substitui a DATA da
+#  compra como base da regra da fatura (Elevato passado 04/12/26 -> 15/01/27; Maharo 04/01/27 -> 15/02/27).
+def passado(x):
+  m=re.search(r'passado\s+em\s+(\d{1,2}/\d{1,2}/\d{2,4})',x.get('obs') or '',re.I)
+  return dt(m.group(1)) if m else x['data']
+def cartao(x,n,total,tag='',base=None):
+  v=round(total/n,2); base=base or passado(x)
   for i in range(1,n+1):
-    d=fat(x['data'],i);val=v if i<n else round(total-v*(n-1),2)
+    d=fat(base,i);val=v if i<n else round(total-v*(n-1),2)
     mov.append(dict(data=d,fornecedor=x['fornecedor'],desc=x['desc']+(f" · cartão {i}/{n}" if n>1 else ' · cartão 1x')+tag,valor=val,status='pago' if d<=HOJE else 'previsto',cat=x['cat'],cartao=1))
+# PEDIDOS MISTOS (regra fixa, Diego 04/12/2026): linhas de Gastos cuja OBS começa com
+# "Pedido <Loja> total R$ <X>" e descreve o pagamento são agrupadas por pedido (mesma EMPRESA +
+# mesmo texto de OBS) e geram movimentos UMA vez só, sem movimentos linha a linha. Formatos:
+#  - "Pago R$ V em dinheiro|Pix [dd/mm/aa]"           -> à vista, status pago (sem data: data da compra);
+#  - "Cartão Nx R$ V cobrado em D dias" (V = total)    -> cobrança em compra + D dias, depois fat();
+#  - "R$ V no Cartão Nx [sem juros]" (V = total)       -> N parcelas a partir de fat(compra);
+#  - "Cartão Nx de R$ V" (V = valor da parcela)        -> idem, total N*V.
+# Parcelas: V/N arredondado, ajuste na última. Se a OBS não puder ser lida ou dinheiro+cartão != X,
+# avisa no stderr e cai no comportamento linha a linha. Pedidos antigos (sem "Pedido ... total") não mudam.
+def brl(s): return round(float(s.replace('.','').replace(',','.')),2)
+_V=r'R\$\s*(\d[\d.]*(?:,\d+)?)'
+def parse_pedido(obs):
+  m=re.match(r"\s*Pedido\s+(.+?)\s+total\s+"+_V,obs,re.I)
+  if not m: return None
+  rest=obs[m.end():]
+  cash=[(brl(a),b) for a,_,b in re.findall(_V+r'\s+em\s+(dinheiro|pix)(?:\s+(\d{1,2}/\d{1,2}/\d{2,4}))?',rest,re.I)]
+  cards=[]
+  for n,de,v,days in re.findall(r'Cart[aã]o\s*(\d+)\s*x\s*(de\s+)?'+_V+r'(?:\s+cobrado\s+em\s+(\d+)\s+dias)?',rest,re.I):
+    n=int(n);v=brl(v);cards.append((n,round(n*v,2) if de.strip() else v,int(days or 0)))
+  for v,n in re.findall(_V+r'\s+no\s+Cart[aã]o\s*(\d+)\s*x',rest,re.I): cards.append((int(n),brl(v),0))
+  tot=brl(m.group(2))
+  if not (cash or cards) or abs(sum(c[0] for c in cash)+sum(c[1] for c in cards)-tot)>0.01: return None
+  return dict(loja=m.group(1).strip(),total=tot,cash=cash,cards=cards)
+pedidos={}
+for x in gastos:
+  o=x.get('obs') or ''
+  if not re.match(r'\s*Pedido\s+.+?\s+total\s+R\$',o,re.I): continue
+  k=(x['fornecedor'],o)
+  if k not in pedidos:
+    p=parse_pedido(o) if x['data'] else None
+    if not p: print(f"AVISO: OBS de pedido não interpretada ou pagamento != total ({x['fornecedor']}): {o[:90]}… — mantido linha a linha",file=sys.stderr)
+    else: p['linhas']=[]
+    pedidos[k]=p
+  if pedidos[k]: pedidos[k]['linhas'].append(x)
+def pedido_misto(x): return pedidos.get((x['fornecedor'],x.get('obs') or ''))
 for x in gastos:
   obs=x.get('obs') or ''
+  if pedido_misto(x): continue
+  if x['fornecedor'] in CARTAO_FIXO and x['data'] and x['pago']>0:
+    base,n,tc=CARTAO_FIXO[x['fornecedor']]; tc=min(tc,x['pago']); cartao(x,n,tc,base=base)
+    resto=round(x['pago']-tc,2)
+    if resto>0: mov.append(dict(data=x['data'],fornecedor=x['fornecedor'],desc=x['desc']+' · à vista',valor=resto,status='pago',cat=x['cat']))
+    continue
   mc=re.search(r'Cart[aã]o\s*(\d+)\s*x',obs,re.I)
   if mc and x['data'] and x['pago']>0 and x['fornecedor'] not in AJ_PAGO:
     n=int(mc.group(1))
@@ -86,6 +138,21 @@ for m in mov:
   if m['fornecedor'] in AJ_PAGO:
     k=(m['data'],m['fornecedor']);a=agg.setdefault(k,dict(m,desc=m['desc'].split(' · ')[-1]+' · pedido de mobília',valor=0));a['valor']=round(a['valor']+m['valor'],2)
 mov=[m for m in mov if m['fornecedor'] not in AJ_PAGO]+list(agg.values())
+# Pedidos mistos: movimentos uma vez por pedido (só existem se as linhas estiverem na planilha).
+for (forn,_),p in pedidos.items():
+  if not p: continue
+  x0=p['linhas'][0]; cat=max({l['cat'] for l in p['linhas']},key=[l['cat'] for l in p['linhas']].count)
+  soma=round(sum(l['pago'] for l in p['linhas']),2)
+  if abs(soma-p['total'])>0.01: print(f"AVISO: pedido {p['loja']}: soma das linhas {soma} != total do pedido {p['total']}",file=sys.stderr)
+  for v,d in p['cash']:
+    mov.append(dict(data=dt(d) if d else x0['data'],fornecedor=forn,desc=f"Pedido {p['loja']} · dinheiro",valor=v,status='pago',cat=cat))
+  par=[]
+  for n,t,days in p['cards']:
+    base=(datetime.date.fromisoformat(x0['data'])+datetime.timedelta(days=days)).isoformat(); v=round(t/n,2)
+    par+=[(fat(base,i),v if i<n else round(t-v*(n-1),2)) for i in range(1,n+1)]
+  par.sort(key=lambda a:a[0])
+  for i,(d,v) in enumerate(par,1):
+    mov.append(dict(data=d,fornecedor=forn,desc=f"Pedido {p['loja']} · cartão {i}/{len(par)}",valor=v,status='pago' if d<=HOJE else 'previsto',cat=cat,cartao=1))
 for d,f,desc,v in PREV: mov.append(dict(data=d,fornecedor=f,desc=desc,valor=v,status='previsto',cat=''))
 # Engetec: 5 boletos restantes (2/6–6/6), venc. dia 27. Total R$ 27.918,01 (última R$ 5.583,61).
 # A 1/6 foi Pix em 27/11/26; as 3 linhas só entram na planilha quando os cards forem aprovados,
@@ -102,6 +169,6 @@ for i,(d,v) in enumerate(ENGETEC,2):
 for p in parc:
   pago=p['status'].lower().startswith('pago')
   mov.append(dict(data=p['venc'],fornecedor='Construtora Diamond',desc=f"Parcela {p['n']}/80 · {p['tipo']}"+(' (antecipada)' if 'antecip' in p['status'].lower() else ''),
-    valor=p['pago'] if pago else p['previsto'],status='pago' if pago else ('atrasada' if 'atras' in p['status'].lower() else 'previsto'),cat='Imóvel'))
+    valor=p['pago'] if (pago or p['pago']) else p['previsto'],status='pago' if pago else ('atrasada' if 'atras' in p['status'].lower() else 'previsto'),cat='Imóvel'))
 json.dump(dict(geradoEm=datetime.datetime.now().astimezone().isoformat(timespec='minutes'),fonte='Google Sheets "Apto"',
   total=tot,categorias=cats,comodos=coms,gastos=gastos,cronograma=cron,imovel=dict(resumo=ires,parcelas=parc),movimentos=mov),sys.stdout,ensure_ascii=False,indent=1)
