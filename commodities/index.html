@@ -467,6 +467,8 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
   .dcard .bullets { gap: 8px; }
   .dsec { margin-top: 16px; }
 }
+.stale { margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: var(--warn-bg, #FEF3C7); border: 1px solid var(--warn-border, #F59E0B); color: var(--text, #1f2937); font-size: 14px; line-height: 1.35; font-weight: 600; }
+.pstale { margin-top: 4px; color: var(--warn-border, #B45309); font-size: 14px; font-weight: 650; }
 [hidden] { display: none !important; }
 </style>
 </head>
@@ -809,6 +811,30 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
     return a ? a.group : null;
   }
   function kgText(a) { return a.priceKg || a.price; }
+  function ddmm(iso) { return iso ? iso.slice(8, 10) + "/" + iso.slice(5, 7) : ""; }
+  // dia útil em que deveria haver edição (hoje a partir das 10h; senão o dia útil anterior)
+  function expectedDay() {
+    var d = new Date();
+    if (d.getHours() < 10) d.setDate(d.getDate() - 1);
+    while (d.getDay() === 0 || d.getDay() === 6) d.setDate(d.getDate() - 1);
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+  function editionISO(data) {
+    var m = /(\d{2})\/(\d{2})\/(\d{4})/.exec(data.updatedAt || "");
+    return m ? m[3] + "-" + m[2] + "-" + m[1] : "";
+  }
+  function staleNote(data) {
+    var ed = editionISO(data);
+    if (!ed || ed >= expectedDay()) return null;
+    return "Edição de " + ddmm(ed) + ": a de hoje ainda não saiu. Notícias e tendências podem estar velhas.";
+  }
+  // preço com mais de 3 dias úteis de atraso (ativos sem cotação automática)
+  function priceStale(a) {
+    if (!a.priceDate) return false;
+    var d = new Date(a.priceDate + "T12:00:00"), n = 0, t = new Date(expectedDay() + "T12:00:00");
+    while (d < t) { d.setDate(d.getDate() + 1); if (d.getDay() !== 0 && d.getDay() !== 6) n++; }
+    return n > 2;
+  }
 
   function assetDetail(a) {
     var node = el("article", "dcard g-" + gid(a.group));
@@ -825,8 +851,9 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
     var row = el("div", "row");
     if (a.priceKg) row.appendChild(el("span", "usd", a.price));
     row.appendChild(el("span", "chg " + (a.chgDir || "flat"), a.chg));
-    row.appendChild(el("span", "since", DATA.chgShort || ""));
+    row.appendChild(el("span", "since", a.chgFrom ? "desde " + ddmm(a.chgFrom) : (DATA.chgShort || "")));
     pr.appendChild(row);
+    if (priceStale(a)) pr.appendChild(el("div", "pstale", "Preço de " + ddmm(a.priceDate) + ", sem cotação automática"));
     if (a.orig) pr.appendChild(el("div", "orig", a.orig));
     head.appendChild(pr);
     node.appendChild(head);
@@ -930,6 +957,8 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
     var sh = el("div", "side-head");
     sh.appendChild(el("h1", null, "Commodities"));
     sh.appendChild(el("div", "upd", "Atualizado em " + data.updatedAt));
+    var stale = staleNote(data);
+    if (stale) sh.appendChild(el("div", "stale", stale));
     side.appendChild(sh);
     var nav = el("nav", "side-nav");
     nav.setAttribute("aria-label", "Ativos por grupo");
@@ -980,6 +1009,7 @@ button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
     tr.appendChild(el("h1", null, "Commodities"));
     tr.appendChild(el("span", "upd", data.updatedAt.replace(/\/\d{4} às /, " · ").replace(/\s*\(.*\)$/, "")));
     top.appendChild(tr);
+    if (stale) top.appendChild(el("div", "stale", stale));
     var chips = el("nav", "mchips");
     chips.setAttribute("aria-label", "Grupos");
     gs.concat([{ g: NINO }]).forEach(function (x) {
