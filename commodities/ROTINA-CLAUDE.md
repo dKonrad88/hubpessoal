@@ -15,8 +15,10 @@ Escreve só em `commodities/data.json` e numa linha do `CLAUDE.md`. Nunca mexe n
 ### 1. Preços (automático)
 ```bash
 git pull --rebase
-gh workflow run commodities-daily.yml && sleep 15
-gh run watch "$(gh run list --workflow commodities-daily.yml -L 1 --json databaseId -q '.[0].databaseId')" --exit-status
+R=repos/dKonrad88/hubpessoal   # use a API REST: o GraphQL do gh é bloqueado nas sessões do Claude
+gh api -X POST $R/actions/workflows/commodities-daily.yml/dispatches -f ref=main
+sleep 20
+for i in $(seq 1 30); do st=$(gh api "$R/actions/workflows/commodities-daily.yml/runs?per_page=1" -q '.workflow_runs[0] | "\(.status) \(.conclusion)"'); echo "$st"; case "$st" in completed*) break;; esac; sleep 10; done
 git pull --rebase
 ```
 O workflow roda `commodities/build_prices.py`: atualiza `price`, `priceKg`, `chg`, `chgDir`, `orig`, `priceDate`, `chgFrom`, `tech` e o último ponto das séries dos 8 ativos do Yahoo (CL, NG, ZC, ZS, ZW, KE, SB, CC). **Não recalcule esses campos à mão.** Se o workflow falhar, siga com os preços que estão no arquivo e escreva no `asOf` que os preços não foram atualizados.
