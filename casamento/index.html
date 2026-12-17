@@ -149,6 +149,20 @@ body.hassub .wrap{padding-bottom:calc(env(safe-area-inset-bottom) + 196px)}
 .gla-h i{font-style:normal;color:#B08D57;font-weight:700;font-size:14px;white-space:nowrap}
 .gla-row{padding:12px 0;border-top:1px solid rgba(176,141,87,.15)}
 .gla-chip{font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.gt-leg{display:flex;gap:14px;font-size:12px;color:#8a7a60;margin:2px 6px 0}.gt-leg span{display:inline-flex;align-items:center}
+.gt-dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:0 0 8px;margin-right:7px}
+.gt{padding:0}.gt-cols,.gt-r{display:grid;grid-template-columns:minmax(0,1fr) 74px 64px;gap:8px;align-items:center}
+.gt-cols{padding:10px 16px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#9a8a70;border-bottom:1px solid rgba(176,141,87,.2)}
+.gt-cols span+span,.gt-r>span+span{text-align:right}
+.gt-h{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;border:0;border-top:1px solid rgba(176,141,87,.15);background:rgba(237,225,200,.35);padding:11px 16px;cursor:pointer;color:#3b3124;text-align:left;font:inherit}
+.gt-h:first-of-type{border-top:0}
+.gt-h b{font-weight:600;font-size:15px;display:flex;align-items:center;gap:6px;min-width:0}.gt-h b em{font-style:normal;color:#9a8a70;font-weight:500;font-size:12px}
+.gt-h .gt-ch{color:#B08D57;font-size:11px;width:10px;display:inline-block}
+.gt-h i{font-style:normal;color:#B08D57;font-weight:700;font-size:14px;white-space:nowrap}
+.gt-r{padding:9px 16px;border-top:1px solid rgba(176,141,87,.12);font-size:14px;color:#3b3124}
+.gt-n{display:flex;align-items:center;min-width:0}.gt-n span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.gt-n small{color:#9a8a70;font-size:12px}
+.gt-v{font-variant-numeric:tabular-nums;font-weight:600}.gt-p{font-variant-numeric:tabular-nums;color:#9a8a70}
+.gt-x .gt-n span,.gt-x .gt-v{text-decoration:line-through;opacity:.5}
 body.embed .wrap{padding-top:22px}
 @media(min-width:900px){.wrap{max-width:1100px;grid-template-columns:1fr 1fr;padding-top:40px}.wrap>.full{grid-column:1/-1}}
 #tb{position:fixed;left:18px;right:18px;bottom:calc(env(safe-area-inset-bottom) + 16px);max-width:520px;margin:auto;z-index:5}
@@ -276,7 +290,7 @@ html,body{overscroll-behavior-y:contain}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 /* Publicação: manter igual a casamento/version.json */
-var APP_VERSION='20261216-1230';
+var APP_VERSION='20261217-0600';
 var D=null,TAB='resumo',MES=null,CRF='todos',F={q:'',cat:'',fornecedor:'',tipo:''};
 var AC='#B08D57',AC2='#D9C29A',MU='#9a8a70',TRK='rgba(176,141,87,.15)',PAL=['#B08D57','#C9A96A','#8E7550','#D8BF8E','#A3865E','#E3D1AE'];
 var MN=['JAN','FEV','MAR','ABR','MAI','JUN','JUL','AGO','SET','OUT','NOV','DEZ'],MNL=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
@@ -340,8 +354,16 @@ function glVal(g){return g.tipo==='fechado'?(g.fechado||0):(g.tipo==='cancelado'
 function glChip(g){var v=glVal(g);if(g.pago>0&&v>0&&g.pago+0.009>=v)return ['Pago','#2E7D4F','rgba(46,125,79,.14)'];if(g.tipo==='fechado')return ['Fechado','#8a6a35','rgba(176,141,87,.18)'];return ['Planejado','#9a8a70','rgba(154,138,112,.12)']}
 function glName(g){return g.fornecedor?(g.fornecedor+' — '+g.desc):(g.desc||'Item')}
 function glRow(g){var v=glVal(g),ch=glChip(g),p=v?Math.max(0,Math.min(100,(g.pago||0)/v*100)):0;return '<div class="gla-row tap" onclick="openSheet('+q(g.desc||g.fornecedor||'')+')"><div class="row" style="align-items:flex-start"><div style="min-width:0"><div class="b">'+e(glName(g))+'</div>'+(g.fornecedor?'<div class="sub">'+e(g.desc)+'</div>':'')+'</div><div style="text-align:right"><span class="gla-chip" style="background:'+ch[2]+';color:'+ch[1]+'">'+ch[0]+'</span><div class="b" style="margin-top:4px">'+b(v)+'</div></div></div><div class="bar" style="margin-top:8px;height:4px"><i style="width:'+p.toFixed(1)+'%;background:'+AC+'"></i></div></div>'}
-function glToggle(cat){GLOPEN[cat]=GLOPEN[cat]===false;render()}
-function vGastos(){var L=D.gastos.filter(function(g){var t=((g.desc||'')+' '+(g.fornecedor||'')+' '+(g.obs||'')+' '+(g.cat||'')).toLowerCase();return (!F.q||t.indexOf(F.q.toLowerCase())>=0)&&(!F.cat||g.cat===F.cat)&&(!F.fornecedor||g.fornecedor===F.fornecedor)&&(!F.tipo||g.tipo===F.tipo)});var groups={};L.forEach(function(g){var k=g.cat||'Sem categoria';(groups[k]=groups[k]||[]).push(g)});var keys=Object.keys(groups).sort(function(a,c){var sa=groups[a].reduce(function(s,g){return s+glVal(g)},0),sc=groups[c].reduce(function(s,g){return s+glVal(g)},0);return sc-sa});var cards=keys.map(function(k){var gs=groups[k],tot=gs.reduce(function(s,g){return s+glVal(g)},0),open=GLOPEN[k]!==false;return '<div class="card"><button type="button" class="gla-h" onclick="glToggle('+q(k)+')"><b>'+e(k)+'</b><i>'+b(tot)+(open?' ▾':' ▸')+'</i></button>'+(open?gs.map(glRow).join(''):'')+'</div>'}).join('');return head('Gastos')+'<div class="full search"><input placeholder="⌕ Buscar fornecedor ou item" value="'+e(F.q)+'" onchange="F.q=this.value;render()"></div><div class="full" style="display:flex;gap:8px;flex-wrap:wrap">'+sel('cat','Categoria',uniq('cat'))+sel('fornecedor','Fornecedor',uniq('fornecedor'))+sel('tipo','Situação',['fechado','planejado','cancelado'],['Fechado','Planejado','Cancelado'])+'</div>'+(cards||'<div class="card full sub empty">Nenhum item</div>')}
+function glToggle(cat){GLOPEN[cat]=!glIsOpen(cat);render()}
+function glFilt(){return !!(F.q||F.cat||F.fornecedor||F.tipo)}
+function glIsOpen(cat){if(GLOPEN[cat]!==undefined)return GLOPEN[cat];return glFilt()}
+var GLSIT={plan:['Planejado','#B3AA9A'],cont:['Contratado','#8FA67A'],quit:['Quitado','#C49A45']};
+function glSit(g){var v=glVal(g);if(g.tipo==='fechado'&&g.pago>0&&v>0&&g.pago+0.009>=v)return 'quit';if(g.tipo==='fechado')return 'cont';return 'plan'}
+function glN(v){return Math.round(v||0).toLocaleString('pt-BR')}
+function glK(v){v=v||0;if(Math.abs(v)<1000)return glN(v);var k=Math.round(v/100)/10;return k.toLocaleString('pt-BR',{maximumFractionDigits:1})+' mil'}
+function glDot(k){return '<span class="gt-dot" style="background:'+GLSIT[k][1]+'"></span>'}
+function glTr(g){var v=glVal(g),k=glSit(g),nm=g.fornecedor||g.desc||'Item',sub=(g.fornecedor&&g.desc&&g.desc!==g.fornecedor)?' <small>· '+e(g.desc)+'</small>':'';return '<div class="gt-r tap'+(g.tipo==='cancelado'?' gt-x':'')+'" title="'+e(GLSIT[k][0])+'" onclick="openSheet('+q(g.desc||g.fornecedor||'')+')"><div class="gt-n">'+glDot(k)+'<span>'+e(nm)+sub+'</span></div><span class="gt-v">'+glN(v)+'</span><span class="gt-p">'+(g.pago>0?glN(g.pago):'—')+'</span></div>'}
+function vGastos(){var L=D.gastos.filter(function(g){var t=((g.desc||'')+' '+(g.fornecedor||'')+' '+(g.obs||'')+' '+(g.cat||'')).toLowerCase();return (!F.q||t.indexOf(F.q.toLowerCase())>=0)&&(!F.cat||g.cat===F.cat)&&(!F.fornecedor||g.fornecedor===F.fornecedor)&&(!F.tipo||g.tipo===F.tipo)});var groups={};L.forEach(function(g){var k=g.cat||'Sem categoria';(groups[k]=groups[k]||[]).push(g)});var keys=Object.keys(groups).sort(function(a,c){var sa=groups[a].reduce(function(s,g){return s+glVal(g)},0),sc=groups[c].reduce(function(s,g){return s+glVal(g)},0);return sc-sa});var cards=keys.length?'<div class="gt-leg full">'+['plan','cont','quit'].map(function(k){return '<span>'+glDot(k)+GLSIT[k][0]+'</span>'}).join('')+'</div><div class="card full gt"><div class="gt-cols"><span>Item</span><span>Valor</span><span>Pago</span></div>'+keys.map(function(k){var gs=groups[k],tot=gs.reduce(function(s,g){return s+glVal(g)},0),open=glIsOpen(k);return '<button type="button" class="gt-h" aria-expanded="'+open+'" onclick="glToggle('+q(k)+')"><b><span class="gt-ch">'+(open?'▾':'▸')+'</span>'+e(k)+' <em>'+gs.length+'</em></b><i>'+glK(tot)+'</i></button>'+(open?gs.map(glTr).join(''):'')}).join('')+'</div>':'';return head('Gastos')+'<div class="full search"><input placeholder="⌕ Buscar fornecedor ou item" value="'+e(F.q)+'" onchange="F.q=this.value;render()"></div><div class="full" style="display:flex;gap:8px;flex-wrap:wrap">'+sel('cat','Categoria',uniq('cat'))+sel('fornecedor','Fornecedor',uniq('fornecedor'))+sel('tipo','Situação',['fechado','planejado','cancelado'],['Fechado','Planejado','Cancelado'])+'</div>'+(cards||'<div class="card full sub empty">Nenhum item</div>')}
 /* ---------- CRONOGRAMA ---------- */
 function cronoProx(c){return c.status!=='Concluído'&&(!c.data||c.data>=hoje())}
 function vCrono(mode){mode=mode||SUB.crono||'proximos';var A=(D.cronograma||[]).slice();
