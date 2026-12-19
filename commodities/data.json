@@ -17,14 +17,14 @@
       "name": "Petróleo WTI",
       "ticker": "CL1!",
       "group": "Energia",
-      "price": "US$ 81,05/bbl",
-      "priceKg": "≈ R$ 3,38/kg",
-      "chg": "▼ −0,6%",
+      "price": "US$ 80,69/bbl",
+      "priceKg": "≈ R$ 3,36/kg",
+      "chg": "▼ −1,0%",
       "chgDir": "down",
       "sub": "jan/27",
       "safraMundo": "",
       "safraBrasil": "",
-      "orig": "Original: 81,05 US$/bbl em 18/12 · variação contra 17/12 · dólar R$ 5,6638 (Yahoo Finance)",
+      "orig": "Original: 80,69 US$/bbl em 18/12 · variação contra 17/12 · dólar R$ 5,6638 (Yahoo Finance)",
       "bullets": [
         "Cai 1,0% desde 14/12 (jan/27 a US$ 76,74/bbl): caiu 1,9% na terça, a US$ 76,08, menor nível em 4,5 meses, e sobe 0,9% nesta quarta (Barchart/TradingView)",
         "O ministro de Energia saudita disse que a OPEP+ não deve fixar novas metas de produção enquanto a guerra EUA–Irã não acabar, o que pode deixar os países produzirem no limite (Barchart)",
@@ -114,7 +114,7 @@
         90.42,
         104.12,
         82.4,
-        81.05
+        80.69
       ],
       "monthlyKgBRL": [
         3.44,
@@ -176,15 +176,15 @@
         3.45,
         4.16,
         3.37,
-        3.38
+        3.36
       ],
       "priceDate": "2026-12-18",
       "chgFrom": "2026-12-17",
       "tech": {
-        "last": 81.05,
-        "sma50": 89.2562,
+        "last": 80.69,
+        "sma50": 89.249,
         "sma50_20dAgo": 94.4704,
-        "sma200": 89.6841
+        "sma200": 89.6823
       }
     },
     {
@@ -530,14 +530,14 @@
       "name": "Milho",
       "ticker": "ZC1!",
       "group": "Grãos",
-      "price": "US$ 4,4200/bu",
-      "priceKg": "R$ 0,99/kg",
-      "chg": "▲ +0,1%",
-      "chgDir": "up",
+      "price": "US$ 4,4125/bu",
+      "priceKg": "R$ 0,98/kg",
+      "chg": "▼ −0,1%",
+      "chgDir": "down",
       "sub": "mar/27",
       "safraMundo": "EUA set–nov (31%) · China set–out (24%)",
       "safraBrasil": "verão fev–mai · safrinha jun–ago (11% do mundo)",
-      "orig": "Original: 442,00 US¢/bu em 18/12 · variação contra 17/12 · dólar R$ 5,6638 (Yahoo Finance)",
+      "orig": "Original: 441,25 US¢/bu em 18/12 · variação contra 17/12 · dólar R$ 5,6638 (Yahoo Finance)",
       "bullets": [
         "Cai 1,3% desde 14/12 (mar/27 a US$ 4,3925/bu): caiu US$ 0,0125 na terça, a US$ 4,4375, depois de nova mínima do contrato (US$ 4,405), e perde mais 1,0% nesta quarta (Successful Farming/TradingView)",
         "O mercado ainda digere o estoque final maior dos EUA no USDA, de 1,858 bi bu, após o corte na exportação (680 KFEQ)",
@@ -627,7 +627,7 @@
         5.0075,
         4.4775,
         4.5675,
-        4.42
+        4.4125
       ],
       "monthlyKgBRL": [
         1.3,
@@ -690,29 +690,29 @@
         1.02,
         0.96,
         1,
-        0.99
+        0.98
       ],
       "priceDate": "2026-12-18",
       "chgFrom": "2026-12-17",
       "tech": {
-        "last": 442.0,
-        "sma50": 448.81,
+        "last": 441.25,
+        "sma50": 448.795,
         "sma50_20dAgo": 480.41,
-        "sma200": 458.7225
+        "sma200": 458.7188
       }
     },
     {
       "name": "Soja",
       "ticker": "ZS1!",
       "group": "Grãos",
-      "price": "US$ 12,6975/bu",
+      "price": "US$ 12,6900/bu",
       "priceKg": "R$ 2,64/kg",
       "chg": "▲ +0,8%",
       "chgDir": "up",
       "sub": "jan/27",
       "safraMundo": "EUA set–nov (28%) · Argentina abr–jun (11%)",
       "safraBrasil": "jan–mai (42% do mundo)",
-      "orig": "Original: 1.269,75 US¢/bu em 18/12 · variação contra 17/12 · dólar R$ 5,6638 (Yahoo Finance)",
+      "orig": "Original: 1.269,00 US¢/bu em 18/12 · variação contra 17/12 · dólar R$ 5,6638 (Yahoo Finance)",
       "bullets": [
         "Cai 1,1% desde 14/12 (jan/27 a US$ 12,4000/bu): perdeu US$ 0,135 na terça, a US$ 12,405, devolvendo metade da alta de 06/11 a 10/12, e fica de lado nesta quarta (Successful Farming/TradingView)",
         "O esmagamento de novembro nos EUA foi de 226,33 mi bu, abaixo do esperado e do recorde de outubro (234,19 mi); o estoque de óleo de soja veio acima, a 1,374 bi lb (NOPA, via Successful Farming)",
@@ -802,7 +802,7 @@
         12.93,
         12.3425,
         12.61,
-        12.6975
+        12.69
       ],
       "monthlyKgBRL": [
         2.74,
@@ -870,24 +870,24 @@
       "priceDate": "2026-12-18",
       "chgFrom": "2026-12-17",
       "tech": {
-        "last": 1269.75,
-        "sma50": 1242.475,
+        "last": 1269.0,
+        "sma50": 1242.46,
         "sma50_20dAgo": 1261.2,
-        "sma200": 1209.9975
+        "sma200": 1209.9938
       }
     },
     {
       "name": "Trigo Chicago (mole)",
       "ticker": "ZW1!",
       "group": "Grãos",
-      "price": "US$ 5,5175/bu",
+      "price": "US$ 5,5050/bu",
       "priceKg": "R$ 1,15/kg",
-      "chg": "▼ −0,1%",
+      "chg": "▼ −0,4%",
       "chgDir": "down",
       "sub": "mar/27",
       "safraMundo": "China mai–jun (17%) · UE jul–ago (16%) · Índia mar–mai (15%) · Argentina e Austrália nov–jan (7%)",
       "safraBrasil": "set–dez (1% do mundo)",
-      "orig": "Original: 551,75 US¢/bu em 18/12 · variação contra 17/12 · dólar R$ 5,6638 (Yahoo Finance)",
+      "orig": "Original: 550,50 US¢/bu em 18/12 · variação contra 17/12 · dólar R$ 5,6638 (Yahoo Finance)",
       "bullets": [
         "Cai 0,3% desde 14/12 (mar/27 a US$ 5,5500/bu): foi a US$ 5,5075, nova mínima do contrato, mas fechou a terça em alta de US$ 0,0625, a US$ 5,6275; nesta quarta perde 1,4% (Successful Farming/TradingView)",
         "Fechar em alta depois de nova mínima pode indicar virada no gráfico, mas a oferta mundial farta volta a pesar nesta quarta (Successful Farming/Reuters)",
@@ -977,7 +977,7 @@
         6.7575,
         6.035,
         5.89,
-        5.5175
+        5.505
       ],
       "monthlyKgBRL": [
         1.58,
@@ -1045,24 +1045,24 @@
       "priceDate": "2026-12-18",
       "chgFrom": "2026-12-17",
       "tech": {
-        "last": 551.75,
-        "sma50": 592.67,
+        "last": 550.5,
+        "sma50": 592.645,
         "sma50_20dAgo": 651.505,
-        "sma200": 628.9775
+        "sma200": 628.9713
       }
     },
     {
       "name": "Trigo Kansas (duro)",
       "ticker": "KE1!",
       "group": "Grãos",
-      "price": "US$ 5,9925/bu",
-      "priceKg": "R$ 1,25/kg",
-      "chg": "▲ +0,5%",
+      "price": "US$ 5,9775/bu",
+      "priceKg": "R$ 1,24/kg",
+      "chg": "▲ +0,2%",
       "chgDir": "up",
       "sub": "mar/27",
       "safraMundo": "EUA, só trigo duro jun–jul (2%) · Rússia jul–ago (11%)",
       "safraBrasil": "set–dez (1% do mundo)",
-      "orig": "Original: 599,25 US¢/bu em 18/12 · variação contra 17/12 · dólar R$ 5,6638 (Yahoo Finance)",
+      "orig": "Original: 597,75 US¢/bu em 18/12 · variação contra 17/12 · dólar R$ 5,6638 (Yahoo Finance)",
       "bullets": [
         "Cai 0,3% desde 14/12 (mar/27 a US$ 6,0000/bu): subiu US$ 0,055 na terça, a US$ 6,075, acompanhando Chicago, e perde 1,2% nesta quarta (680 KFEQ/TradingView)",
         "A oferta mundial e a concorrência na exportação seguem como as principais preocupações (680 KFEQ)"
@@ -1150,7 +1150,7 @@
         7.33,
         6.4425,
         6.2675,
-        5.9925
+        5.9775
       ],
       "monthlyKgBRL": [
         1.64,
@@ -1213,15 +1213,15 @@
         1.4,
         1.29,
         1.28,
-        1.25
+        1.24
       ],
       "priceDate": "2026-12-18",
       "chgFrom": "2026-12-17",
       "tech": {
-        "last": 599.25,
-        "sma50": 636.91,
+        "last": 597.75,
+        "sma50": 636.88,
         "sma50_20dAgo": 700.445,
-        "sma200": 675.0312
+        "sma200": 675.0237
       }
     },
     {
@@ -2999,5 +2999,5 @@
     }
   ],
   "footnote": "Tendências: visão analítica revisada em 03/12/2026 com base em notícias, fundamentos, curva de futuros, médias de 50 e 200 dias e projeções publicadas (USDA, EIA, AIE, Rabobank, StoneX) — não é recomendação. Variação dos cards vs. fechamento de 14/12. Gráfico: fechamento mensal do contrato contínuo, últimos 5 anos.",
-  "pricesAt": "18/12/2026 às 22:15"
+  "pricesAt": "19/12/2026 às 10:07"
 }
