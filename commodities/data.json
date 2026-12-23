@@ -17,14 +17,14 @@
       "name": "Petróleo WTI",
       "ticker": "CL1!",
       "group": "Energia",
-      "price": "US$ 81,39/bbl",
+      "price": "US$ 81,47/bbl",
       "priceKg": "≈ R$ 3,39/kg",
-      "chg": "▼ −3,5%",
+      "chg": "▼ −3,4%",
       "chgDir": "down",
       "sub": "fev/27",
       "safraMundo": "",
       "safraBrasil": "",
-      "orig": "Original: 81,39 US$/bbl em 23/12 · variação contra 22/12 · dólar R$ 5,6578 (Yahoo Finance)",
+      "orig": "Original: 81,47 US$/bbl em 23/12 · variação contra 22/12 · dólar R$ 5,6578 (Yahoo Finance)",
       "bullets": [
         "Na manhã de terça (22/12) sobe 0,9% contra segunda (21/12), a US$ 82,71/bbl (Yahoo Finance)",
         "Na segunda, dois navios foram atingidos no Estreito de Ormuz e os houthis atacaram o porto saudita de Jazan (Invezz)",
@@ -112,7 +112,7 @@
         90.42,
         104.12,
         82.4,
-        81.39
+        81.47
       ],
       "monthlyKgBRL": [
         3.44,
@@ -179,10 +179,10 @@
       "priceDate": "2026-12-23",
       "chgFrom": "2026-12-22",
       "tech": {
-        "last": 81.39,
-        "sma50": 88.619,
+        "last": 81.47,
+        "sma50": 88.6206,
         "sma50_20dAgo": 93.249,
-        "sma200": 89.5779
+        "sma200": 89.5783
       }
     },
     {
@@ -698,14 +698,14 @@
       "name": "Soja",
       "ticker": "ZS1!",
       "group": "Grãos",
-      "price": "US$ 12,6925/bu",
+      "price": "US$ 12,6975/bu",
       "priceKg": "R$ 2,64/kg",
-      "chg": "▲ +0,1%",
+      "chg": "▲ +0,2%",
       "chgDir": "up",
       "sub": "jan/27",
       "safraMundo": "EUA set–nov (28%) · Argentina abr–jun (11%)",
       "safraBrasil": "jan–mai (42% do mundo)",
-      "orig": "Original: 1.269,25 US¢/bu em 23/12 · variação contra 22/12 · dólar R$ 5,6578 (Yahoo Finance)",
+      "orig": "Original: 1.269,75 US¢/bu em 23/12 · variação contra 22/12 · dólar R$ 5,6578 (Yahoo Finance)",
       "bullets": [
         "Na manhã de terça (22/12) cai 0,1% contra segunda (21/12), a US$ 12,9375/bu (Yahoo Finance)",
         "Na segunda o jan/27 subiu US$ 0,24, a US$ 12,9525 (Total Farm Marketing), a maior cotação em mais de dois meses (Reuters)",
@@ -796,7 +796,7 @@
         12.93,
         12.3425,
         12.61,
-        12.6925
+        12.6975
       ],
       "monthlyKgBRL": [
         2.74,
@@ -864,24 +864,24 @@
       "priceDate": "2026-12-23",
       "chgFrom": "2026-12-22",
       "tech": {
-        "last": 1269.25,
-        "sma50": 1241.875,
+        "last": 1269.75,
+        "sma50": 1241.885,
         "sma50_20dAgo": 1257.185,
-        "sma200": 1211.4012
+        "sma200": 1211.4037
       }
     },
     {
       "name": "Trigo Chicago (mole)",
       "ticker": "ZW1!",
       "group": "Grãos",
-      "price": "US$ 5,4575/bu",
-      "priceKg": "R$ 1,13/kg",
+      "price": "US$ 5,4600/bu",
+      "priceKg": "R$ 1,14/kg",
       "chg": "▼ −0,3%",
       "chgDir": "down",
       "sub": "mar/27",
       "safraMundo": "China mai–jun (17%) · UE jul–ago (16%) · Índia mar–mai (15%) · Argentina e Austrália nov–jan (7%)",
       "safraBrasil": "set–dez (1% do mundo)",
-      "orig": "Original: 545,75 US¢/bu em 23/12 · variação contra 22/12 · dólar R$ 5,6578 (Yahoo Finance)",
+      "orig": "Original: 546,00 US¢/bu em 23/12 · variação contra 22/12 · dólar R$ 5,6578 (Yahoo Finance)",
       "bullets": [
         "Na manhã de terça (22/12) cai 0,1% contra segunda (21/12), a US$ 5,5675/bu (Yahoo Finance)",
         "Na segunda subiu US$ 0,07, a US$ 5,5750 (Reuters)",
@@ -969,7 +969,7 @@
         6.7575,
         6.035,
         5.89,
-        5.4575
+        5.46
       ],
       "monthlyKgBRL": [
         1.58,
@@ -1032,15 +1032,15 @@
         1.29,
         1.21,
         1.21,
-        1.13
+        1.14
       ],
       "priceDate": "2026-12-23",
       "chgFrom": "2026-12-22",
       "tech": {
-        "last": 545.75,
-        "sma50": 585.41,
+        "last": 546.0,
+        "sma50": 585.415,
         "sma50_20dAgo": 643.075,
-        "sma200": 628.255
+        "sma200": 628.2563
       }
     },
     {
@@ -1382,14 +1382,14 @@
       "name": "Açúcar nº11",
       "ticker": "SB1!",
       "group": "Softs",
-      "price": "US$ 0,1745/lb",
+      "price": "US$ 0,1746/lb",
       "priceKg": "R$ 2,18/kg",
       "chg": "▲ +0,2%",
       "chgDir": "up",
       "sub": "mar/27",
       "safraMundo": "Índia e Tailândia nov–abr (23%)",
       "safraBrasil": "abr–nov (23% do mundo)",
-      "orig": "Original: 17,45 US¢/lb em 23/12 · variação contra 22/12 · dólar R$ 5,6578 (Yahoo Finance)",
+      "orig": "Original: 17,46 US¢/lb em 23/12 · variação contra 22/12 · dólar R$ 5,6578 (Yahoo Finance)",
       "bullets": [
         "Na manhã de terça (22/12) cai 0,2% contra segunda (21/12), a US$ 0,1752/lb (Yahoo Finance)",
         "Na segunda o mar/27 caiu 1,07%, a US$ 0,1756/lb, com a oferta maior do Brasil (Boca)"
@@ -1475,7 +1475,7 @@
         0.1861,
         0.1936,
         0.1868,
-        0.1745
+        0.1746
       ],
       "monthlyKgBRL": [
         2.32,
@@ -1543,8 +1543,8 @@
       "priceDate": "2026-12-23",
       "chgFrom": "2026-12-22",
       "tech": {
-        "last": 17.45,
-        "sma50": 18.5222,
+        "last": 17.46,
+        "sma50": 18.5224,
         "sma50_20dAgo": 18.9242,
         "sma200": 16.375
       }
@@ -2993,5 +2993,5 @@
     }
   ],
   "footnote": "Tendências: visão analítica revisada em 22/12/2026 com base em médias de 50 e 200 dias, notícias e projeções publicadas — não é recomendação.",
-  "pricesAt": "23/12/2026 às 07:27"
+  "pricesAt": "23/12/2026 às 07:30"
 }
