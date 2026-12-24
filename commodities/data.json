@@ -17,14 +17,14 @@
       "name": "Petróleo WTI",
       "ticker": "CL1!",
       "group": "Energia",
-      "price": "US$ 80,92/bbl",
+      "price": "US$ 80,93/bbl",
       "priceKg": "≈ R$ 3,36/kg",
-      "chg": "▼ −0,5%",
+      "chg": "▼ −0,4%",
       "chgDir": "down",
       "sub": "fev/27",
       "safraMundo": "",
       "safraBrasil": "",
-      "orig": "Original: 80,92 US$/bbl em 24/12 · variação contra 23/12 · dólar R$ 5,6512 (Yahoo Finance)",
+      "orig": "Original: 80,93 US$/bbl em 24/12 · variação contra 23/12 · dólar R$ 5,6474 (Yahoo Finance)",
       "bullets": [
         "Cai 0,5% na manhã de quinta (24/12) contra quarta (23/12), a US$ 80,92/bbl (Yahoo Finance)",
         "Na quarta fechou em queda de 3,6%, a US$ 81,29, depois de Trump afastar um ataque imediato ao Irã; o Brent fechou a US$ 90,65 (Rigzone; Global Oil Shock)",
@@ -113,7 +113,7 @@
         90.42,
         104.12,
         82.4,
-        80.92
+        80.93
       ],
       "monthlyKgBRL": [
         3.44,
@@ -180,24 +180,24 @@
       "priceDate": "2026-12-24",
       "chgFrom": "2026-12-23",
       "tech": {
-        "last": 80.92,
-        "sma50": 88.3336,
+        "last": 80.93,
+        "sma50": 88.3338,
         "sma50_20dAgo": 92.874,
-        "sma200": 89.5457
+        "sma200": 89.5458
       }
     },
     {
       "name": "Gás Natural",
       "ticker": "NG1!",
       "group": "Energia",
-      "price": "US$ 3,102/MMBtu",
-      "priceKg": "≈ R$ 0,91/kg",
-      "chg": "▼ −12,4%",
+      "price": "US$ 3,092/MMBtu",
+      "priceKg": "≈ R$ 0,90/kg",
+      "chg": "▼ −12,7%",
       "chgDir": "down",
       "sub": "fev/27 (a confirmar)",
       "safraMundo": "",
       "safraBrasil": "",
-      "orig": "Original: 3,10 US$/MMBtu em 24/12 · variação contra 23/12 · dólar R$ 5,6512 (Yahoo Finance)",
+      "orig": "Original: 3,09 US$/MMBtu em 24/12 · variação contra 23/12 · dólar R$ 5,6474 (Yahoo Finance)",
       "bullets": [
         "A queda de 12,4% mostrada parece ser troca de contrato: compara janeiro (fechou a US$ 3,543 na quarta) com fevereiro, mais barato (US$ 3,102/MMBtu hoje)",
         "Na quarta (23/12) o contrato de janeiro caiu 1%, a US$ 3,543/MMBtu (Archynewsy)",
@@ -286,7 +286,7 @@
         3.026,
         2.898,
         3.383,
-        3.102
+        3.092
       ],
       "monthlyKgBRL": [
         1.34,
@@ -348,15 +348,15 @@
         0.81,
         0.82,
         0.98,
-        0.91
+        0.9
       ],
       "priceDate": "2026-12-24",
       "chgFrom": "2026-12-23",
       "tech": {
-        "last": 3.102,
-        "sma50": 3.2819,
+        "last": 3.092,
+        "sma50": 3.2817,
         "sma50_20dAgo": 3.0653,
-        "sma200": 3.0252
+        "sma200": 3.0251
       }
     },
     {
@@ -528,14 +528,14 @@
       "name": "Milho",
       "ticker": "ZC1!",
       "group": "Grãos",
-      "price": "US$ 4,4700/bu",
+      "price": "US$ 4,4725/bu",
       "priceKg": "R$ 0,99/kg",
-      "chg": "► 0,0%",
-      "chgDir": "flat",
+      "chg": "▲ +0,1%",
+      "chgDir": "up",
       "sub": "mar/27",
       "safraMundo": "EUA set–nov (31%) · China set–out (24%)",
       "safraBrasil": "verão fev–mai · safrinha jun–ago (11% do mundo)",
-      "orig": "Original: 447,00 US¢/bu em 24/12 · variação contra 23/12 · dólar R$ 5,6512 (Yahoo Finance)",
+      "orig": "Original: 447,25 US¢/bu em 24/12 · variação contra 23/12 · dólar R$ 5,6474 (Yahoo Finance)",
       "bullets": [
         "Estável na manhã de quinta (24/12) contra quarta (23/12), a US$ 4,4700/bu (Yahoo Finance)",
         "Na quarta o mar/27 subiu US$ 0,0425, a US$ 4,47, com boa venda ao exterior e preocupação com o tempo na América do Sul (Total Farm Marketing)",
@@ -625,7 +625,7 @@
         5.0075,
         4.4775,
         4.5675,
-        4.47
+        4.4725
       ],
       "monthlyKgBRL": [
         1.3,
@@ -693,24 +693,24 @@
       "priceDate": "2026-12-24",
       "chgFrom": "2026-12-23",
       "tech": {
-        "last": 447.0,
-        "sma50": 445.98,
+        "last": 447.25,
+        "sma50": 445.985,
         "sma50_20dAgo": 473.415,
-        "sma200": 458.8213
+        "sma200": 458.8225
       }
     },
     {
       "name": "Soja",
       "ticker": "ZS1!",
       "group": "Grãos",
-      "price": "US$ 12,8050/bu",
+      "price": "US$ 12,8325/bu",
       "priceKg": "R$ 2,66/kg",
-      "chg": "▼ −0,3%",
+      "chg": "▼ −0,1%",
       "chgDir": "down",
       "sub": "jan/27",
       "safraMundo": "EUA set–nov (28%) · Argentina abr–jun (11%)",
       "safraBrasil": "jan–mai (42% do mundo)",
-      "orig": "Original: 1.280,50 US¢/bu em 24/12 · variação contra 23/12 · dólar R$ 5,6512 (Yahoo Finance)",
+      "orig": "Original: 1.283,25 US¢/bu em 24/12 · variação contra 23/12 · dólar R$ 5,6474 (Yahoo Finance)",
       "bullets": [
         "Cai 0,3% na manhã de quinta (24/12) contra quarta (23/12), a US$ 12,8050/bu (Yahoo Finance)",
         "Na quarta o jan/27 subiu US$ 0,1725, a US$ 12,8475, e recuperou boa parte da queda de terça (Total Farm Marketing)",
@@ -801,7 +801,7 @@
         12.93,
         12.3425,
         12.61,
-        12.805
+        12.8325
       ],
       "monthlyKgBRL": [
         2.74,
@@ -869,24 +869,24 @@
       "priceDate": "2026-12-24",
       "chgFrom": "2026-12-23",
       "tech": {
-        "last": 1280.5,
-        "sma50": 1242.25,
+        "last": 1283.25,
+        "sma50": 1242.305,
         "sma50_20dAgo": 1255.655,
-        "sma200": 1211.8788
+        "sma200": 1211.8925
       }
     },
     {
       "name": "Trigo Chicago (mole)",
       "ticker": "ZW1!",
       "group": "Grãos",
-      "price": "US$ 5,5275/bu",
+      "price": "US$ 5,5200/bu",
       "priceKg": "R$ 1,15/kg",
-      "chg": "▼ −0,1%",
+      "chg": "▼ −0,2%",
       "chgDir": "down",
       "sub": "mar/27",
       "safraMundo": "China mai–jun (17%) · UE jul–ago (16%) · Índia mar–mai (15%) · Argentina e Austrália nov–jan (7%)",
       "safraBrasil": "set–dez (1% do mundo)",
-      "orig": "Original: 552,75 US¢/bu em 24/12 · variação contra 23/12 · dólar R$ 5,6512 (Yahoo Finance)",
+      "orig": "Original: 552,00 US¢/bu em 24/12 · variação contra 23/12 · dólar R$ 5,6474 (Yahoo Finance)",
       "bullets": [
         "Cai 0,1% na manhã de quinta (24/12) contra quarta (23/12), a US$ 5,5275/bu (Yahoo Finance)",
         "Na quarta o mar/27 subiu US$ 0,06, a US$ 5,5350, junto com milho e soja (Total Farm Marketing)",
@@ -976,7 +976,7 @@
         6.7575,
         6.035,
         5.89,
-        5.5275
+        5.52
       ],
       "monthlyKgBRL": [
         1.58,
@@ -1044,10 +1044,10 @@
       "priceDate": "2026-12-24",
       "chgFrom": "2026-12-23",
       "tech": {
-        "last": 552.75,
-        "sma50": 583.15,
+        "last": 552.0,
+        "sma50": 583.135,
         "sma50_20dAgo": 639.77,
-        "sma200": 628.1137
+        "sma200": 628.11
       }
     },
     {
@@ -1061,7 +1061,7 @@
       "sub": "mar/27",
       "safraMundo": "EUA, só trigo duro jun–jul (2%) · Rússia jul–ago (11%)",
       "safraBrasil": "set–dez (1% do mundo)",
-      "orig": "Original: 595,50 US¢/bu em 24/12 · variação contra 23/12 · dólar R$ 5,6512 (Yahoo Finance)",
+      "orig": "Original: 595,50 US¢/bu em 24/12 · variação contra 23/12 · dólar R$ 5,6474 (Yahoo Finance)",
       "bullets": [
         "Cai 0,3% na manhã de quinta (24/12) contra quarta (23/12), a US$ 5,9550/bu (Yahoo Finance)",
         "Na quarta o mar/27 subiu US$ 0,0450, a US$ 5,98 (Total Farm Marketing)",
@@ -1393,14 +1393,14 @@
       "name": "Açúcar nº11",
       "ticker": "SB1!",
       "group": "Softs",
-      "price": "US$ 0,1719/lb",
-      "priceKg": "R$ 2,14/kg",
-      "chg": "▼ −2,7%",
+      "price": "US$ 0,1760/lb",
+      "priceKg": "R$ 2,19/kg",
+      "chg": "▼ −0,4%",
       "chgDir": "down",
       "sub": "mar/27",
       "safraMundo": "Índia e Tailândia nov–abr (23%)",
       "safraBrasil": "abr–nov (23% do mundo)",
-      "orig": "Original: 17,19 US¢/lb em 24/12 · variação contra 23/12 · dólar R$ 5,6512 (Yahoo Finance)",
+      "orig": "Original: 17,60 US¢/lb em 24/12 · variação contra 23/12 · dólar R$ 5,6474 (Yahoo Finance)",
       "bullets": [
         "Cai 2,7% na manhã de quinta (24/12) contra quarta (23/12), a US$ 0,1719/lb (Yahoo Finance)",
         "A queda devolve a alta de quarta; o motivo não apareceu nas fontes consultadas"
@@ -1487,7 +1487,7 @@
         0.1861,
         0.1936,
         0.1868,
-        0.1719
+        0.176
       ],
       "monthlyKgBRL": [
         2.32,
@@ -1550,15 +1550,15 @@
         2.13,
         2.32,
         2.29,
-        2.14
+        2.19
       ],
       "priceDate": "2026-12-24",
       "chgFrom": "2026-12-23",
       "tech": {
-        "last": 17.19,
-        "sma50": 18.4536,
+        "last": 17.6,
+        "sma50": 18.4618,
         "sma50_20dAgo": 18.9316,
-        "sma200": 16.3908
+        "sma200": 16.3928
       }
     },
     {
@@ -3087,5 +3087,5 @@
     }
   ],
   "footnote": "Tendências: visão analítica revisada em 24/12/2026 com base em médias de 50 e 200 dias, notícias e projeções publicadas — não é recomendação.",
-  "pricesAt": "24/12/2026 às 07:27"
+  "pricesAt": "24/12/2026 às 13:51"
 }
