@@ -1,17 +1,17 @@
 {
-  "updatedAt": "28/12/2026 às 07:30 (Brasília)",
-  "date": "28/12/2026",
-  "weekday": "Segunda-feira",
-  "period": "25/12 a 28/12",
-  "newsDate": "Seg, 28/12",
+  "updatedAt": "29/12/2026 às 07:29 (Brasília)",
+  "date": "29/12/2026",
+  "weekday": "Terça-feira",
+  "period": "28/12 a 29/12",
+  "newsDate": "Ter, 29/12",
   "prevNewsDates": [
-    "Sex, 25/12",
-    "Qui, 24/12"
+    "Seg, 28/12",
+    "Sex, 25/12"
   ],
-  "asOf": "Notícias de 25/12 a 28/12 · Preços de petróleo, gás e grãos da manhã de 28/12 pelo Yahoo Finance, contra o fechamento de 24/12; no gás a variação mistura dois vencimentos, por isso não vale; açúcar do fechamento de 24/12 e cacau do de 18/12 (Yahoo Finance); palma do fechamento de 24/12 (Reuters, via NewsAgent Data) · Etanol, amendoim, leite e manteiga seguem de 16/12 e o palmiste do ajuste de 15/12 (sem fechamento novo do mesmo contrato com data nas fontes) · Dólar R$ 5,6436 (Yahoo Finance)",
+  "asOf": "Notícias de 28/12 a 29/12 · Preços de petróleo, gás, grãos e açúcar da manhã de 29/12 pelo Yahoo Finance, contra o fechamento de 28/12; no gás a variação mistura dois vencimentos, por isso não vale; cacau do fechamento de 18/12 (Yahoo Finance); palma do fechamento de 28/12 (Reuters, via Business Recorder) · Etanol, amendoim, leite e manteiga seguem de 16/12 e o palmiste do ajuste de 15/12 (sem fechamento novo do mesmo contrato com data nas fontes) · Dólar R$ 5,6796 (Yahoo Finance)",
   "chgShort": "desde 28/12",
-  "chgFrom": "pregão de 24/12 (quinta); no gás a variação mistura dois vencimentos; açúcar, cacau e os ativos sem cotação automática: ver a data em cada um",
-  "panorama": "Na volta do Natal, a soja cai 2,0% com medo de a China comprar menos dos EUA, e milho e trigos caem junto, pouco mais de 1%. O gás de fevereiro cai cerca de 7% com previsão de tempo quente nos EUA (os 15,8% da tela são troca de contrato). O petróleo sobe 0,3%. Nenhuma tendência mudou.",
+  "chgFrom": "pregão de 28/12 (segunda); no gás a variação mistura dois vencimentos; palma, cacau e os ativos sem cotação automática: ver a data em cada um",
+  "panorama": "O gás despencou na segunda, com previsão de tempo quente nos EUA: a tendência de 1 mês passou de Neutro para Queda. Milho e trigos fizeram mínimas do contrato na segunda e hoje sobem perto de 1%. A soja fica quase parada, com notícia de compra da China. O petróleo sobe 1,3% com novos ataques a navios.",
   "assets": [
     {
       "name": "Petróleo WTI",
@@ -26,26 +26,26 @@
       "safraBrasil": "",
       "orig": "Original: 80,96 US$/bbl em 29/12 · variação contra 28/12 · dólar R$ 5,6796 (Yahoo Finance)",
       "bullets": [
-        "Sobe 0,3% na manhã de segunda (28/12) contra quinta (24/12), a US$ 81,19/bbl (Yahoo Finance)",
-        "O Brent anda de lado, perto de US$ 90,67: a esperança de conversa entre EUA e Irã puxa para baixo e os ataques a navios puxam para cima (Eastern Herald; Arab News)",
-        "O Irã disse que quatro navios-petroleiros pegaram fogo no sábado (26/12) depois de bater em minas perto do Estreito de Ormuz, e que só negocia se sete condições forem aceitas (Yahoo Finance; Arab News)",
-        "O Brent caminha para a maior alta anual desde 2021 (Reuters, via Arab News)"
+        "Sobe 1,3% na manhã de terça (29/12) contra segunda (28/12), a US$ 80,96/bbl (Yahoo Finance)",
+        "Na segunda fechou em queda de 1,3%, a US$ 79,89; o Brent caiu 0,7%, a US$ 90,15 (CNBC, via Edge Consultancy; PIQ Markets)",
+        "Dois navios-petroleiros foram atingidos na segunda perto de Omã, no Estreito de Ormuz, e a conversa entre EUA e Irã segue parada (Investing.com; FXStreet)",
+        "O ataque dos EUA a bases militares em Havana, Cuba, fez o preço subir só por pouco tempo, porque Cuba não é grande produtora (HeyGoTrade)"
       ],
       "prevNews": [
+        [
+          "Sobe 0,3% na manhã de segunda (28/12) contra quinta (24/12), a US$ 81,19/bbl (Yahoo Finance)",
+          "O Brent anda de lado, perto de US$ 90,67: a esperança de conversa entre EUA e Irã puxa para baixo e os ataques a navios puxam para cima (Eastern Herald; Arab News)",
+          "O Irã disse que quatro navios-petroleiros pegaram fogo no sábado (26/12) depois de bater em minas perto do Estreito de Ormuz, e que só negocia se sete condições forem aceitas (Yahoo Finance; Arab News)",
+          "O Brent caminha para a maior alta anual desde 2021 (Reuters, via Arab News)"
+        ],
         [
           "Caiu 0,4% na quinta (24/12) contra quarta (23/12), a US$ 80,93/bbl (Yahoo Finance)",
           "O Brent fez o contrário e subiu 0,2%, a US$ 90,80 (Global Oil Shock)",
           "Houve novo ataque a navio perto de Omã e drones contra o Kuwait, mas o preço quase não mexeu (Jerusalem Post; The Company Chronicle)",
           "Hoje, 25/12, não há negócios por causa do Natal"
-        ],
-        [
-          "Cai 0,5% na manhã de quinta (24/12) contra quarta (23/12), a US$ 80,92/bbl (Yahoo Finance)",
-          "Na quarta fechou em queda de 3,6%, a US$ 81,29, depois de Trump afastar um ataque imediato ao Irã; o Brent fechou a US$ 90,65 (Rigzone; Global Oil Shock)",
-          "O estoque de petróleo dos EUA subiu 828 mil barris na semana até 18/12, quando se esperava queda de 764 mil (EIA, via BOE Report)",
-          "O risco continua: três navios-petroleiros foram atingidos por drones perto de Basra, no Iraque, na quarta (Al Jazeera)"
         ]
       ],
-      "why": "1 e 2 meses — neutro: o preço está abaixo da média de 50 dias, mas o Irã atingiu ao menos oito petroleiros em 24 horas (Reuters, 17/12), três navios foram atingidos perto de Basra em 23/12 (Al Jazeera) e a AIE reduziu a sobra prevista. O Irã disse que só negocia se sete condições forem aceitas (28/12). Do outro lado, Trump afastou um ataque imediato ao Irã e o estoque dos EUA subiu 828 mil barris (EIA, 23/12). 3 meses — neutro: a OPEP+ deve manter as metas atuais em 2027 (Novak) e a Aramco corta preços para defender mercado. 6 meses — queda: a EIA vê o Brent a US$ 85 em média em 2027, contra US$ 96 em 2026, e a AIE ainda prevê sobra de 2,5 mi barris/dia (STEO de 08/12; AIE de 11/12).",
+      "why": "1 e 2 meses — neutro: o preço está abaixo da média de 50 dias, mas o Irã atingiu ao menos oito petroleiros em 24 horas (Reuters, 17/12), três navios foram atingidos perto de Basra em 23/12 (Al Jazeera) e a AIE reduziu a sobra prevista. Mais dois navios foram atingidos perto de Omã em 28/12 (Investing.com) e a conversa entre EUA e Irã segue parada. Do outro lado, Trump afastou um ataque imediato ao Irã e o estoque dos EUA subiu 828 mil barris (EIA, 23/12). 3 meses — neutro: a OPEP+ deve manter as metas atuais em 2027 (Novak) e a Aramco corta preços para defender mercado. 6 meses — queda: a EIA vê o Brent a US$ 85 em média em 2027, contra US$ 96 em 2026, e a AIE ainda prevê sobra de 2,5 mi barris/dia (STEO de 08/12; AIE de 11/12).",
       "trends": [
         "N",
         "N",
@@ -200,33 +200,35 @@
       "safraBrasil": "",
       "orig": "Original: 2,76 US$/MMBtu em 29/12 · variação contra 28/12 · dólar R$ 5,6796 (Yahoo Finance)",
       "bullets": [
-        "A queda de 15,8% mostrada mistura dois contratos: compara janeiro (US$ 3,444 na quinta) com o que parece ser o de fevereiro, mais barato (US$ 2,900/MMBtu hoje)",
-        "Comparando só fevereiro, a queda é de cerca de 7%: estava em US$ 3,123 na quinta (24/12), perto do fim do pregão (CME; Yahoo Finance)",
-        "Pesam a previsão de tempo mais quente nos EUA nas primeiras semanas de 2027 e o estoque acima da média (Lao Động)",
-        "O contrato de janeiro vence amanhã, 29/12 (FXEmpire)"
+        "A queda de 7,5% mostrada mistura dois contratos: compara janeiro (fechou a US$ 2,987 na segunda) com o que parece ser o de fevereiro (US$ 2,763/MMBtu hoje)",
+        "Na segunda (28/12) o contrato de janeiro caiu 13,3%, a maior queda em um dia em dez meses (Energy Intelligence; Oil & Gas 360)",
+        "O de fevereiro chegou a cair 12,2% na segunda, a US$ 2,744, durante o pregão (Quartz)",
+        "O motivo é a previsão de tempo mais quente que o normal em quase todos os EUA até 11/01; o estoque está 6,6% acima da média de 5 anos (Quartz)"
       ],
       "prevNews": [
+        [
+          "A queda de 15,8% mostrada mistura dois contratos: compara janeiro (US$ 3,444 na quinta) com o que parece ser o de fevereiro, mais barato (US$ 2,900/MMBtu hoje)",
+          "Comparando só fevereiro, a queda é de cerca de 7%: estava em US$ 3,123 na quinta (24/12), perto do fim do pregão (CME; Yahoo Finance)",
+          "Pesam a previsão de tempo mais quente nos EUA nas primeiras semanas de 2027 e o estoque acima da média (Lao Động)",
+          "O contrato de janeiro vence amanhã, 29/12 (FXEmpire)"
+        ],
         [
           "A queda de 11,8% mostrada é troca de contrato: compara janeiro (US$ 3,543 na quarta) com fevereiro, que é mais barato (US$ 3,125/MMBtu)",
           "Comparando só fevereiro, a queda na quinta (24/12) foi de cerca de 1,8%, a US$ 3,123/MMBtu perto do fim do pregão (CME)",
           "A previsão do tempo segue mais quente que o normal para as próximas duas semanas nos EUA, o que reduz o uso de gás (NGI)",
           "Na Ásia o gás por navio também caiu, US$ 1,70, a US$ 20,80/MMBtu, com inverno ameno (Energy Intelligence)"
-        ],
-        [
-          "A queda de 12,4% mostrada parece ser troca de contrato: compara janeiro (fechou a US$ 3,543 na quarta) com fevereiro, mais barato (US$ 3,102/MMBtu hoje)",
-          "Na quarta (23/12) o contrato de janeiro caiu 1%, a US$ 3,543/MMBtu (Archynewsy)",
-          "Saíram 101 bi pés³ dos estoques dos EUA na semana até 18/12, a maior retirada do inverno, mas menor que o normal para a época (EIA, via NGI)",
-          "Sobram 227 bi pés³ acima da média de 5 anos, e a previsão do tempo ficou mais quente (EIA e NGI)"
         ]
       ],
-      "why": "1 e 2 meses — neutro: o preço de fevereiro (US$ 2,900) está 12% abaixo da média de 50 dias, mas essa média ainda sobe e houve a primeira retirada de estoque acima de 100 bi pés³ no inverno. Do outro lado, ainda sobram 227 bi pés³ acima da média de 5 anos (EIA, 23/12) e a previsão do tempo ficou mais quente (NGI). 3 e 6 meses — neutro: a alta do inverno deixou a média de 50 dias 8% acima da de 200, mas a EIA vê produção recorde e o Henry Hub a US$ 2,91 em 2027, e o El Niño indica inverno ameno no norte dos EUA.",
+      "why": "1 mês — queda: o preço (US$ 2,763) está 16% abaixo da média de 50 dias, o contrato de janeiro teve em 28/12 a maior queda em um dia em dez meses (Energy Intelligence), a previsão é de tempo quente em quase todos os EUA até 11/01 e o estoque está 6,6% acima da média de 5 anos (Quartz). 2 meses — neutro: a média de 50 dias ainda sobe e uma volta do frio em fevereiro pode mudar o quadro. 3 e 6 meses — neutro: a alta do inverno deixou a média de 50 dias 8% acima da de 200, mas a EIA vê produção recorde e o Henry Hub a US$ 2,91 em 2027, e o El Niño indica inverno ameno no norte dos EUA.",
       "trends": [
-        "N",
+        "Q",
         "N",
         "N",
         "N"
       ],
-      "changed": [],
+      "changed": [
+        0
+      ],
       "monthlyStart": "2022-01",
       "monthly": [
         4.874,
@@ -375,19 +377,20 @@
       "orig": "Original: R$ 3.200,00/m³ (dez/26, ajuste de 15/12; +0,6% contra R$ 3.180,00 em 14/12) · câmbio 5,7914 (FX_IDC:USDBRL)",
       "bullets": [
         "Sem ajuste novo do dez/26 com data confirmada: o preço mostrado segue o de 15/12, R$ 3.200,00/m³ (US$ 552,54/m³)",
-        "Sem notícias novas desde 25/12"
+        "Nas usinas de São Paulo o hidratado subiu 1,81% na semana de 21 a 23/12, a R$ 3,1175 por litro (Cepea, via Notícias Agrícolas)",
+        "O etanol termina o ano em recuperação, com procura aquecida e estoque baixo (Cepea, via Leiagora)"
       ],
       "prevNews": [
         [
           "Sem ajuste novo do dez/26 com data confirmada: o preço mostrado segue o de 15/12, R$ 3.200,00/m³ (US$ 552,54/m³)",
-          "Sem notícias novas desde 24/12"
+          "Sem notícias novas desde 25/12"
         ],
         [
           "Sem ajuste novo do dez/26 com data confirmada: o preço mostrado segue o de 15/12, R$ 3.200,00/m³ (US$ 552,54/m³)",
-          "Sem notícias novas desde 23/12"
+          "Sem notícias novas desde 24/12"
         ]
       ],
-      "why": "1 e 2 meses — alta: entressafra e moagem atrasada pela chuva; a curva sobe até janeiro e o preço à vista em Paulínia já subiu 4,78% em dezembro (Cepea). 3 meses — neutro: março já negocia no nível de hoje. 6 meses — queda: safra 27/28 a partir de abril (maio a US$ 474/m³) e petróleo mais fraco.",
+      "why": "1 e 2 meses — alta: entressafra e moagem atrasada pela chuva; a curva sobe até janeiro e o preço à vista em Paulínia já subiu 4,78% em dezembro, com alta de 1,81% nas usinas de SP na semana até 23/12 (Cepea). 3 meses — neutro: março já negocia no nível de hoje. 6 meses — queda: safra 27/28 a partir de abril (maio a US$ 474/m³) e petróleo mais fraco.",
       "trends": [
         "A",
         "A",
@@ -536,24 +539,24 @@
       "safraBrasil": "verão fev–mai · safrinha jun–ago (11% do mundo)",
       "orig": "Original: 441,50 US¢/bu em 29/12 · variação contra 28/12 · dólar R$ 5,6796 (Yahoo Finance)",
       "bullets": [
-        "Cai 1,2% na manhã de segunda (28/12) contra quinta (24/12), a US$ 4,4025/bu (Yahoo Finance)",
-        "Cai junto com a soja, com poucos negócios neste fim de ano (Reuters, via MarketScreener)",
-        "O preço volta a chegar perto da mínima do contrato, US$ 4,3775, marcada em 16/12"
+        "Sobe 0,9% na manhã de terça (29/12) contra segunda (28/12), a US$ 4,4150/bu (Yahoo Finance)",
+        "Na segunda caiu US$ 0,0825, a US$ 4,3750, o menor fechamento deste contrato (Pro Farmer)",
+        "Pesou o medo de a China comprar menos produtos agrícolas dos EUA, por causa da disputa dos chips (Pro Farmer)",
+        "Os EUA embarcaram 1,16 Mt de milho na semana até 24/12, 16% a mais que na semana anterior, mas 14% a menos que um ano antes (USDA, via Lakefront Futures)"
       ],
       "prevNews": [
+        [
+          "Cai 1,2% na manhã de segunda (28/12) contra quinta (24/12), a US$ 4,4025/bu (Yahoo Finance)",
+          "Cai junto com a soja, com poucos negócios neste fim de ano (Reuters, via MarketScreener)",
+          "O preço volta a chegar perto da mínima do contrato, US$ 4,3775, marcada em 16/12"
+        ],
         [
           "Caiu 0,3% na quinta (24/12) contra quarta (23/12), a US$ 4,4575/bu (Yahoo Finance)",
           "O pregão foi mais curto e parado, sem notícia forte para mexer no preço (Pro Farmer)",
           "As bolsas de grãos dos EUA não abrem hoje, 25/12, e voltam na segunda (Pro Farmer)"
-        ],
-        [
-          "Estável na manhã de quinta (24/12) contra quarta (23/12), a US$ 4,4700/bu (Yahoo Finance)",
-          "Na quarta o mar/27 subiu US$ 0,0425, a US$ 4,47, com boa venda ao exterior e preocupação com o tempo na América do Sul (Total Farm Marketing)",
-          "Os EUA venderam 2,08 Mt de milho ao exterior na semana até 17/12, acima do esperado (USDA, via Total Farm Marketing)",
-          "Os fundos aumentaram a aposta na queda, para 195 mil contratos (ADM Investor Services)"
         ]
       ],
-      "why": "1 e 2 meses — queda: o preço está 1% abaixo da média de 50 dias, que segue caindo; o milho renovou a mínima do contrato em 16/12 (US$ 4,3775), os fundos aumentaram a aposta na queda (ADM, 23/12) e o USDA elevou o estoque dos EUA em 100 mi bu. A venda semanal de 2,08 Mt, acima do esperado (USDA, 23/12), limita a queda. 3 e 6 meses — neutro: a média de 50 dias está 3% abaixo da de 200 e as safras são maiores, mas a previsão de tempo quente e seco no Brasil (Total Farm Marketing, 21/12) segura novas quedas. O USDA manteve Brasil (141 Mt) e Argentina (57 Mt).",
+      "why": "1 e 2 meses — queda: o preço está 0,7% abaixo da média de 50 dias, que segue caindo; o milho teve em 28/12 o menor fechamento do contrato (US$ 4,3750, Pro Farmer), os fundos aumentaram a aposta na queda (ADM, 23/12) e o USDA elevou o estoque dos EUA em 100 mi bu. A venda semanal de 2,08 Mt, acima do esperado (USDA, 23/12), limita a queda. 3 e 6 meses — neutro: a média de 50 dias está 3% abaixo da de 200 e as safras são maiores, mas a previsão de tempo quente e seco no Brasil (Total Farm Marketing, 21/12) segura novas quedas. O USDA manteve Brasil (141 Mt) e Argentina (57 Mt).",
       "trends": [
         "Q",
         "Q",
@@ -710,25 +713,25 @@
       "safraBrasil": "jan–mai (42% do mundo)",
       "orig": "Original: 1.258,00 US¢/bu em 29/12 · variação contra 28/12 · dólar R$ 5,6796 (Yahoo Finance)",
       "bullets": [
-        "Cai 2,0% na manhã de segunda (28/12) contra quinta (24/12), a US$ 12,5325/bu (Yahoo Finance)",
-        "O motivo é o medo de a China comprar menos soja dos EUA, em resposta à lei americana que restringe a venda de chips avançados (Reuters, via MarketScreener; SquawkNews)",
-        "De madrugada a queda chegou a 2,2%, a US$ 12,48 (SquawkNews)"
+        "Sobe 0,1% na manhã de terça (29/12) contra segunda (28/12), a US$ 12,5800/bu (Yahoo Finance)",
+        "Estatais da China compraram até 11 navios de soja dos EUA, mais de 700 mil t, segundo negociadores; ainda não é oficial (Reuters, via Yahoo Finance)",
+        "Trump disse que vai deixar virar lei a restrição à venda de chips avançados para a China, e os chineses falam em resposta; por isso a soja caiu na segunda (Reuters, via The Standard)",
+        "Os EUA embarcaram 1,51 Mt de soja na semana até 24/12, e 65% foi para a China (USDA, via TipRanks)"
       ],
       "prevNews": [
+        [
+          "Cai 2,0% na manhã de segunda (28/12) contra quinta (24/12), a US$ 12,5325/bu (Yahoo Finance)",
+          "O motivo é o medo de a China comprar menos soja dos EUA, em resposta à lei americana que restringe a venda de chips avançados (Reuters, via MarketScreener; SquawkNews)",
+          "De madrugada a queda chegou a 2,2%, a US$ 12,48 (SquawkNews)"
+        ],
         [
           "Caiu 0,6% na quinta (24/12) contra quarta (23/12), a US$ 12,7650/bu (Yahoo Finance)",
           "No fechamento preliminar o jan/27 caiu US$ 0,0650, a US$ 12,7825, com venda para embolsar lucro antes do feriado; na semana subiu US$ 0,07 (Pro Farmer)",
           "EUA e China prorrogaram por seis meses, até julho de 2027, a trégua comercial, o que pode ajudar a venda de soja americana (Al Jazeera)",
           "O tempo no Brasil segue como o principal fator para o preço (Pro Farmer)"
-        ],
-        [
-          "Cai 0,3% na manhã de quinta (24/12) contra quarta (23/12), a US$ 12,8050/bu (Yahoo Finance)",
-          "Na quarta o jan/27 subiu US$ 0,1725, a US$ 12,8475, e recuperou boa parte da queda de terça (Total Farm Marketing)",
-          "A previsão é de onda de calor no Brasil entre o Natal e o Ano Novo, o que ajuda o preço (Reuters, via Business Recorder)",
-          "A China parece perto de completar a compra de 25 Mt de soja americana prometida para a safra 26/27; falta cerca de 1 Mt (ADM Investor Services)"
         ]
       ],
-      "why": "1, 2 e 3 meses — neutro: a previsão de onda de calor no Brasil (DataPortuaria, 21/12) e as compras da China dão suporte e o preço está 0,9% acima da média de 50 dias, mas essa média ainda cai, a disputa entre EUA e China sobre chips voltou a derrubar o preço em 28/12 (Reuters), mesmo com a trégua comercial prorrogada até julho de 2027 (Al Jazeera, 24/12), e a safra recorde americana limita altas. 6 meses — neutro: a média de 50 dias está 2,5% acima da de 200 e o calor põe em risco parte da safra brasileira, mas a colheita do Brasil, de fevereiro a abril, ainda tende a aumentar a oferta.",
+      "why": "1, 2 e 3 meses — neutro: a previsão de onda de calor no Brasil (DataPortuaria, 21/12) e as compras da China dão suporte e o preço está 1,3% acima da média de 50 dias, mas essa média ainda cai, a disputa entre EUA e China sobre chips derrubou o preço em 28/12, embora estatais chinesas tenham comprado mais de 700 mil t logo depois (Reuters, 29/12) e com a trégua comercial prorrogada até julho de 2027 (Al Jazeera, 24/12), e a safra recorde americana limita altas. 6 meses — neutro: a média de 50 dias está 2,4% acima da de 200 e o calor põe em risco parte da safra brasileira, mas a colheita do Brasil, de fevereiro a abril, ainda tende a aumentar a oferta.",
       "trends": [
         "N",
         "N",
@@ -885,24 +888,23 @@
       "safraBrasil": "set–dez (1% do mundo)",
       "orig": "Original: 543,25 US¢/bu em 29/12 · variação contra 28/12 · dólar R$ 5,6796 (Yahoo Finance)",
       "bullets": [
-        "Cai 1,1% na manhã de segunda (28/12) contra quinta (24/12), a US$ 5,4400/bu (Yahoo Finance)",
-        "Acompanha a soja e o milho, com poucos negócios neste fim de ano (Reuters, via MarketScreener)",
-        "A Ucrânia procura novos caminhos para exportar grãos, porque os ataques russos atrapalham seus portos no Mar Negro; é um fator de alta (Washington Times, 24/12)"
+        "Sobe 1,0% na manhã de terça (29/12) contra segunda (28/12), a US$ 5,4325/bu (Yahoo Finance)",
+        "Na segunda caiu US$ 0,1225, a US$ 5,38, e fez nova mínima do contrato, com nova onda de vendas (Pro Farmer)",
+        "Os EUA embarcaram só 225 mil t de trigo na semana até 24/12, 48% a menos que na semana anterior (USDA, via Lakefront Futures)"
       ],
       "prevNews": [
+        [
+          "Cai 1,1% na manhã de segunda (28/12) contra quinta (24/12), a US$ 5,4400/bu (Yahoo Finance)",
+          "Acompanha a soja e o milho, com poucos negócios neste fim de ano (Reuters, via MarketScreener)",
+          "A Ucrânia procura novos caminhos para exportar grãos, porque os ataques russos atrapalham seus portos no Mar Negro; é um fator de alta (Washington Times, 24/12)"
+        ],
         [
           "Caiu 0,5% na quinta (24/12) contra quarta (23/12), a US$ 5,5025/bu (Yahoo Finance)",
           "A Rússia vai manter sem imposto a exportação de trigo no 1º trimestre de 2027, o que põe mais produto no mercado (Investing.com)",
           "A União Europeia já exportou 13,28 Mt de trigo na safra até 20/12, 7% a mais que um ano antes (Commodity Board)"
-        ],
-        [
-          "Cai 0,1% na manhã de quinta (24/12) contra quarta (23/12), a US$ 5,5275/bu (Yahoo Finance)",
-          "Na quarta o mar/27 subiu US$ 0,06, a US$ 5,5350, junto com milho e soja (Total Farm Marketing)",
-          "A consultoria IKAR elevou a exportação de trigo da Rússia em 26/27 de 36,5 para 40,5 Mt, o que limita altas (Reuters, via TradingView)",
-          "O trigo dos EUA está mais competitivo no exterior depois de quatro meses de queda (ADM Investor Services)"
         ]
       ],
-      "why": "1 mês — queda: o cessar-fogo de fim de ano anunciado por Trump e Putin tira prêmio de risco do Mar Negro, a Argentina colhe mais (25,8 Mt), a consultoria IKAR elevou a exportação da Rússia para 40,5 Mt (Reuters, 23/12) e o preço segue 6% abaixo da média de 50 dias. 2 meses — queda: colheitas grandes na Argentina e na Austrália em dez/jan e estoque mundial maior (USDA: 282,9 Mt). 3 e 6 meses — neutro: o plantio atrasado na Índia e o preço já perto da mínima em 10 meses limitam novas quedas.",
+      "why": "1 mês — queda: o cessar-fogo de fim de ano anunciado por Trump e Putin tira prêmio de risco do Mar Negro, a Argentina colhe mais (25,8 Mt), a consultoria IKAR elevou a exportação da Rússia para 40,5 Mt (Reuters, 23/12) e o preço segue 6% abaixo da média de 50 dias, com nova mínima do contrato em 28/12 (US$ 5,38, Pro Farmer). 2 meses — queda: colheitas grandes na Argentina e na Austrália em dez/jan e estoque mundial maior (USDA: 282,9 Mt). 3 e 6 meses — neutro: o plantio atrasado na Índia e o preço já muito baixo limitam novas quedas.",
       "trends": [
         "Q",
         "Q",
@@ -1059,21 +1061,20 @@
       "safraBrasil": "set–dez (1% do mundo)",
       "orig": "Original: 584,25 US¢/bu em 29/12 · variação contra 28/12 · dólar R$ 5,6796 (Yahoo Finance)",
       "bullets": [
-        "Cai 1,2% na manhã de segunda (28/12) contra quinta (24/12), a US$ 5,8375/bu (Yahoo Finance)",
-        "Cai junto com o trigo de Chicago; sem notícia nova só deste trigo desde 25/12"
+        "Sobe 0,9% na manhã de terça (29/12) contra segunda (28/12), a US$ 5,8425/bu (Yahoo Finance)",
+        "Na segunda caiu US$ 0,12, a US$ 5,79, e também fez nova mínima do contrato (Pro Farmer)"
       ],
       "prevNews": [
         [
-          "Caiu 1,0% na quinta (24/12) contra quarta (23/12), a US$ 5,9100/bu (Yahoo Finance)",
-          "Caiu mais que o trigo de Chicago, num pregão curto e com pouco negócio (Pro Farmer)"
+          "Cai 1,2% na manhã de segunda (28/12) contra quinta (24/12), a US$ 5,8375/bu (Yahoo Finance)",
+          "Cai junto com o trigo de Chicago; sem notícia nova só deste trigo desde 25/12"
         ],
         [
-          "Cai 0,3% na manhã de quinta (24/12) contra quarta (23/12), a US$ 5,9550/bu (Yahoo Finance)",
-          "Na quarta o mar/27 subiu US$ 0,0450, a US$ 5,98 (Total Farm Marketing)",
-          "A consultoria AgMarket espera o preço de lado, entre US$ 5,90 e US$ 6,00, até milho ou soja darem novo rumo (AgMarket)"
+          "Caiu 1,0% na quinta (24/12) contra quarta (23/12), a US$ 5,9100/bu (Yahoo Finance)",
+          "Caiu mais que o trigo de Chicago, num pregão curto e com pouco negócio (Pro Farmer)"
         ]
       ],
-      "why": "1 mês — queda: o cessar-fogo de fim de ano entre Rússia e Ucrânia, a safra maior da Argentina e os fundos aumentando a venda pesam mais que o plantio atrasado na Índia. 2 meses — queda: colheitas maiores no Hemisfério Sul e El Niño mais úmido nas Plains. 3 e 6 meses — neutro: o preço segue perto da mínima em meses e a exportação dos EUA pode reagir.",
+      "why": "1 mês — queda: o cessar-fogo de fim de ano entre Rússia e Ucrânia, a safra maior da Argentina e os fundos aumentando a venda pesam mais que o plantio atrasado na Índia. 2 meses — queda: colheitas maiores no Hemisfério Sul e El Niño mais úmido nas Plains. 3 e 6 meses — neutro: o preço está perto da mínima do contrato (28/12, Pro Farmer) e a exportação dos EUA pode reagir.",
       "trends": [
         "Q",
         "Q",
@@ -1231,17 +1232,17 @@
       "orig": "Original: ¥ 7.634/t · câmbio 6,7111",
       "bullets": [
         "Sem preço novo do jan/27 com data confirmada: o preço mostrado segue o de 16/12, ¥ 7.634/t (US$ 1.138/t)",
-        "O amendoim à vista na China ficou em ¥ 7.633/t na média até 24/12, 0,4% a menos na semana (Sina Finance)"
+        "O contrato mais negociado, mar/27, fechou a ¥ 7.408/t na segunda (28/12), em leve alta (Mysteel; 100ppi)",
+        "Algumas fábricas de óleo da China pararam de fechar novas compras, e a expectativa é de preço de lado a fraco (Mysteel)"
       ],
       "prevNews": [
         [
           "Sem preço novo do jan/27 com data confirmada: o preço mostrado segue o de 16/12, ¥ 7.634/t (US$ 1.138/t)",
-          "O contrato mais negociado, mar/27, caiu 1,7% na quinta (24/12), a ¥ 7.352/t, com quase o dobro de negócios; todos os vencimentos caíram (Enongzi)"
+          "O amendoim à vista na China ficou em ¥ 7.633/t na média até 24/12, 0,4% a menos na semana (Sina Finance)"
         ],
         [
           "Sem preço novo do jan/27 com data confirmada: o preço mostrado segue o de 16/12, ¥ 7.634/t (US$ 1.138/t)",
-          "O contrato mais negociado, mar/27, caiu na quarta (23/12) a ¥ 7.482/t, contra ¥ 7.546/t na terça (Mysteel)",
-          "O amendoim à vista na China caiu ¥ 27, a ¥ 7.635/t na média; sobra produto e a procura antes do feriado segue fraca (Mysteel)"
+          "O contrato mais negociado, mar/27, caiu 1,7% na quinta (24/12), a ¥ 7.352/t, com quase o dobro de negócios; todos os vencimentos caíram (Enongzi)"
         ]
       ],
       "why": "1, 2 e 3 meses — neutro: a colheita nova chega com procura fraca da indústria de alimentos. As compras das esmagadoras e o custo de produção dão piso; analistas chineses (Huatai) esperam preço de lado. 6 meses — alta: a safra chinesa menor (USDA: 18 Mt) tende a apertar a oferta depois que a colheita for absorvida.",
@@ -1395,21 +1396,23 @@
       "safraBrasil": "abr–nov (23% do mundo)",
       "orig": "Original: 17,21 US¢/lb em 29/12 · variação contra 28/12 · dólar R$ 5,6796 (Yahoo Finance)",
       "bullets": [
-        "O preço mostrado ainda é o de quinta (24/12), US$ 0,1748/lb, queda de 1,1% contra quarta (23/12): o Yahoo ainda não tinha preço de hoje",
-        "Sem notícias novas desde 25/12"
+        "Sobe 0,7% na manhã de terça (29/12) contra segunda (28/12), a US$ 0,1721/lb (Yahoo Finance)",
+        "Na segunda caiu US$ 0,0041, a US$ 0,1709/lb, o menor nível em seis semanas, com o real mais fraco (Barchart, via ChiniMandi)",
+        "A Índia produziu 9,56 Mt de açúcar de 1º/10 a 15/12, 21% a mais que um ano antes (ChiniMandi)",
+        "Do outro lado, a associação das usinas indianas espera produção menor na safra toda (ISMA, via ChiniMandi)"
       ],
       "prevNews": [
+        [
+          "O preço mostrado ainda é o de quinta (24/12), US$ 0,1748/lb, queda de 1,1% contra quarta (23/12): o Yahoo ainda não tinha preço de hoje",
+          "Sem notícias novas desde 25/12"
+        ],
         [
           "Caiu 1,0% na quinta (24/12) contra quarta (23/12), a US$ 0,1750/lb (Yahoo Finance)",
           "Foi um pregão de véspera de feriado, com poucos negócios (Barchart)",
           "Os cortes nas previsões de produção, da Conab e do USDA, limitam a queda (ChiniMandi)"
-        ],
-        [
-          "Cai 2,7% na manhã de quinta (24/12) contra quarta (23/12), a US$ 0,1719/lb (Yahoo Finance)",
-          "A queda devolve a alta de quarta; o motivo não apareceu nas fontes consultadas"
         ]
       ],
-      "why": "1, 2 e 3 meses — neutro: a chuva cortou a safra 26/27 do Brasil para 694,2 Mt de cana e 42,23 Mt de açúcar, 4,4% a menos (Conab, 22/12), mas a moagem acelera, a Índia liberou importação de açúcar bruto e a oferta mundial segue ampla. 6 meses — neutro: a média de 50 dias segue 13% acima da de 200, mas o Rabobank vê o Centro-Sul +14% em 27/28, com NY entre US$ 0,17 e 0,19/lb, faixa em que o preço já está.",
+      "why": "1, 2 e 3 meses — neutro: a chuva cortou a safra 26/27 do Brasil para 694,2 Mt de cana e 42,23 Mt de açúcar, 4,4% a menos (Conab, 22/12), mas a moagem acelera, a Índia liberou importação de açúcar bruto, a produção indiana começou 21% maior (ChiniMandi, 28/12) e a oferta mundial segue ampla. 6 meses — neutro: a média de 50 dias segue 13% acima da de 200, mas o Rabobank vê o Centro-Sul +14% em 27/28, com NY entre US$ 0,17 e 0,19/lb, faixa em que o preço já está.",
       "trends": [
         "N",
         "N",
@@ -1567,19 +1570,18 @@
       "orig": "Original: 5.547,00 US$/t em 18/12 · variação contra 17/12 · dólar R$ 5,6722 (Yahoo Finance)",
       "bullets": [
         "O preço mostrado ainda é o de sexta (18/12), US$ 5.547/t: o Yahoo não atualizou o cacau",
-        "O último fechamento conhecido é o de quinta (24/12), US$ 5.692/t no mar/27 (Barchart); sem notícias novas desde 25/12"
+        "O último fechamento confirmado é o de quinta (24/12), US$ 5.692/t no mar/27 (Investing.com); o de segunda (28/12) não apareceu em fonte segura"
       ],
       "prevNews": [
+        [
+          "O preço mostrado ainda é o de sexta (18/12), US$ 5.547/t: o Yahoo não atualizou o cacau",
+          "O último fechamento conhecido é o de quinta (24/12), US$ 5.692/t no mar/27 (Barchart); sem notícias novas desde 25/12"
+        ],
         [
           "O preço mostrado ainda é o de sexta (18/12), US$ 5.547/t: o Yahoo não atualizou o cacau",
           "Na quinta (24/12) o mar/27 fechou em queda de 0,66%, a US$ 5.692/t (Barchart; Edge Consultancy)",
           "Em Londres subiu 0,90%, ao maior nível em quase quatro meses, com o vento seco do Saara ameaçando as lavouras (Barchart)",
           "O estoque nos armazéns da bolsa subiu para 4,09 milhões de sacas, o maior em 2,75 anos, e segura a alta (Barchart)"
-        ],
-        [
-          "O preço mostrado ainda é o de sexta (18/12), US$ 5.547/t: o Yahoo não atualizou o cacau",
-          "Na manhã de quarta (23/12) o mar/27 subia e se aproximava da maior cotação em dois meses, marcada na terça (ADM Investor Services)",
-          "Na safra 26/27 já chegaram 640,5 mil t de cacau aos portos da Costa do Marfim, contra 968 mil t um ano antes (ADM Investor Services)"
         ]
       ],
       "why": "1 e 2 meses — neutro: o preço passou a média de 50 dias e foi à maior cotação em dois meses (US$ 5.752 em 22/12), com menos cacau chegando aos portos da Costa do Marfim (640,5 mil t na safra, contra 968 mil t um ano antes, ADM, 23/12). Mas a média de 50 dias ainda cai e o estoque da ICE subiu para 4,09 milhões de sacas, o maior em 2,75 anos (Barchart, 24/12). 3 meses — neutro. 6 meses — alta: El Niño forte tende a secar a África Ocidental e a StoneX vê déficit de 64 mil t. A agência de clima da Costa do Marfim diz que a produção pode cair 25% com o El Niño (11/11).",
@@ -1730,35 +1732,35 @@
       "name": "Óleo de palma",
       "ticker": "FCPO1!",
       "group": "Óleos",
-      "price": "US$ 1.139/t",
-      "priceKg": "R$ 6,43/kg",
-      "chg": "▲ +1,2%",
+      "price": "US$ 1.142/t",
+      "priceKg": "R$ 6,48/kg",
+      "chg": "▲ +0,5%",
       "chgDir": "up",
       "sub": "mar/27",
       "safraMundo": "Malásia e Indonésia o ano todo, pico ago–out (82%)",
       "safraBrasil": "",
-      "orig": "Original: RM 4.733/t (mar/27) na Bursa em 24/12, +54 (+1,15%) contra 23/12 · US$ 1.138,84/t pela Reuters, via NewsAgent Data (câmbio implícito 4,156) · R$/kg pelo dólar 5,6452 (Yahoo)",
+      "orig": "Original: RM 4.755/t (mar/27) na Bursa em 28/12, +24 (+0,51%) contra 24/12 · US$ 1.141,66/t pela Reuters, via Business Recorder (câmbio implícito 4,165) · R$/kg pelo dólar 5,6796 (Yahoo)",
       "bullets": [
-        "O preço mostrado é o último fechamento, de quinta (24/12): RM 4.733/t (US$ 1.139/t) no mar/27",
-        "Hoje abriu em queda de 0,9%, a RM 4.690/t, com óleos concorrentes e petróleo mais fracos (Reuters, via Business Recorder)",
-        "À tarde na Malásia já subia 0,25%, a RM 4.743/t; ainda não é fechamento (Sawit Indonesia)",
-        "A corretora RHB segue apostando na alta e vê RM 4.800 como a próxima barreira (BusinessToday)"
+        "Subiu 0,5% na segunda (28/12), a RM 4.755/t (US$ 1.142/t) no mar/27, a segunda alta seguida (Reuters, via Business Recorder; Finimize)",
+        "O mercado espera estoque cerca de 8% menor na Malásia em dezembro, além das compras para as festas (Business Recorder)",
+        "A exportação da Malásia cresceu cerca de 11% de 1º a 25/12 contra novembro (AmSpec e Intertek)",
+        "Hoje abriu em alta de 0,7%, a RM 4.786/t; ainda não é fechamento (Business Recorder)"
       ],
       "prevNews": [
+        [
+          "O preço mostrado é o último fechamento, de quinta (24/12): RM 4.733/t (US$ 1.139/t) no mar/27",
+          "Hoje abriu em queda de 0,9%, a RM 4.690/t, com óleos concorrentes e petróleo mais fracos (Reuters, via Business Recorder)",
+          "À tarde na Malásia já subia 0,25%, a RM 4.743/t; ainda não é fechamento (Sawit Indonesia)",
+          "A corretora RHB segue apostando na alta e vê RM 4.800 como a próxima barreira (BusinessToday)"
+        ],
         [
           "Subiu 1,2% na quinta (24/12), a RM 4.733/t (US$ 1.139/t) no mar/27, o maior fechamento em nove semanas (Reuters, via NewsAgent Data)",
           "Na semana a alta foi de 3,95%, a segunda seguida (Reuters, via NewsAgent Data)",
           "Ajudaram a exportação firme, a produção menor desta época na Malásia e as compras da China antes do Ano Novo Lunar (Reuters, via NewsAgent Data)",
           "A bolsa da Malásia está fechada hoje e volta em 28/12 (Reuters, via NewsAgent Data)"
-        ],
-        [
-          "Caiu 1,0% na quarta (23/12), a RM 4.678/t (US$ 1.123/t) no mar/27, depois de duas altas seguidas (Reuters, via UkrAgroConsult)",
-          "Pesaram a queda do petróleo e a venda para embolsar o lucro das altas (UkrAgroConsult; TipRanks)",
-          "Nesta quinta, até o meio do dia, subia 0,13%, a RM 4.685/t, a caminho da segunda semana de alta; ainda não é fechamento (The Star)",
-          "A bolsa da Malásia não abre na sexta (25/12), por causa do Natal (The Star)"
         ]
       ],
-      "why": "1 e 2 meses — neutro: o estoque recorde de 3,70 Mt em novembro pesa, mas a produção em queda segura o preço, que teve em 24/12 o maior fechamento em nove semanas (Reuters). 3 e 6 meses — alta: a produção cai de dezembro a fevereiro e a seca do El Niño pesa a partir do 1º tri de 2027. Glenauk vê aperto de 4,6 Mt na oferta em 2027 e preço perto de RM 5.000 (US$ 1.224/t) no meio do ano.",
+      "why": "1 e 2 meses — neutro: o estoque recorde de 3,70 Mt em novembro pesa, mas a produção em queda segura o preço, que subiu de novo em 28/12 (Reuters), com estoque esperado cerca de 8% menor em dezembro. 3 e 6 meses — alta: a produção cai de dezembro a fevereiro e a seca do El Niño pesa a partir do 1º tri de 2027. Glenauk vê aperto de 4,6 Mt na oferta em 2027 e preço perto de RM 5.000 (US$ 1.224/t) no meio do ano.",
       "trends": [
         "N",
         "N",
@@ -1828,7 +1830,7 @@
         1132,
         1155,
         1034.95,
-        1138.84
+        1141.66
       ],
       "monthlyKgBRL": [
         6.28,
@@ -1891,10 +1893,10 @@
         5.87,
         6.28,
         5.76,
-        6.43
+        6.48
       ],
-      "priceDate": "2026-12-24",
-      "chgFrom": "2026-12-23"
+      "priceDate": "2026-12-28",
+      "chgFrom": "2026-12-24"
     },
     {
       "name": "Óleo de palmiste",
@@ -1910,16 +1912,16 @@
       "orig": "Original: RM 6.944/t (ajuste de referência de 15/12) · câmbio 4,1805",
       "bullets": [
         "Sem ajuste novo desde 15/12: segue RM 6.944/t (US$ 1.661/t); o contrato não tem negócios desde 08/2024, o preço é só referência (Bursa)",
-        "A palma, que serve de guia, oscilou hoje entre queda e pequena alta (Business Recorder; Sawit Indonesia)"
+        "A palma, que serve de guia, subiu 0,5% na segunda (28/12) (Reuters, via Business Recorder)"
       ],
       "prevNews": [
         [
           "Sem ajuste novo desde 15/12: segue RM 6.944/t (US$ 1.661/t); o contrato não tem negócios desde 08/2024, o preço é só referência (Bursa)",
-          "A palma, que serve de guia, subiu 1,2% na quinta (24/12) (Reuters, via NewsAgent Data)"
+          "A palma, que serve de guia, oscilou hoje entre queda e pequena alta (Business Recorder; Sawit Indonesia)"
         ],
         [
           "Sem ajuste novo desde 15/12: segue RM 6.944/t (US$ 1.661/t); o contrato não tem negócios desde 08/2024, o preço é só referência (Bursa)",
-          "A palma, que serve de guia, caiu 1,0% na quarta (23/12) (Reuters, via UkrAgroConsult)"
+          "A palma, que serve de guia, subiu 1,2% na quinta (24/12) (Reuters, via NewsAgent Data)"
         ]
       ],
       "why": "Leitura de baixa confiança, porque o contrato não negocia. 1, 2 e 3 meses — neutro: segue a palma, com o estoque de palmiste +12,9% em outubro pesando. 6 meses — alta: El Niño reduzindo a oferta em 2027.",
@@ -2074,16 +2076,16 @@
       "orig": "Original: NZ$ 10,09/kgMS na NZX · câmbio 0,53338",
       "bullets": [
         "Sem preço novo da NZX com data confirmada: o preço mostrado segue o de 16/12, NZ$ 10,09 (US$ 5,38/kg sólidos)",
-        "Sem notícias novas desde 25/12; o próximo leilão GDT é em 05/01/2027 (Farmers Weekly)"
+        "Sem notícias novas desde 28/12; o próximo leilão GDT é em 05/01/2027"
       ],
       "prevNews": [
         [
           "Sem preço novo da NZX com data confirmada: o preço mostrado segue o de 16/12, NZ$ 10,09 (US$ 5,38/kg sólidos)",
-          "Sem notícias novas desde 24/12"
+          "Sem notícias novas desde 25/12; o próximo leilão GDT é em 05/01/2027 (Farmers Weekly)"
         ],
         [
           "Sem preço novo da NZX com data confirmada: o preço mostrado segue o de 16/12, NZ$ 10,09 (US$ 5,38/kg sólidos)",
-          "Sem notícias novas desde 23/12; o próximo leilão GDT é em 05/01/2027"
+          "Sem notícias novas desde 24/12"
         ]
       ],
       "why": "1 e 2 meses — neutro: o GDT caiu 3,6% e mais 3,0% em 15/12 (leite em pó integral −3,3%), esfriando a alta. 3 e 6 meses — neutro: o futuro (NZ$ 10,19) ainda supera a previsão da Fonterra (NZ$ 10,10). A coleta recorde na Nova Zelândia limita novas altas.",
@@ -2236,17 +2238,18 @@
       "orig": "",
       "bullets": [
         "Sem ajuste novo do dez/26 com data confirmada: o preço mostrado segue o de 16/12, US$ 1,3003/lb",
-        "O contrato de dezembro tem o último dia de negócios amanhã, 29/12 (CME)"
+        "A manteiga à vista em Chicago ficou estável na segunda (28/12), a US$ 1,36/lb (Cheese Reporter)",
+        "O contrato de dezembro negocia hoje pela última vez (CME)"
       ],
       "prevNews": [
         [
           "Sem ajuste novo do dez/26 com data confirmada: o preço mostrado segue o de 16/12, US$ 1,3003/lb",
-          "A manteiga à vista em Chicago saltou US$ 0,06 na quinta (24/12), a US$ 1,36/lb, a quarta alta seguida na semana (Daily Dairy Report)",
-          "O contrato seguinte, jan/27, fechou a US$ 1,42/lb na quinta, contra US$ 1,3950 na quarta (Daily Dairy Report)"
+          "O contrato de dezembro tem o último dia de negócios amanhã, 29/12 (CME)"
         ],
         [
           "Sem ajuste novo do dez/26 com data confirmada: o preço mostrado segue o de 16/12, US$ 1,3003/lb",
-          "A manteiga à vista em Chicago subiu US$ 0,0275 em 23/12, a US$ 1,30/lb, a terceira alta seguida na semana (Cheese Reporter; Brownfield)"
+          "A manteiga à vista em Chicago saltou US$ 0,06 na quinta (24/12), a US$ 1,36/lb, a quarta alta seguida na semana (Daily Dairy Report)",
+          "O contrato seguinte, jan/27, fechou a US$ 1,42/lb na quinta, contra US$ 1,3950 na quarta (Daily Dairy Report)"
         ]
       ],
       "why": "1 mês — neutro: o preço à vista subiu de US$ 1,2350 em 18/12 (CME) para US$ 1,36 em 24/12 (Daily Dairy Report) e passou o futuro de dezembro, mas os estoques seguem 16,5% acima de 2025. 2 e 3 meses — neutro. 6 meses — alta: mesmo após o corte, o USDA vê média de US$ 1,465 em 2027, acima do preço atual. A curva sobe até julho.",
@@ -2406,9 +2409,139 @@
     "Açúcar e etanol: a chuva na colheita já fez a Conab cortar a safra de cana do Brasil em 11 milhões de t (22/12). Menos produto agora tende a segurar os preços.",
     "Cacau e óleo de palma: o tempo seco na África e na Ásia pode reduzir a produção de 2027. Na Costa do Marfim, a chegada de cacau aos portos deve ficar abaixo de 1 milhão de t até fevereiro por causa da seca. É um risco de alta.",
     "Gás natural: o mercado espera inverno mais ameno no norte dos EUA, ou seja, menos aquecimento. Isso pesa para baixo no preço.",
-    "Próximos boletins: o dos EUA sai em 14/01/2027; o da Austrália é atualizado ao longo do mês e até 28/12 não apareceu índice novo depois da semana até 20/12. A agência mundial do clima (OMM) também espera o pico por volta de janeiro."
+    "Próximos boletins: o dos EUA sai em 14/01/2027; o da Austrália é atualizado ao longo do mês e até 29/12 não apareceu índice novo depois da semana até 20/12. A agência mundial do clima (OMM) também espera o pico por volta de janeiro."
   ],
   "sources": [
+    {
+      "group": "Edição de 29/12",
+      "links": [
+        {
+          "title": "Oil steadies as Hormuz shipping risks persist",
+          "site": "Investing.com",
+          "href": "https://investing.com/news/commodities-news/oil-steadies-as-hormuz-shipping-risks-persist-iran-talks-remain-stalled-5105627"
+        },
+        {
+          "title": "Oil update, 29 December",
+          "site": "Edge Consultancy",
+          "href": "https://edgeconsultancykw.com/oil-update-29-december-2026/"
+        },
+        {
+          "title": "Brent edges up as Hormuz tanker attacks keep supply risk",
+          "site": "PIQ Markets",
+          "href": "https://piqmarkets.com/story/brent-edges-up-to-90-56-as-hormuz-tanker-attacks-keep-supply-risk-in-view"
+        },
+        {
+          "title": "WTI climbs on Strait of Hormuz strikes",
+          "site": "FXStreet",
+          "href": "https://fxstreet.com/news/wti-climbs-to-near-8050-on-strait-of-hormuz-strikes-stalled-us-iran-talks-202612290243"
+        },
+        {
+          "title": "Oil price slips, shrugging off US strike on Cuba",
+          "site": "HeyGoTrade",
+          "href": "https://www.heygotrade.com/en/news/oil-price-cuba-strike-natural-gas-drop/"
+        },
+        {
+          "title": "Gas and power prices, December 28",
+          "site": "Energy Intelligence",
+          "href": "https://energyintel.com/000001a2-bd23-d6b6-a3eb-fd7ff6f70000"
+        },
+        {
+          "title": "Natural gas prices approach two-month low",
+          "site": "Oil & Gas 360",
+          "href": "https://www.oilandgas360.com/natural-gas-prices-approach-two-month-low-amid-bearish-demand-outlook/"
+        },
+        {
+          "title": "U.S. natural gas futures sink 15%",
+          "site": "Quartz",
+          "href": "https://qz.com/natural-gas-futures-plunge-warm-forecasts-122826"
+        },
+        {
+          "title": "Indicador semanal do etanol hidratado",
+          "site": "Notícias Agrícolas",
+          "href": "https://www.noticiasagricolas.com.br/cotacoes/sucroenergetico/indicador-semanal-etanol-hidratado-cepea-esalq"
+        },
+        {
+          "title": "Etanol encerra 2026 com recuperação dos preços",
+          "site": "Leiagora",
+          "href": "https://leiagora.com.br/etanol-encerra-2026-com-recuperacao-dos-precos-demanda-aquecida-e-estoques-reduzidos-aponta-cepea/"
+        },
+        {
+          "title": "After the Bell",
+          "site": "Pro Farmer",
+          "href": "https://www.profarmer.com/news/after-bell/after-bell-wheat-bounces-late-session"
+        },
+        {
+          "title": "USDA Export Inspections",
+          "site": "Lakefront Futures",
+          "href": "https://www.lakefrontfutures.com/usda-export-inspections-17/"
+        },
+        {
+          "title": "China dominates U.S. soybean export inspections",
+          "site": "TipRanks",
+          "href": "https://www.tipranks.com/news/the-fly-commod/china-dominates-surging-weekly-u-s-soybean-export-inspections"
+        },
+        {
+          "title": "Chinese state buyers snap up US soybeans",
+          "site": "Yahoo Finance",
+          "href": "https://finance.yahoo.com/news/exclusive-chinese-state-buyers-snap-062715328.html"
+        },
+        {
+          "title": "Chinese state buyers snap up US soybeans",
+          "site": "The Standard",
+          "href": "https://www.thestandard.com.hk/finance/article/352578/Chinese-state-buyers-snap-up-US-soybeans-despite-concerns-about-AI-chip-bill"
+        },
+        {
+          "title": "Amendoim: relatório diário (em chinês)",
+          "site": "Mysteel",
+          "href": "http://news.10jqka.com.cn/20261228/c683343740.shtml"
+        },
+        {
+          "title": "Preços dos futuros na China (em chinês)",
+          "site": "100ppi",
+          "href": "https://futures.100ppi.com/qhb/domestic/"
+        },
+        {
+          "title": "New York raw sugar futures hit six-week low",
+          "site": "ChiniMandi",
+          "href": "https://www.chinimandi.com/new-york-raw-sugar-futures-hit-six-week-low-as-brazilian-real-falls-to-one-week-low/"
+        },
+        {
+          "title": "US Cocoa Futures: histórico",
+          "site": "Investing.com",
+          "href": "https://www.investing.com/commodities/us-cocoa-historical-data"
+        },
+        {
+          "title": "Palm oil rises for third session",
+          "site": "Business Recorder",
+          "href": "https://www.brecorder.com/news/40455728/palm-oil-rises-for-third-session-on-festive-demand-lower-stock-outlook"
+        },
+        {
+          "title": "Palm extends gains for third session",
+          "site": "Business Recorder",
+          "href": "https://www.brecorder.com/news/40455813/palm-extends-gains-for-third-session-on-firmer-rival-oils-crude"
+        },
+        {
+          "title": "Malaysian palm oil futures gain for second straight session",
+          "site": "Finimize",
+          "href": "https://finimize.com/content/malaysian-palm-oil-futures-gain-for-second-straight-session"
+        },
+        {
+          "title": "Dairy prices",
+          "site": "Cheese Reporter",
+          "href": "https://cheesereporter.com/prices/"
+        },
+        {
+          "title": "Cash-settled butter: calendário",
+          "site": "CME Group",
+          "href": "https://www.cmegroup.com/markets/agriculture/dairy/cash-settled-butter/calendar"
+        },
+        {
+          "title": "El Niño: monitoramento",
+          "site": "Bureau of Meteorology",
+          "href": "https://www.bom.gov.au/climate/enso/"
+        }
+      ]
+    },
     {
       "group": "Edição de 28/12",
       "links": [
@@ -2486,111 +2619,6 @@
           "title": "Cash-settled butter: calendário",
           "site": "CME Group",
           "href": "https://www.cmegroup.com/markets/agriculture/dairy/cash-settled-butter/calendar"
-        },
-        {
-          "title": "El Niño: monitoramento",
-          "site": "Bureau of Meteorology",
-          "href": "https://www.bom.gov.au/climate/enso/"
-        }
-      ]
-    },
-    {
-      "group": "Edição de 25/12",
-      "links": [
-        {
-          "title": "Brent crude price: $90.80 close as tanker is hit off Oman",
-          "site": "Global Oil Shock",
-          "href": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
-        },
-        {
-          "title": "Oil barely moves as tankers are hit off Oman",
-          "site": "The Company Chronicle",
-          "href": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
-        },
-        {
-          "title": "Drones target Kuwait, tankers struck off Oman",
-          "site": "Jerusalem Post",
-          "href": "https://www.jpost.com/middle-east/article-919326"
-        },
-        {
-          "title": "Henry Hub Natural Gas Futures",
-          "site": "CME Group",
-          "href": "https://www.cmegroup.com/markets/energy/natural-gas/natural-gas"
-        },
-        {
-          "title": "Natural gas bears feast on Christmas Eve sell-off",
-          "site": "NGI",
-          "href": "https://naturalgasintel.com/news/natural-gas-bears-feast-on-christmas-eve-sell-off/"
-        },
-        {
-          "title": "Gas and LNG Markets, Dec. 24, 2026",
-          "site": "Energy Intelligence",
-          "href": "https://www.energyintel.com/000001a2-a571-d558-a7f2-ed75d0db0000"
-        },
-        {
-          "title": "After the Bell: grains tick lower in holiday-shortened session",
-          "site": "Pro Farmer",
-          "href": "https://www.profarmer.com/news/after-bell/after-bell-grains-tick-lower-holiday-shortened-session"
-        },
-        {
-          "title": "First Thing Today: U.S., China extend trade truce",
-          "site": "Pro Farmer",
-          "href": "https://www.profarmer.com/news/first-thing-today/first-thing-today-u-s-china-extend-trade-truce-grains-consolidate-ahead-holiday-shortened-session"
-        },
-        {
-          "title": "US and China extend trade truce by 6 months",
-          "site": "Al Jazeera",
-          "href": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
-        },
-        {
-          "title": "Euronext wheat edges up as Russia extends grain export duty waiver",
-          "site": "Investing.com",
-          "href": "https://investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865"
-        },
-        {
-          "title": "Wheat prices steady in EU on higher exports",
-          "site": "Commodity Board",
-          "href": "https://commodity-board.com/wheat-prices-steady-as-eu-soft-wheat-exports-rise-on-black-sea-flow"
-        },
-        {
-          "title": "Amendoim: resumo do mercado (em chinês)",
-          "site": "Enongzi",
-          "href": "https://www.enongzi.com/news"
-        },
-        {
-          "title": "Barchart: sugar and cocoa close, Dec. 24",
-          "site": "Parrish Shop",
-          "href": "https://parrishshop.com/news/news.php"
-        },
-        {
-          "title": "Global sugar prices ease in thin holiday trade",
-          "site": "ChiniMandi",
-          "href": "https://www.chinimandi.com/global-sugar-prices-ease-in-thin-holiday-trade-supply-deficit-outlook-offers-support/"
-        },
-        {
-          "title": "Cocoa prices mixed on West African weather",
-          "site": "Nasdaq / Barchart",
-          "href": "https://www.nasdaq.com/articles/cocoa-prices-mixed-west-african-weather-and-larger-global-supplies"
-        },
-        {
-          "title": "Commodities Wrap 24 December",
-          "site": "Edge Consultancy",
-          "href": "https://edgeconsultancykw.com/commodities-wrap-24-december-2026"
-        },
-        {
-          "title": "Palm oil posts nearly 4% weekly gains, highest close in nine weeks",
-          "site": "NewsAgent Data",
-          "href": "https://newsagentdata.com/news/a/1483833258-palm-oil-posts-nearly-4-weekly-gains-highest-close-in-nine"
-        },
-        {
-          "title": "Palm oil heads for second straight weekly gains",
-          "site": "Business Recorder",
-          "href": "https://www.brecorder.com/news/40455133/palm-oil-heads-for-second-straight-weekly-gains"
-        },
-        {
-          "title": "CME cash dairy prices, Dec. 24",
-          "site": "Daily Dairy Report",
-          "href": "https://www.dailydairyreport.com/"
         },
         {
           "title": "El Niño: monitoramento",
@@ -3035,6 +3063,6 @@
       ]
     }
   ],
-  "footnote": "Tendências: visão analítica revisada em 28/12/2026 com base em médias de 50 e 200 dias, notícias e projeções publicadas — não é recomendação.",
+  "footnote": "Tendências: visão analítica revisada em 29/12/2026 com base em médias de 50 e 200 dias, notícias e projeções publicadas — não é recomendação.",
   "pricesAt": "29/12/2026 às 07:27"
 }
