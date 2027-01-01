@@ -24,7 +24,7 @@
       "sub": "fev/27",
       "safraMundo": "",
       "safraBrasil": "",
-      "orig": "Original: 80,64 US$/bbl em 31/12 · variação contra 30/12 · dólar R$ 5,7164 (Yahoo Finance)",
+      "orig": "Original: 80,64 US$/bbl em 31/12 · variação contra 30/12 · dólar R$ 5,7166 (Yahoo Finance)",
       "bullets": [
         "Sobe 5,6% na quinta (31/12) contra quarta (30/12), a US$ 80,64/bbl (Yahoo Finance)",
         "O fechamento oficial foi um pouco maior, US$ 80,87; o Brent fechou a US$ 90,33 (The Circuitry)",
@@ -198,7 +198,7 @@
       "sub": "fev/27",
       "safraMundo": "",
       "safraBrasil": "",
-      "orig": "Original: 2,70 US$/MMBtu em 31/12 · variação contra 30/12 · dólar R$ 5,7164 (Yahoo Finance)",
+      "orig": "Original: 2,70 US$/MMBtu em 31/12 · variação contra 30/12 · dólar R$ 5,7166 (Yahoo Finance)",
       "bullets": [
         "Cai 1,9% na quinta (31/12) contra quarta (30/12), a US$ 2,697/MMBtu, a quarta queda seguida (Yahoo Finance; Natural Gas Intelligence)",
         "O estoque dos EUA caiu só 79 bilhões de pés cúbicos na semana até 25/12, menos que o esperado (EIA, via Natural Gas Intelligence)",
@@ -531,7 +531,7 @@
       "sub": "mar/27",
       "safraMundo": "EUA set–nov (31%) · China set–out (24%)",
       "safraBrasil": "verão fev–mai · safrinha jun–ago (11% do mundo)",
-      "orig": "Original: 441,75 US¢/bu em 31/12 · variação contra 30/12 · dólar R$ 5,7164 (Yahoo Finance)",
+      "orig": "Original: 441,75 US¢/bu em 31/12 · variação contra 30/12 · dólar R$ 5,7166 (Yahoo Finance)",
       "bullets": [
         "Cai 0,5% na quinta (31/12) contra quarta (30/12), a US$ 4,4175/bu (Yahoo Finance)",
         "O dólar forte pesou, e os fundos aumentaram a aposta na queda (Total Farm Marketing)",
@@ -700,13 +700,13 @@
       "ticker": "ZS1!",
       "group": "Grãos",
       "price": "US$ 12,6875/bu",
-      "priceKg": "R$ 2,66/kg",
+      "priceKg": "R$ 2,67/kg",
       "chg": "▲ +0,2%",
       "chgDir": "up",
       "sub": "jan/27",
       "safraMundo": "EUA set–nov (28%) · Argentina abr–jun (11%)",
       "safraBrasil": "jan–mai (42% do mundo)",
-      "orig": "Original: 1.268,75 US¢/bu em 31/12 · variação contra 30/12 · dólar R$ 5,7164 (Yahoo Finance)",
+      "orig": "Original: 1.268,75 US¢/bu em 31/12 · variação contra 30/12 · dólar R$ 5,7166 (Yahoo Finance)",
       "bullets": [
         "Sobe 0,2% na quinta (31/12) contra quarta (30/12), a US$ 12,6875/bu (Yahoo Finance)",
         "O fechamento do contrato de janeiro foi maior que o do Yahoo: US$ 12,7850, alta de US$ 0,1225 (Total Farm Marketing)",
@@ -860,7 +860,7 @@
         2.46,
         2.47,
         2.58,
-        2.66
+        2.67
       ],
       "priceDate": "2026-12-31",
       "chgFrom": "2026-12-30",
@@ -882,7 +882,7 @@
       "sub": "mar/27",
       "safraMundo": "China mai–jun (17%) · UE jul–ago (16%) · Índia mar–mai (15%) · Argentina e Austrália nov–jan (7%)",
       "safraBrasil": "set–dez (1% do mundo)",
-      "orig": "Original: 547,75 US¢/bu em 31/12 · variação contra 30/12 · dólar R$ 5,7164 (Yahoo Finance)",
+      "orig": "Original: 547,75 US¢/bu em 31/12 · variação contra 30/12 · dólar R$ 5,7166 (Yahoo Finance)",
       "bullets": [
         "Cai 0,6% na quinta (31/12) contra quarta (30/12), a US$ 5,4775/bu (Yahoo Finance)",
         "A trégua de Ano Novo no Mar Negro trouxe vendas (Pro Farmer)",
@@ -1056,7 +1056,7 @@
       "sub": "mar/27",
       "safraMundo": "EUA, só trigo duro jun–jul (2%) · Rússia jul–ago (11%)",
       "safraBrasil": "set–dez (1% do mundo)",
-      "orig": "Original: 589,00 US¢/bu em 31/12 · variação contra 30/12 · dólar R$ 5,7164 (Yahoo Finance)",
+      "orig": "Original: 589,00 US¢/bu em 31/12 · variação contra 30/12 · dólar R$ 5,7166 (Yahoo Finance)",
       "bullets": [
         "Cai 0,1% na quinta (31/12) contra quarta (30/12), a US$ 5,8900/bu (Yahoo Finance)",
         "Caiu menos que o trigo de Chicago, que perdeu 0,6% com a trégua de Ano Novo no Mar Negro (Yahoo Finance; Pro Farmer)"
@@ -1390,7 +1390,7 @@
       "sub": "mar/27",
       "safraMundo": "Índia e Tailândia nov–abr (23%)",
       "safraBrasil": "abr–nov (23% do mundo)",
-      "orig": "Original: 17,00 US¢/lb em 31/12 · variação contra 30/12 · dólar R$ 5,7164 (Yahoo Finance)",
+      "orig": "Original: 17,00 US¢/lb em 31/12 · variação contra 30/12 · dólar R$ 5,7166 (Yahoo Finance)",
       "bullets": [
         "Sobe 0,2% na quinta (31/12) contra quarta (30/12), a US$ 0,1700/lb; perdeu quase toda a alta da manhã (Yahoo Finance)",
         "Em 2026 o preço andou entre US$ 0,1326 e US$ 0,2129/lb (JornalCana)"
@@ -3029,5 +3029,5 @@
     }
   ],
   "footnote": "Tendências: visão analítica revisada em 01/01/2027 com base em médias de 50 e 200 dias, notícias e projeções publicadas — não é recomendação.",
-  "pricesAt": "01/01/2027 às 07:28"
+  "pricesAt": "01/01/2027 às 14:43"
 }
